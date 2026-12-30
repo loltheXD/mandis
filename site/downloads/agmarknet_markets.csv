@@ -42,7 +42,7 @@ market_id,state_ut,district,market,commodities_reported
 857,Andhra Pradesh,Chittor,Chittoor APMC,
 930,Andhra Pradesh,Chittor,Kuppam APMC,
 958,Andhra Pradesh,Chittor,Nagari APMC,Paddy
-361,Andhra Pradesh,Chittor,Palamaner APMC,"Beetroot, Bitter Gourd, Bottle Gourd, Brinjal, Broad Beans, Cabbage, Capsicum, Carrot, Cauliflower, Cluster Beans, Cucumbar, Green Chilli, Ladies Finger, Onion, Potato, Tomato; Mango; Sweet Corn; Tamrand"
+361,Andhra Pradesh,Chittor,Palamaner APMC,Beetroot; Bitter Gourd; Bottle Gourd; Brinjal; Broad Beans; Cabbage; Capsicum; Carrot; Cauliflower; Cluster Beans; Cucumbar; Green Chilli; Ladies Finger; Mango; Onion; Potato; Sweet Corn; Tamrand; Tomato
 4761,Andhra Pradesh,Chittor,Penumuru APMC,
 3446,Andhra Pradesh,Chittor,Rompicherla APMC,Paddy
 4776,Andhra Pradesh,Chittor,S.R.Puram APMC,
@@ -100,13 +100,13 @@ market_id,state_ut,district,market,commodities_reported
 4760,Andhra Pradesh,Krishna,Pedana APMC,Paddy
 3148,Andhra Pradesh,Krishna,Penamaluru (HQ-Kankipadu) APMC,Paddy
 1053,Andhra Pradesh,Krishna,Vuyyur APMC,Paddy
-828,Andhra Pradesh,Kurnool,Adoni APMC,"Ajwain; Arhar (Tur/Red Gram), Chana; Castor Seed, Groundnut, Sunflower Seeds; Cotton"
+828,Andhra Pradesh,Kurnool,Adoni APMC,Ajwain; Arhar (Tur/Red Gram); Castor Seed; Chana; Cotton; Groundnut; Sunflower Seeds
 833,Andhra Pradesh,Kurnool,Alur APMC,
 4728,Andhra Pradesh,Kurnool,Kodumur APMC,
-931,Andhra Pradesh,Kurnool,Kurnool APMC,"Arhar (Tur/Red Gram), Chana; Castor Seed, Groundnut, Sunflower Seeds; Maize; Onion"
+931,Andhra Pradesh,Kurnool,Kurnool APMC,Arhar (Tur/Red Gram); Castor Seed; Chana; Groundnut; Maize; Onion; Sunflower Seeds
 4740,Andhra Pradesh,Kurnool,Mantralayam APMC,
 987,Andhra Pradesh,Kurnool,Pattikonda APMC,Tomato
-1059,Andhra Pradesh,Kurnool,Yemmiganur APMC,"Castor Seed, Groundnut, Sunflower Seeds; Cotton; Maize"
+1059,Andhra Pradesh,Kurnool,Yemmiganur APMC,Castor Seed; Cotton; Groundnut; Maize; Sunflower Seeds
 864,Andhra Pradesh,Markapuram,Cumbum APMC,
 880,Andhra Pradesh,Markapuram,Giddalur APMC,
 912,Andhra Pradesh,Markapuram,Kanigiri APMC,
@@ -214,7 +214,7 @@ market_id,state_ut,district,market,commodities_reported
 2263,Andhra Pradesh,West Godavari,Undi APMC,Paddy
 362,Andhra Pradesh,YSR Kadapa,Badvel APMC,Paddy
 900,Andhra Pradesh,YSR Kadapa,Jammalamadugu APMC,
-1,Andhra Pradesh,YSR Kadapa,Kadapa,"Ground Nut, Sun Flower Seeds; Turmeric"
+1,Andhra Pradesh,YSR Kadapa,Kadapa,Ground Nut; Sun Flower Seeds; Turmeric
 908,Andhra Pradesh,YSR Kadapa,Kamalapuram APMC,Paddy
 956,Andhra Pradesh,YSR Kadapa,Mydukur APMC,Paddy
 997,Andhra Pradesh,YSR Kadapa,Proddatur APMC,Paddy
@@ -416,13 +416,13 @@ market_id,state_ut,district,market,commodities_reported
 777,Bihar,West Chambaran,Bettiah APMC,
 1483,Bihar,West Chambaran,Narkatiaganj APMC,
 3959,Bihar,West Chambaran,Ramnagar APMC,
-43,Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,"Ginger, Garlic; Kinnow, Mango, Grapes, Apple; Tomato, Potato, Onion"
+43,Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,Apple; Garlic; Ginger; Grapes; Kinnow; Mango; Onion; Potato; Tomato
 407,Chhattisgarh,Balod,Balod APMC,Paddy
 3203,Chhattisgarh,Balod,Dondi APMC,Paddy
 3202,Chhattisgarh,Balod,Dondilohara APMC,Paddy
 3204,Chhattisgarh,Balod,Gurur APMC,Paddy
 2371,Chhattisgarh,Balodabazar,Balodabazar APMC,Paddy
-404,Chhattisgarh,Balodabazar,Bhatapara APMC,"Arhar(Tur), Bengal Gram, Greenpeas, lak(Teora), Lentil (Masur); Coriander; Paddy; Paddy - Mehamaya Common, coarse Paddy fine- HMT, Vishanubhog, Shriram; Soyabean, Mustard, linseed"
+404,Chhattisgarh,Balodabazar,Bhatapara APMC,Arhar(Tur); Bengal Gram; Coriander; Greenpeas; Lentil (Masur); Mustard; Paddy; Paddy - Mehamaya Common; Shriram; Soyabean; Vishanubhog; coarse Paddy fine- HMT; lak(Teora); linseed
 2056,Chhattisgarh,Balodabazar,Kasdol APMC,Paddy
 4919,Chhattisgarh,Balodabazar,Kodapar APMC,
 3168,Chhattisgarh,Balodabazar,Palari APMC,
@@ -499,7 +499,7 @@ market_id,state_ut,district,market,commodities_reported
 2385,Chhattisgarh,Jashpur,Kunkuri APMC,
 2384,Chhattisgarh,Jashpur,Pathalgaon APMC,Paddy
 3468,Chhattisgarh,Kabirdham,Biranpur kalan (Sahaspur Lohra) APMC,Paddy
-409,Chhattisgarh,Kabirdham,Kawardha APMC,"Gram; Paddy; Paddy, wheat,; Soyabean"
+409,Chhattisgarh,Kabirdham,Kawardha APMC,Gram; Paddy; Soyabean; wheat
 3214,Chhattisgarh,Kabirdham,Kunda APMC,Paddy
 2372,Chhattisgarh,Kabirdham,Pandariya APMC,Paddy
 3213,Chhattisgarh,Kabirdham,Pipriya APMC,Paddy
@@ -553,7 +553,7 @@ market_id,state_ut,district,market,commodities_reported
 3211,Chhattisgarh,Mohla Manpur Ambagarh Chouki,Ambagarh Chowki APMC,Paddy
 2062,Chhattisgarh,Mohla Manpur Ambagarh Chouki,Bandhabazar APMC,Paddy
 2065,Chhattisgarh,Mungeli,Lormi APMC,Paddy
-411,Chhattisgarh,Mungeli,Mungeli APMC,"Chana, Tur(Arhar), Lak; Mustard, Soyabean, Graunut; Paddy; Paddy, wheat, khodo"
+411,Chhattisgarh,Mungeli,Mungeli APMC,Chana; Graunut; Lak; Mustard; Paddy; Soyabean; Tur(Arhar); khodo; wheat
 3220,Chhattisgarh,Mungeli,Pathriya APMC,Paddy
 3219,Chhattisgarh,Mungeli,Sargaon APMC,Paddy
 2072,Chhattisgarh,Narayanpur,Narayanpur APMC,Paddy
@@ -562,7 +562,7 @@ market_id,state_ut,district,market,commodities_reported
 2070,Chhattisgarh,Raigarh,Gharghoda APMC,Paddy
 415,Chhattisgarh,Raigarh,Kharsiya APMC,Paddy
 3233,Chhattisgarh,Raigarh,Pusor APMC,
-414,Chhattisgarh,Raigarh,Raigarh APMC,"Paddy; lak(whole), Begal gram; paddy"
+414,Chhattisgarh,Raigarh,Raigarh APMC,Begal gram; Paddy; lak(whole); paddy
 3237,Chhattisgarh,Raigarh,Salihabhata APMC,Paddy
 2055,Chhattisgarh,Raipur,Abhanpur APMC,Paddy
 2054,Chhattisgarh,Raipur,Arang APMC,Paddy
@@ -644,7 +644,7 @@ market_id,state_ut,district,market,commodities_reported
 425,Gujarat,Ahmedabad,Sanad APMC,Paddy
 427,Gujarat,Ahmedabad,Viramgam APMC,Paddy
 1624,Gujarat,Amreli,APMC Bagasara,Bajra; Chana; Cotton
-2296,Gujarat,Amreli,APMC KHAMBHA,"Banana; Broad Beans; Chana (Bengal Gram), Green Gram; Coriander Whole, Cummin; Cotton Ginned; Ground Nut, Sesame Seed; Jowar, Wheat"
+2296,Gujarat,Amreli,APMC KHAMBHA,Banana; Broad Beans; Chana (Bengal Gram); Coriander Whole; Cotton Ginned; Cummin; Green Gram; Ground Nut; Jowar; Sesame Seed; Wheat
 1560,Gujarat,Amreli,Babra APMC,Castor Seed; Cotton
 1626,Gujarat,Amreli,Damnagar APMC,
 2295,Gujarat,Amreli,Dhari APMC,Cotton; Ground Nut; Urad (Black Gram); Wheat
@@ -661,7 +661,7 @@ market_id,state_ut,district,market,commodities_reported
 1264,Gujarat,Anand,Borsad APMC,Paddy; Paddy(Dhan)
 2279,Gujarat,Anand,Borsad(Asodar) APMC,
 2598,Gujarat,Anand,Borsad(Veg Yard Barsad) APMC,
-67,Gujarat,Anand,Khambhat APMC,"Bajra, Paddy, Rice, Wheat; Chana (Bengal Gram); Paddy"
+67,Gujarat,Anand,Khambhat APMC,Bajra; Chana (Bengal Gram); Paddy; Rice; Wheat
 2572,Gujarat,Anand,Khambhat(Grain Market) APMC,Paddy
 2573,Gujarat,Anand,Khambhat(Veg Yard Khambhat) APMC,
 1263,Gujarat,Anand,Petlad APMC,
@@ -704,7 +704,7 @@ market_id,state_ut,district,market,commodities_reported
 2620,Gujarat,Bharuch,Valia(Nethrang) APMC,
 433,Gujarat,Bhavnagar,Bhavnagar APMC,Chana; Coriandar; Cotton; Ground Nut; Wheat
 2305,Gujarat,Bhavnagar,Gariyadar APMC,
-55,Gujarat,Bhavnagar,Mahuva(Station Road) APMC,"Bajra, Jowar, Wheat; Coconut; Ground Nut; Onion Red&White; Redgram-Black, White Peas; Wet-Bulb Turmeric"
+55,Gujarat,Bhavnagar,Mahuva(Station Road) APMC,Bajra; Coconut; Ground Nut; Jowar; Onion Red&White; Redgram-Black; Wet-Bulb Turmeric; Wheat; White Peas
 1598,Gujarat,Bhavnagar,Palitana APMC,Bajra; Cotton; Groundnut; Moong Whole (Green Gram)
 2306,Gujarat,Bhavnagar,Taleja APMC,
 1102,Gujarat,Botad,Botad APMC,Arhar (Tur/Red Gram); Bajra; Castor Seed; Cotton; Cummin Seed; Custard Apple (Sharifa); Dry Grapes; Potato
@@ -727,8 +727,8 @@ market_id,state_ut,district,market,commodities_reported
 2549,Gujarat,Dahod,Dahod(Veg. Market) APMC,
 2769,Gujarat,Dahod,Davgadbaria(Piplod) APMC,Paddy
 1266,Gujarat,Dahod,Devgadhbaria APMC,Paddy
-1267,Gujarat,Dahod,Jhalod APMC,"Amla, Apple- Royal Del Large; Bajra, Jowar, Maize; Ground Nut New, Soya White; Paddy; Tur/Arhar, Chana (Bengal Gram); Turmeric Bulb Old; Turnip"
-1205,Gujarat,Dahod,Limkheda APMC,"Chana (Bengal Gram)-Desi; Maize, Paddy, Wheat; Paddy"
+1267,Gujarat,Dahod,Jhalod APMC,Amla; Apple- Royal Del Large; Bajra; Chana (Bengal Gram); Ground Nut New; Jowar; Maize; Paddy; Soya White; Tur/Arhar; Turmeric Bulb Old; Turnip
+1205,Gujarat,Dahod,Limkheda APMC,Chana (Bengal Gram)-Desi; Maize; Paddy; Wheat
 2600,Gujarat,Dahod,Zalod(Sanjeli) APMC,Chana (Bengal Gram); Cotton; Paddy; Wheat
 2768,Gujarat,Dahod,Zalod(Zalod) APMC,Paddy
 3854,Gujarat,Dang,Vaghai APMC,
@@ -736,26 +736,26 @@ market_id,state_ut,district,market,commodities_reported
 1622,Gujarat,Devbhumi Dwarka,Jam Khambalia APMC,
 1098,Gujarat,Gandhinagar,Dehgam APMC,Cashewnuts; Castor Seed; Guar Seeds; Paddy; Wheat
 2632,Gujarat,Gandhinagar,Dehgam(Rekhiyal) APMC,Paddy
-443,Gujarat,Gandhinagar,Kalol APMC,"Bajra, Paddy; Cashewnut-Kaaju; Castor Seed, Mustard; Guar Seeds; Paddy"
+443,Gujarat,Gandhinagar,Kalol APMC,Bajra; Cashewnut-Kaaju; Castor Seed; Guar Seeds; Mustard; Paddy
 2556,Gujarat,Gandhinagar,"Kalol(Veg,Market,Kalol) APMC",
 1249,Gujarat,Gandhinagar,Mansa APMC,
 2584,Gujarat,Gandhinagar,Mansa(Manas Veg Yard) APMC,
 428,Gujarat,Gandhinagar,Radheja APMC,
 2555,Gujarat,Gandhinagar,Randheja(Chiloda) APMC,
-2554,Gujarat,Gandhinagar,Randheja(Veg.Market Gandhinagar) APMC,"Paddy(Dhan), Wheat"
-1618,Gujarat,Gir Somnath,Kodinar APMC,"Bajra-Hybrid, Wheat; Chana (Bengal Gram)-Desi; Coconut, Water Melon; Cotton; Dried Ground Nut,"
+2554,Gujarat,Gandhinagar,Randheja(Veg.Market Gandhinagar) APMC,Paddy(Dhan); Wheat
+1618,Gujarat,Gir Somnath,Kodinar APMC,Bajra-Hybrid; Chana (Bengal Gram)-Desi; Coconut; Cotton; Dried Ground Nut; Water Melon; Wheat
 787,Gujarat,Gir Somnath,Talalagir APMC,
-439,Gujarat,Gir Somnath,Una APMC,"Castor Seed, Sesame Seed; Cotton"
+439,Gujarat,Gir Somnath,Una APMC,Castor Seed; Cotton; Sesame Seed
 2301,Gujarat,Gir Somnath,Veraval APMC,
 2309,Gujarat,Jamnagar,Bhatiya APMC,
-2308,Gujarat,Jamnagar,Dhrol APMC,"Arhar (Tur/Red Gram), Chana; Bajra, Jowar (Sorghum); Castor Seed, Ground Nut,; Coriandar, Cummin Seed(Jeera); Cotton"
-1623,Gujarat,Jamnagar,Jam Jodhpur APMC,"Arhar Whole / Tur (Red Gram); Castor Seed, Cotton Seed; Coriandar, Cummin; Cotton; Custard Apple, Grapes, Pear; Green Chilli, Red Gourd; Wheat"
-437,Gujarat,Jamnagar,Jamnagar APMC,"Ajwain, Ajwain Husk; Arhar Whole / Tur (Red Gram), Tur/Arhar; Bajra; Carrot, Potato; Castor Seed, Ground Nut; Coconut, Grapes, Mango Raw; Cotton"
+2308,Gujarat,Jamnagar,Dhrol APMC,Arhar (Tur/Red Gram); Bajra; Castor Seed; Chana; Coriandar; Cotton; Cummin Seed(Jeera); Ground Nut; Jowar (Sorghum)
+1623,Gujarat,Jamnagar,Jam Jodhpur APMC,Arhar Whole / Tur (Red Gram); Castor Seed; Coriandar; Cotton; Cotton Seed; Cummin; Custard Apple; Grapes; Green Chilli; Pear; Red Gourd; Wheat
+437,Gujarat,Jamnagar,Jamnagar APMC,Ajwain; Ajwain Husk; Arhar Whole / Tur (Red Gram); Bajra; Carrot; Castor Seed; Coconut; Cotton; Grapes; Ground Nut; Mango Raw; Potato; Tur/Arhar
 2586,Gujarat,Jamnagar,Jodiya APMC,
 1103,Gujarat,Jamnagar,Kalawad APMC,
 2585,Gujarat,Jamnagar,Lalpur APMC,Chana (Bengal Gram); Cotton; Cummin; Ground Nut
 2298,Gujarat,Junagarh,Bhesan APMC,Chana; Coriander(Leaves ); Cotton; Cummin Seed(Jeera); Ground Nut; Wheat
-438,Gujarat,Junagarh,Junagadh APMC,"Apple -Rich Red Medium; Coriandar; Coriander Leaves; Cotton; Ground Nut, Sesame Seed; Tur/Arhar, Masoor, Chana (Bengal Gram)- Desi; Wheat"
+438,Gujarat,Junagarh,Junagadh APMC,Apple -Rich Red Medium; Chana (Bengal Gram)- Desi; Coriandar; Coriander Leaves; Cotton; Ground Nut; Masoor; Sesame Seed; Tur/Arhar; Wheat
 2567,Gujarat,Junagarh,"Junagadh(Veg,Yard, Junagadh) APMC",
 2299,Gujarat,Junagarh,Keshod APMC,Bajra; Ground Nut
 2594,Gujarat,Junagarh,Kodinar(Dollasa) APMC,
@@ -791,12 +791,12 @@ market_id,state_ut,district,market,commodities_reported
 2614,Gujarat,Kheda,Thasara(Dokar) APMC,
 2312,Gujarat,Kheda,Virpur APMC,
 1530,Gujarat,Mehsana,Becharaji APMC,
-1255,Gujarat,Mehsana,Kadi APMC,"Bajra, Paddy, Wheat; Castor Seed, Mustard Seed; Chana (Bengal Gram), Guar Seeds; Cummin, Sounf; Paddy"
+1255,Gujarat,Mehsana,Kadi APMC,Bajra; Castor Seed; Chana (Bengal Gram); Cummin; Guar Seeds; Mustard Seed; Paddy; Sounf; Wheat
 2593,Gujarat,Mehsana,Kadi(Kadi cotton Yard) APMC,
 442,Gujarat,Mehsana,Mehsana APMC,Guar Seeds; Mustard Seed; Wheat
 2772,Gujarat,Mehsana,Mehsana(Jornang) APMC,
 2773,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,
-1261,Gujarat,Mehsana,Unava APMC,"Castor Seed, Sesame Seed; Cotton"
+1261,Gujarat,Mehsana,Unava APMC,Castor Seed; Cotton; Sesame Seed
 58,Gujarat,Mehsana,Unjha APMC,
 1529,Gujarat,Mehsana,Vadnagar APMC,
 2606,Gujarat,Mehsana,Vadnagar(Kheralu) APMC,
@@ -806,7 +806,7 @@ market_id,state_ut,district,market,commodities_reported
 2770,Gujarat,Mehsana,Vijapur(Ladol) APMC,
 2771,Gujarat,Mehsana,Vijapur(Vegetable) APMC,
 59,Gujarat,Mehsana,Visnagar APMC,7801961072
-2638,Gujarat,Morbi,APMC HALVAD,"Arhar (Tur/Red Gram); Banana; Cashewnuts; Castor Seed, Ground Nut; Cluster Beans; Coriandar, Cummin Seed(Jeera); Cotton; Isbgol; Wheat"
+2638,Gujarat,Morbi,APMC HALVAD,Arhar (Tur/Red Gram); Banana; Cashewnuts; Castor Seed; Cluster Beans; Coriandar; Cotton; Cummin Seed(Jeera); Ground Nut; Isbgol; Wheat
 62,Gujarat,Morbi,Morbi APMC,Ajowain; Bajra; Cashewnut-Kaaju; Castor Seed; Coriander Leaves; Cotton; Isabgol; Tur/Arhar
 1616,Gujarat,Morbi,Vankaner APMC,
 3374,Gujarat,Morbi,Vankaner(Sub yard) APMC,
@@ -825,7 +825,7 @@ market_id,state_ut,district,market,commodities_reported
 1107,Gujarat,Panchmahals,Derol APMC,
 2575,Gujarat,Panchmahals,Derol(Adadara) APMC,
 2779,Gujarat,Panchmahals,Derol(Vejalpur) APMC,
-445,Gujarat,Panchmahals,Godhra APMC,"Arhar (Tur/Red Gram), Chana; Bajra, Maize, Wheat; Castor Seed, Soyabean; Paddy"
+445,Gujarat,Panchmahals,Godhra APMC,Arhar (Tur/Red Gram); Bajra; Castor Seed; Chana; Maize; Paddy; Soyabean; Wheat
 2778,Gujarat,Panchmahals,Godhra Kakanpur APMC,Paddy
 2574,Gujarat,Panchmahals,Godhra(Timbaroad) APMC,Paddy
 1541,Gujarat,Panchmahals,Gogamba APMC,Paddy
@@ -851,10 +851,10 @@ market_id,state_ut,district,market,commodities_reported
 1253,Gujarat,Rajkot,Dhoraji APMC,Castor Seed; Coriandar; Coriander(Leaves ); Cotton; Urad (Black Gram); Wheat
 61,Gujarat,Rajkot,Gondal APMC,Chana; Cotton; Ground Nut; Wheat
 2546,Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,
-780,Gujarat,Rajkot,JASDAN APMC,"Bajra, Jowar, Wheat; Broad Beans; Cotton; Ground Nut, Mustard Leaf; Tur/Arhar, Chana (Bengal Gram)"
+780,Gujarat,Rajkot,JASDAN APMC,Bajra; Broad Beans; Chana (Bengal Gram); Cotton; Ground Nut; Jowar; Mustard Leaf; Tur/Arhar; Wheat
 1617,Gujarat,Rajkot,Jamkandorna APMC,Wheat
 2591,Gujarat,Rajkot,Jasdan(Vichhiya) APMC,
-1615,Gujarat,Rajkot,Jetpur(Dist.Rajkot) APMC,"Coriandar, Cummin; Cotton; Ground Nut; Onion Red; Wheat"
+1615,Gujarat,Rajkot,Jetpur(Dist.Rajkot) APMC,Coriandar; Cotton; Cummin; Ground Nut; Onion Red; Wheat
 60,Gujarat,Rajkot,Rajkot APMC,Cashewnut-Kaaju; Castor Seed; Chilli-Super10; Cotton-Loose; Grapes; Red Gourd; Wheat-Bhansi; White Peas
 2545,Gujarat,Rajkot,Rajkot(Veg.Sub Yard) APMC,
 781,Gujarat,Rajkot,Upleta APMC,Castor Seed; Chana Pkv2; Coriandar; Cotton; Wheat
@@ -867,7 +867,7 @@ market_id,state_ut,district,market,commodities_reported
 447,Gujarat,Sabarkantha,Himatnagar APMC,
 2564,Gujarat,Sabarkantha,Himatnagar(Gambhoi) APMC,
 2565,Gujarat,Sabarkantha,Himatnagar(Veg.Market Himatnagar) APMC,
-782,Gujarat,Sabarkantha,Idar APMC,"Bajra, Jowar, Maize; Castor Seed, Ground Nut; Grapefruit; Guar Seeds, Green Gram"
+782,Gujarat,Sabarkantha,Idar APMC,Bajra; Castor Seed; Grapefruit; Green Gram; Ground Nut; Guar Seeds; Jowar; Maize
 2589,Gujarat,Sabarkantha,Idar(Jadar) APMC,
 2587,Gujarat,Sabarkantha,Khedbrahma(Lambadia) APMC,
 2588,Gujarat,Sabarkantha,Khedbrahma(Posina) APMC,
@@ -889,7 +889,7 @@ market_id,state_ut,district,market,commodities_reported
 1547,Gujarat,Surat,Kosamba APMC,Ground Nut; Paddy; Tur/Arhar
 2793,Gujarat,Surat,Kosamba(Vankal) APMC,
 2794,Gujarat,Surat,Kosamba(Zangvav) APMC,
-1546,Gujarat,Surat,Mahuva APMC,"Lady Finger, Pointed Gourd (Parwal)"
+1546,Gujarat,Surat,Mahuva APMC,Lady Finger; Pointed Gourd (Parwal)
 2622,Gujarat,Surat,Mahuva(Anaval) APMC,
 1686,Gujarat,Surat,Mandvi APMC,Banana; Bitter Gourd; Paddy; Wheat
 2580,Gujarat,Surat,Mandvi(Amba Paradi) APMC,
@@ -928,7 +928,7 @@ market_id,state_ut,district,market,commodities_reported
 2788,Gujarat,Vadodara(Baroda),Savli(Desar) APMC,
 2618,Gujarat,Vadodara(Baroda),Savli(Samlaya) APMC,
 2286,Gujarat,Vadodara(Baroda),Shinor APMC,
-52,Gujarat,Vadodara(Baroda),Vadodara APMC,"Capsicum Onion Red Potato Sweet, Potato; Chilli Badiga; Green Chilli; Green Gram Hybrid; Wheat"
+52,Gujarat,Vadodara(Baroda),Vadodara APMC,Capsicum Onion Red Potato Sweet; Chilli Badiga; Green Chilli; Green Gram Hybrid; Potato; Wheat
 2786,Gujarat,Vadodara(Baroda),Vadodara(Navapura) APMC,
 2551,Gujarat,Vadodara(Baroda),Vadodara(Sayajipura) APMC,
 2287,Gujarat,Vadodara(Baroda),Vagodiya APMC,Paddy
@@ -941,152 +941,152 @@ market_id,state_ut,district,market,commodities_reported
 2781,Gujarat,Valsad,Pardi(Vapi) APMC,
 435,Gujarat,Valsad,Valsad APMC,9825558242
 2583,Gujarat,Valsad,Valsad(Dungari) APMC,
-1108,Haryana,Ambala,Ambala Cantt. APMC,"Green Chilli, Ladies Finger; Maize; Mustard Seed; Mustard Seeds, Sunflower; Paddy, Wheat, Maize; Potato"
+1108,Haryana,Ambala,Ambala Cantt. APMC,Green Chilli; Ladies Finger; Maize; Mustard Seed; Mustard Seeds; Paddy; Potato; Sunflower; Wheat
 73,Haryana,Ambala,Ambala City APMC,Paddy
 2441,Haryana,Ambala,Ambala City(Subji Mandi) APMC,
 1805,Haryana,Ambala,Barara APMC,Paddy
-1806,Haryana,Ambala,Mullana APMC,"Maize, Paddy; Mustard Seed; Paddy"
+1806,Haryana,Ambala,Mullana APMC,Maize; Mustard Seed; Paddy
 2442,Haryana,Ambala,Mullana(saha) APMC,Paddy
 1807,Haryana,Ambala,Naneola APMC,Paddy
-1808,Haryana,Ambala,Naraingarh APMC,"Apple, Banana, Grapes, Kinnow, Pomegranate; Bottle Gourd, Carrot, Cauliflower, Potato, Tomato; Chilli, Coriandar, Garlic, Ginger; Maize; Mustard Seed; Paddy; Peas Green"
-1809,Haryana,Ambala,Shahzadpur APMC,"Apple, Kinnow; Bottle Gourd, Brinjal, Cauliflower, Green Chilli, Potato; Garlic, Ginger, Coriandar; Maize; Mustard Seed, Sun Flower; Paddy; Peas Green"
+1808,Haryana,Ambala,Naraingarh APMC,Apple; Banana; Bottle Gourd; Carrot; Cauliflower; Chilli; Coriandar; Garlic; Ginger; Grapes; Kinnow; Maize; Mustard Seed; Paddy; Peas Green; Pomegranate; Potato; Tomato
+1809,Haryana,Ambala,Shahzadpur APMC,Apple; Bottle Gourd; Brinjal; Cauliflower; Coriandar; Garlic; Ginger; Green Chilli; Kinnow; Maize; Mustard Seed; Paddy; Peas Green; Potato; Sun Flower
 1816,Haryana,Bhiwani,Behal APMC,
-453,Haryana,Bhiwani,Bhiwani APMC,"Bajra, Barley, Paddy & Wheat; Bottle Gourd, Brinjal, Onion, Tomato, Potato, Tinda, Etc.; Channa, Guar Seeds; Chikoo, Grapes, Kinnow, Papaya, Watermelon, Etc.; Coriander, Garlic; Cotton; Cotton Seed, Mustard Seed"
+453,Haryana,Bhiwani,Bhiwani APMC,Bajra; Barley; Bottle Gourd; Brinjal; Channa; Chikoo; Coriander; Cotton; Cotton Seed; Etc.; Garlic; Grapes; Guar Seeds; Kinnow; Mustard Seed; Onion; Paddy & Wheat; Papaya; Potato; Tinda; Tomato; Watermelon
 1109,Haryana,Bhiwani,Ch. Dadri APMC,
 1817,Haryana,Bhiwani,Jui APMC,
 1818,Haryana,Bhiwani,Loharu APMC,
-1820,Haryana,Bhiwani,Siwani APMC,"Bajra, Barley, Maize, Wheat; Chana; Cotton; Mustard Seed, Guar Seeds, Moong Whole"
+1820,Haryana,Bhiwani,Siwani APMC,Bajra; Barley; Chana; Cotton; Guar Seeds; Maize; Moong Whole; Mustard Seed; Wheat
 1819,Haryana,Bhiwani,Tosham APMC,
 1110,Haryana,Faridabad,Ballabhgarh APMC,Paddy
-4664,Haryana,Faridabad,Faridabad APMC,"Bottle Gourd, Brinjal, Beans, Etc.; Chilly, Ginger; Grapes, Apple, Guava, Etc.; Guar Seeds, Peas Shelling"
+4664,Haryana,Faridabad,Faridabad APMC,Apple; Beans; Bottle Gourd; Brinjal; Chilly; Etc.; Ginger; Grapes; Guar Seeds; Guava; Peas Shelling
 2910,Haryana,Faridabad,"New Grain Market , Faridabad APMC",
-1831,Haryana,Fatehabad,Bhattu Kalan APMC,"Bajra, Barley; Channa, Guar Seeds; Cotton; Ground Nut, Mustard; Paddy"
+1831,Haryana,Fatehabad,Bhattu Kalan APMC,Bajra; Barley; Channa; Cotton; Ground Nut; Guar Seeds; Mustard; Paddy
 1832,Haryana,Fatehabad,Bhuna APMC,Paddy
 1835,Haryana,Fatehabad,Dharsul APMC,Paddy
-75,Haryana,Fatehabad,Fatehabad APMC,"Barley, Paddy, Wheat; Cotton; Cotton Seed, Mustard Seed; Cucumber, Cauliflower, Onion Red; Garlic; Guar Seeds"
-1833,Haryana,Fatehabad,Jakhal APMC,"Apple, Kinnow, Orange; Carrot, Cucumbar, Raddish, Spinach; Coriandar, Ginger; Moong Whole, Peas Green; Paddy, Maize"
+75,Haryana,Fatehabad,Fatehabad APMC,Barley; Cauliflower; Cotton; Cotton Seed; Cucumber; Garlic; Guar Seeds; Mustard Seed; Onion Red; Paddy; Wheat
+1833,Haryana,Fatehabad,Jakhal APMC,Apple; Carrot; Coriandar; Cucumbar; Ginger; Kinnow; Maize; Moong Whole; Orange; Paddy; Peas Green; Raddish; Spinach
 1834,Haryana,Fatehabad,Ratia APMC,Cotton; Paddy
-807,Haryana,Fatehabad,Tohana APMC,"Barley, Paddy, Maize; Chilli; Cotton; Guar Seeds; Mustard Seed; Paddy"
+807,Haryana,Fatehabad,Tohana APMC,Barley; Chilli; Cotton; Guar Seeds; Maize; Mustard Seed; Paddy
 2443,Haryana,Fatehabad,Tohana(New Veg Market) APMC,
 1823,Haryana,Gurgaon,Farukh Nagar APMC,
-459,Haryana,Gurgaon,Gurgaon APMC,"Chilly; Mango, Apple, Pomegranate, Etc.; Tomato, Potato, Cauliflower, Etc."
+459,Haryana,Gurgaon,Gurgaon APMC,Apple; Cauliflower; Chilly; Etc.; Mango; Pomegranate; Potato; Tomato
 1825,Haryana,Gurgaon,Pataudi APMC,
 1111,Haryana,Gurgaon,Sohna APMC,Paddy
-77,Haryana,Hissar,Adampur APMC,"Barley; Cotton; Guar Seeds, Chana, Moong Whole; Mustard Seeds; Paddy"
+77,Haryana,Hissar,Adampur APMC,Barley; Chana; Cotton; Guar Seeds; Moong Whole; Mustard Seeds; Paddy
 2447,Haryana,Hissar,Adampur(Agroha) APMC,
-1828,Haryana,Hissar,Barwala(Hisar) APMC,"Bajra, Barley, Paddy, Wheat; Barley, Paddy, Wheat; Bitter Gourd, Bottle Gourd.; Cotton; Ground Nut,; Guar Seeds; Mustard; Paddy"
+1828,Haryana,Hissar,Barwala(Hisar) APMC,Bajra; Barley; Bitter Gourd; Bottle Gourd.; Cotton; Ground Nut; Guar Seeds; Mustard; Paddy; Wheat
 2446,Haryana,Hissar,Bass APMC,Paddy
-1112,Haryana,Hissar,Hansi APMC,"Barley, Paddy, Wheat; Cauliflower; Cotton; Kinnow; Mustard Seed; Paddy"
+1112,Haryana,Hissar,Hansi APMC,Barley; Cauliflower; Cotton; Kinnow; Mustard Seed; Paddy; Wheat
 2445,Haryana,Hissar,Hansi(Sisai) APMC,Paddy
 78,Haryana,Hissar,Hissar APMC,
 1830,Haryana,Hissar,Narnaund APMC,Cotton; Paddy
-1829,Haryana,Hissar,Uklana APMC,"Barley, Paddy; Bottle Gourd, Ladies Finger, Cucumbar; Cotton; Guar Seeds; Guava; Mustard Seed; Paddy"
+1829,Haryana,Hissar,Uklana APMC,Barley; Bottle Gourd; Cotton; Cucumbar; Guar Seeds; Guava; Ladies Finger; Mustard Seed; Paddy
 1865,Haryana,Jhajar,Bahadurgarh APMC,
 3363,Haryana,Jhajar,Beri APMC,Paddy
-456,Haryana,Jhajar,Jhajjar APMC,"Apple, Mango, Kinnow; Bajra, Barley, Paddy; Bottle Gourd, Onion, Tomato; Coriandar, Ginger; Mustard Seed; Peas Green"
-460,Haryana,Jind,Jind APMC,"Cauliflower, Lemon, Onion, Potato, Tomato; Cotton; Mustard Seed; Paddy, Wheat"
+456,Haryana,Jhajar,Jhajjar APMC,Apple; Bajra; Barley; Bottle Gourd; Coriandar; Ginger; Kinnow; Mango; Mustard Seed; Onion; Paddy; Peas Green; Tomato
+460,Haryana,Jind,Jind APMC,Cauliflower; Cotton; Lemon; Mustard Seed; Onion; Paddy; Potato; Tomato; Wheat
 1836,Haryana,Jind,Jullana APMC,
-79,Haryana,Jind,Narwana APMC,"Cotton; Mustard Seed; Paddy; Potato, Raddish"
+79,Haryana,Jind,Narwana APMC,Cotton; Mustard Seed; Paddy; Potato; Raddish
 2924,Haryana,Jind,"New Grain Market , Jind APMC",Paddy
 1837,Haryana,Jind,Pillukhera APMC,Paddy
-80,Haryana,Jind,Safidon APMC,"Ajwain; Brinjal, Cauliflower, Potato, Tomato; Carrot, Potato, Tomato; Garlic, Ginger; Mustard Seed; Paddy; Peas Green"
-1838,Haryana,Jind,Uchana APMC,"Barley, Paddy; Chana, Guar Seeds; Cotton; Mustard Seed; Paddy"
-84,Haryana,Kaithal,Cheeka APMC,"Cabbage, Carrot, Potato, Etc; Paddy; Peas Green"
+80,Haryana,Jind,Safidon APMC,Ajwain; Brinjal; Carrot; Cauliflower; Garlic; Ginger; Mustard Seed; Paddy; Peas Green; Potato; Tomato
+1838,Haryana,Jind,Uchana APMC,Barley; Chana; Cotton; Guar Seeds; Mustard Seed; Paddy
+84,Haryana,Kaithal,Cheeka APMC,Cabbage; Carrot; Etc; Paddy; Peas Green; Potato
 1839,Haryana,Kaithal,Dhand APMC,Paddy
-81,Haryana,Kaithal,Kaithal APMC,"Maize, Paddy, Wheat; Paddy"
+81,Haryana,Kaithal,Kaithal APMC,Maize; Paddy; Wheat
 1841,Haryana,Kaithal,Kalayat APMC,Coriander; Cotton; Mustard Seed; Paddy
-1843,Haryana,Kaithal,Pai APMC,"Paddy; Paddy, Wheat"
-1840,Haryana,Kaithal,Pundri APMC,"Bottle Gourd, Cauliflower, Tomato; Guava; Mustard Seed; Paddy; Peas Green"
+1843,Haryana,Kaithal,Pai APMC,Paddy; Wheat
+1840,Haryana,Kaithal,Pundri APMC,Bottle Gourd; Cauliflower; Guava; Mustard Seed; Paddy; Peas Green; Tomato
 2448,Haryana,Kaithal,Rajound APMC,Paddy
 1842,Haryana,Kaithal,Siwan APMC,Paddy
-83,Haryana,Karnal,Asandh APMC,"Bottle Gourd, Onion, Potato, Tomato; Ginger; Paddy; Paddy, Wheat"
+83,Haryana,Karnal,Asandh APMC,Bottle Gourd; Ginger; Onion; Paddy; Potato; Tomato; Wheat
 1844,Haryana,Karnal,Gharaunda APMC,Mustard Seeds; Paddy
-1845,Haryana,Karnal,Indri APMC,"Carrot, Cauliflower, Onion, Potato, Tomato; Coriandar, Ginger; Maize, Paddy; Mango, Musk Melon; Mustard Seed; Paddy; Peas Green"
+1845,Haryana,Karnal,Indri APMC,Carrot; Cauliflower; Coriandar; Ginger; Maize; Mango; Musk Melon; Mustard Seed; Onion; Paddy; Peas Green; Potato; Tomato
 1846,Haryana,Karnal,Jundla APMC,Paddy
 1847,Haryana,Karnal,Kunjpura APMC,Paddy
-2925,Haryana,Karnal,"New Grain Market(main), Karnal APMC","Bitter Gourd, Potato, Tomato; Garlic; Guava; Maize, Paddy, Wheat; Mustard Seed; Peas Green"
+2925,Haryana,Karnal,"New Grain Market(main), Karnal APMC",Bitter Gourd; Garlic; Guava; Maize; Mustard Seed; Paddy; Peas Green; Potato; Tomato; Wheat
 1848,Haryana,Karnal,Nigdu APMC,Paddy
-1849,Haryana,Karnal,Nilokheri APMC,"PADDY, WHEAT; Paddy"
-1850,Haryana,Karnal,Nissing APMC,"CAULIFLOWER, PUMPKIN, SPINACH, TOMATO; PADDY; PEAS GREEN; Paddy"
+1849,Haryana,Karnal,Nilokheri APMC,PADDY; Paddy; WHEAT
+1850,Haryana,Karnal,Nissing APMC,CAULIFLOWER; PADDY; PEAS GREEN; PUMPKIN; Paddy; SPINACH; TOMATO
 82,Haryana,Karnal,Tarori APMC,
 1856,Haryana,Kurukshetra,Babain APMC,Paddy
 88,Haryana,Kurukshetra,Iamailabad APMC,Paddy
-85,Haryana,Kurukshetra,Ladwa APMC,"Banana, Grapes, Kinnow; Carrot, Cauliflower, Tomato, Potato; Coriandar; Maize, Paddy, Wheat; Mustard Seed; Paddy; Peas Green"
-86,Haryana,Kurukshetra,Pehowa APMC,"Cauliflower, Cucumba, Potato, Tomato; Maize, Paddy; Paddy; Peas Green"
+85,Haryana,Kurukshetra,Ladwa APMC,Banana; Carrot; Cauliflower; Coriandar; Grapes; Kinnow; Maize; Mustard Seed; Paddy; Peas Green; Potato; Tomato; Wheat
+86,Haryana,Kurukshetra,Pehowa APMC,Cauliflower; Cucumba; Maize; Paddy; Peas Green; Potato; Tomato
 2449,Haryana,Kurukshetra,Pehowa(Gumthala Gahru) APMC,Paddy
-1855,Haryana,Kurukshetra,Pipli APMC,"Maize, Paddy, Wheat; Onion, Potato; Paddy"
+1855,Haryana,Kurukshetra,Pipli APMC,Maize; Onion; Paddy; Potato; Wheat
 89,Haryana,Kurukshetra,Shahabad APMC,Paddy
-87,Haryana,Kurukshetra,Thanesar APMC,"Cauliflower; Maize, Paddy; Peas Green"
-1857,Haryana,Mahendragarh-Narnaul,Ateli APMC,"Bajra, Wheat; Cotton; Guar Seeds; Mustard"
+87,Haryana,Kurukshetra,Thanesar APMC,Cauliflower; Maize; Paddy; Peas Green
+1857,Haryana,Mahendragarh-Narnaul,Ateli APMC,Bajra; Cotton; Guar Seeds; Mustard; Wheat
 1858,Haryana,Mahendragarh-Narnaul,Khanina APMC,
-1113,Haryana,Mahendragarh-Narnaul,Mohindergarh APMC,"Barley; Kinnow, Apple, Pear; Moong Whole,"
-458,Haryana,Mahendragarh-Narnaul,Narnaul APMC,"Apple, Banana; Bajra, Wheat; Brinjal, Cauliflower, Tomato, Raddish; Chana, Guar Seeds; Cotton; Ginger, Chilli; Mustard Seed"
+1113,Haryana,Mahendragarh-Narnaul,Mohindergarh APMC,Apple; Barley; Kinnow; Moong Whole; Pear
+458,Haryana,Mahendragarh-Narnaul,Narnaul APMC,Apple; Bajra; Banana; Brinjal; Cauliflower; Chana; Chilli; Cotton; Ginger; Guar Seeds; Mustard Seed; Raddish; Tomato; Wheat
 2444,Haryana,Mewat,FerozpurZirkha(Nagina) APMC,
 1822,Haryana,Mewat,Hathin APMC,Paddy
-1824,Haryana,Mewat,Nuh APMC,"Bajra, Paddy, Wheat; Carrot, Cauliflower, Tomato; Cotton; Mustard Seed"
-1826,Haryana,Mewat,Punhana APMC,"Bajra, Barley, Jowar, Paddy, Wheat; Chana, Guar Seeds; Cotton; Mustard Seed; Paddy"
-1827,Haryana,Mewat,Tauru APMC,"Banana, Mango; Barley, Bajra, Wheat; Bottle Gourd, Brinjal, Cauliflower; Chilli; Mustard Seed; Peas Green"
+1824,Haryana,Mewat,Nuh APMC,Bajra; Carrot; Cauliflower; Cotton; Mustard Seed; Paddy; Tomato; Wheat
+1826,Haryana,Mewat,Punhana APMC,Bajra; Barley; Chana; Cotton; Guar Seeds; Jowar; Mustard Seed; Paddy; Wheat
+1827,Haryana,Mewat,Tauru APMC,Bajra; Banana; Barley; Bottle Gourd; Brinjal; Cauliflower; Chilli; Mango; Mustard Seed; Peas Green; Wheat
 1821,Haryana,Palwal,Hassanpur APMC,Paddy
-74,Haryana,Palwal,Hodal APMC,"Bajra, Barley, Paddy, Wheat; Cotton; Moong Whole; Musk Melon; Mustard Seed"
-461,Haryana,Palwal,Palwal APMC,"Bajra, Barley, Paddy, Wheat; Cauliflower, Bottle Gourd, Cauliflower; Cotton; Guar Seeds, Moong Whole,; Musk Melon; Mustard Seed"
-1804,Haryana,Panchkula,Barwala APMC,"Apple, Banana; Cabbage, Capsicum, Cauliflower, Carrot, Etc.; Coriander, Ginger; Maize; Paddy; Peas Green"
-2926,Haryana,Panchkula,"New Grain Market , Panchkula APMC","Apple, Kinnow, Mango; Bottle Gourd, Cauliflower, Cucumbar, Onion, Tomato; Coriandar, Garlic, Ginger; Mustard Seed; Paddy; Peas Green; Sweet Corn"
+74,Haryana,Palwal,Hodal APMC,Bajra; Barley; Cotton; Moong Whole; Musk Melon; Mustard Seed; Paddy; Wheat
+461,Haryana,Palwal,Palwal APMC,Bajra; Barley; Bottle Gourd; Cauliflower; Cotton; Guar Seeds; Moong Whole; Musk Melon; Mustard Seed; Paddy; Wheat
+1804,Haryana,Panchkula,Barwala APMC,Apple; Banana; Cabbage; Capsicum; Carrot; Cauliflower; Coriander; Etc.; Ginger; Maize; Paddy; Peas Green
+2926,Haryana,Panchkula,"New Grain Market , Panchkula APMC",Apple; Bottle Gourd; Cauliflower; Coriandar; Cucumbar; Garlic; Ginger; Kinnow; Mango; Mustard Seed; Onion; Paddy; Peas Green; Sweet Corn; Tomato
 2451,Haryana,Panchkula,Panchkul(Kalka) APMC,
-1803,Haryana,Panchkula,Raipur Rani APMC,"Bajra, Maize; Cabbage, Potato, Tomato; Coriandar, Garlic, Ginger; Guava, Mango; Mustard Seed; Peas Green"
+1803,Haryana,Panchkula,Raipur Rani APMC,Bajra; Cabbage; Coriandar; Garlic; Ginger; Guava; Maize; Mango; Mustard Seed; Peas Green; Potato; Tomato
 1854,Haryana,Panipat,Bapauli APMC,Paddy
 1851,Haryana,Panipat,Israna APMC,Wheat
-1852,Haryana,Panipat,Madlauda APMC,"Carrot, Potato, Tomato; Paddy; Peas Green; Water Melon"
-452,Haryana,Panipat,Panipat APMC,"Cauliflower, Cucumbar, Potato, Tomato; Mustard Seed; Paddy; Paddy, Wheat"
+1852,Haryana,Panipat,Madlauda APMC,Carrot; Paddy; Peas Green; Potato; Tomato; Water Melon
+452,Haryana,Panipat,Panipat APMC,Cauliflower; Cucumbar; Mustard Seed; Paddy; Potato; Tomato; Wheat
 2450,Haryana,Panipat,Panipat(Babarpur) APMC,Paddy
 1853,Haryana,Panipat,Samalkha APMC,
-1859,Haryana,Rewari,Kosli APMC,"Bajra, Barley, Wheat; Bottle Gourd, Carrot, Raddish, Onion, Potato, Tomato; Coriandar, Ginger; Grapes, Mango, Water Melon; Peas Green"
-457,Haryana,Rewari,Rewari APMC,"Bajra, Barley, Paddy, Wheat; Cotton; Guar Seeds; Mustard Seed; Paddy"
-1860,Haryana,Rohtak,Meham,"Bottle Gourd, Cucumbar, Onion, Potato, Tomato; Cotton; Guava, Musk Melon, Water Melon; Mustard Seed; Paddy; Peas Green"
-455,Haryana,Rohtak,Rohtak APMC,"Bajra, Barley, Paddy, Wheat; Bottle Gourd, Cauliflower, Pumpkin; Chana; Coriandar; Cotton; Mustard; Paddy"
+1859,Haryana,Rewari,Kosli APMC,Bajra; Barley; Bottle Gourd; Carrot; Coriandar; Ginger; Grapes; Mango; Onion; Peas Green; Potato; Raddish; Tomato; Water Melon; Wheat
+457,Haryana,Rewari,Rewari APMC,Bajra; Barley; Cotton; Guar Seeds; Mustard Seed; Paddy; Wheat
+1860,Haryana,Rohtak,Meham,Bottle Gourd; Cotton; Cucumbar; Guava; Musk Melon; Mustard Seed; Onion; Paddy; Peas Green; Potato; Tomato; Water Melon
+455,Haryana,Rohtak,Rohtak APMC,Bajra; Barley; Bottle Gourd; Cauliflower; Chana; Coriandar; Cotton; Mustard; Paddy; Pumpkin; Wheat
 2452,Haryana,Rohtak,Rohtak(Kalanaur) APMC,
 1861,Haryana,Rohtak,Sampla APMC,
-93,Haryana,Sirsa,Dabwali APMC,"Barley, Paddy.; Channa, Guar Seeds; Cotton; Mustard Seeds; Paddy"
+93,Haryana,Sirsa,Dabwali APMC,Barley; Channa; Cotton; Guar Seeds; Mustard Seeds; Paddy; Paddy.
 2456,Haryana,Sirsa,Dabwali(Chautala) APMC,Paddy
 1862,Haryana,Sirsa,Ding APMC,Paddy
-91,Haryana,Sirsa,Ellanabad APMC,"Bajra, Barley, Paddy, Wheat; Cotton; Paddy"
-92,Haryana,Sirsa,KALANWALIAPMC,"Bajra, Barley, Wheat; Cotton; Guar Seeds; Mustard Seed; Paddy"
+91,Haryana,Sirsa,Ellanabad APMC,Bajra; Barley; Cotton; Paddy; Wheat
+92,Haryana,Sirsa,KALANWALIAPMC,Bajra; Barley; Cotton; Guar Seeds; Mustard Seed; Paddy; Wheat
 2455,Haryana,Sirsa,Kalawali(Odhan) APMC,Paddy
 2886,Haryana,Sirsa,"New Grain Market , Sirsa APMC",Paddy
 1863,Haryana,Sirsa,Rania APMC,Chana; Cotton; Paddy
 2454,Haryana,Sirsa,Rania(Jiwan nagar) APMC,
-90,Haryana,Sirsa,Sirsa APMC,"Arhar, Chana, Guar Seeds,; Barley, Paddy, Wheat; Cotton; Mustard Seed"
+90,Haryana,Sirsa,Sirsa APMC,Arhar; Barley; Chana; Cotton; Guar Seeds; Mustard Seed; Paddy; Wheat
 2453,Haryana,Sirsa,Sirsa(Malekan) APMC,Paddy
-1864,Haryana,Sonipat,Ganaur APMC,"Kinnow, Watermelon; Mustard Seeds; Paddy; Tomato, Potato,"
-1079,Haryana,Sonipat,Gohana APMC,"Chilly.; Grapes, Apple, Kinnow, Etc; Mustard Seeds; Paddy; Tomato, Potato, Bottle Gourd, Etc"
+1864,Haryana,Sonipat,Ganaur APMC,Kinnow; Mustard Seeds; Paddy; Potato; Tomato; Watermelon
+1079,Haryana,Sonipat,Gohana APMC,Apple; Bottle Gourd; Chilly.; Etc; Grapes; Kinnow; Mustard Seeds; Paddy; Potato; Tomato
 2457,Haryana,Sonipat,Kharkhoda APMC,
 2887,Haryana,Sonipat,"New Grain Market , Sonipat APMC",Paddy
-454,Haryana,Sonipat,Sonepat APMC,"Bajra, Paddy, Wheat; Bottle Gourd, Carrot, Cauliflower; Grapes, Orange; Mustard Seed"
+454,Haryana,Sonipat,Sonepat APMC,Bajra; Bottle Gourd; Carrot; Cauliflower; Grapes; Mustard Seed; Orange; Paddy; Wheat
 1815,Haryana,Yamuna Nagar,Bilaspur APMC,Paddy
-2458,Haryana,Yamuna Nagar,Chhachhrauli(Khizrabad) APMC,"Bottle Gourd, Cauliflower, Cucumber, Etc.; Ginger; Mango, Guava, Muskmelon, Pear, Etc.; Paddy; Peas Green"
+2458,Haryana,Yamuna Nagar,Chhachhrauli(Khizrabad) APMC,Bottle Gourd; Cauliflower; Cucumber; Etc.; Ginger; Guava; Mango; Muskmelon; Paddy; Pear; Peas Green
 1811,Haryana,Yamuna Nagar,Chhachrauli APMC,Paddy
 1810,Haryana,Yamuna Nagar,Jagadhri APMC,
 1812,Haryana,Yamuna Nagar,Mustafabad APMC,
 1814,Haryana,Yamuna Nagar,Radaur APMC,
-1813,Haryana,Yamuna Nagar,Sadhaura APMC,"Banana, Mango, Kinnow; Cauliflower, Cucumbar, Ladies Finger; Chilli, Coriandar, Garlic, Ginger; Maize; Peas Green"
-451,Haryana,Yamuna Nagar,Yamuna Nagar APMC,"Bottle Gourd, Cauliflower, Potato, Tomato; Ginger; Peas Green; Sweet Corn"
+1813,Haryana,Yamuna Nagar,Sadhaura APMC,Banana; Cauliflower; Chilli; Coriandar; Cucumbar; Garlic; Ginger; Kinnow; Ladies Finger; Maize; Mango; Peas Green
+451,Haryana,Yamuna Nagar,Yamuna Nagar APMC,Bottle Gourd; Cauliflower; Ginger; Peas Green; Potato; Sweet Corn; Tomato
 464,Himachal Pradesh,Bilaspur,PMY Bilaspur,
 2520,Himachal Pradesh,Bilaspur,SMY Namhol,
-463,Himachal Pradesh,Chamba,PMY Chamba,"Kinnow, Banana, Grapes; Potato, Tomato, Peas green"
-466,Himachal Pradesh,Hamirpur,PMY Hamirpur,"Bottle gourd, Cauliflower, Cucumber, Spinach; Mango, Litchi, Guava, Pear"
+463,Himachal Pradesh,Chamba,PMY Chamba,Banana; Grapes; Kinnow; Peas green; Potato; Tomato
+466,Himachal Pradesh,Hamirpur,PMY Hamirpur,Bottle gourd; Cauliflower; Cucumber; Guava; Litchi; Mango; Pear; Spinach
 3532,Himachal Pradesh,Hamirpur,SMY Jahu,
 2521,Himachal Pradesh,Hamirpur,SMY Nadaun,
-69,Himachal Pradesh,Kangra,PMY Kangra,"Litchi, Mango, Kinnow; Raddish, Cucumber, Cauliflower"
+69,Himachal Pradesh,Kangra,PMY Kangra,Cauliflower; Cucumber; Kinnow; Litchi; Mango; Raddish
 2526,Himachal Pradesh,Kangra,SMY Baijnath,
 3444,Himachal Pradesh,Kangra,SMY Dharamshala,
 2529,Himachal Pradesh,Kangra,SMY Jaisinghpur,
 2528,Himachal Pradesh,Kangra,SMY Jassur,
 3149,Himachal Pradesh,Kangra,SMY Jwalaji,
 2527,Himachal Pradesh,Kangra,SMY Nagrota Bagwan,
-468,Himachal Pradesh,Kangra,SMY Palampur,"Banana, Papaya, Mousambi; Tomato, Potato, Onion"
+468,Himachal Pradesh,Kangra,SMY Palampur,Banana; Mousambi; Onion; Papaya; Potato; Tomato
 70,Himachal Pradesh,Kullu,PMY Kullu,
 3041,Himachal Pradesh,Kullu,SMY Bandrol,
 4400,Himachal Pradesh,Kullu,SMY Banjar,
-471,Himachal Pradesh,Kullu,SMY Bhuntar,"Apple, Plum, Pomegranate; Cauliflower, Peas Green, Tomato"
+471,Himachal Pradesh,Kullu,SMY Bhuntar,Apple; Cauliflower; Peas Green; Plum; Pomegranate; Tomato
 2523,Himachal Pradesh,Kullu,SMY Chauri Bihal,
 3150,Himachal Pradesh,Kullu,SMY Khegsu,
 2522,Himachal Pradesh,Kullu,SMY Patli Kulh,
@@ -1095,13 +1095,13 @@ market_id,state_ut,district,market,commodities_reported
 3040,Himachal Pradesh,Mandi,SMY Chail Chowk,
 465,Himachal Pradesh,Mandi,SMY Dhanotu,
 4402,Himachal Pradesh,Mandi,SMY Jogindernagar,
-2524,Himachal Pradesh,Mandi,SMY Takoli,"Apple, Pear, Plum; Cauliflower,"
-467,Himachal Pradesh,Shimla,PMY Dhalli Shimla,"Apple; Peas green, Cabbage, Cauliflower"
+2524,Himachal Pradesh,Mandi,SMY Takoli,Apple; Cauliflower; Pear; Plum
+467,Himachal Pradesh,Shimla,PMY Dhalli Shimla,Apple; Cabbage; Cauliflower; Peas green
 4404,Himachal Pradesh,Shimla,SMY Bhattakufar,
 4405,Himachal Pradesh,Shimla,SMY Kharapather,
 4403,Himachal Pradesh,Shimla,SMY Mehndli,
 2538,Himachal Pradesh,Shimla,SMY Nerwa,
-4406,Himachal Pradesh,Shimla,SMY Parala,"Apple, Pear, Apricot, Cherry; Cauliflower, Tomato, Cabbage"
+4406,Himachal Pradesh,Shimla,SMY Parala,Apple; Apricot; Cabbage; Cauliflower; Cherry; Pear; Tomato
 2511,Himachal Pradesh,Shimla,SMY Rampur,
 3042,Himachal Pradesh,Shimla,SMY Rohroo,
 2512,Himachal Pradesh,Shimla,SMY Theog,
@@ -1114,7 +1114,7 @@ market_id,state_ut,district,market,commodities_reported
 2516,Himachal Pradesh,Solan,SMY Parwanoo,
 4408,Himachal Pradesh,Solan,SMY Wakhnaghat,
 462,Himachal Pradesh,Una,PMY Una,
-3039,Himachal Pradesh,Una,SMY Santoshgarh,"Cauliflower, Raddish, Cucurbits(Cucum ber, Pumpkin, Bottlegourd); Muskmelon, Watermelon, Kinnow"
+3039,Himachal Pradesh,Una,SMY Santoshgarh,Bottlegourd); Cauliflower; Cucurbits(Cucum ber; Kinnow; Muskmelon; Pumpkin; Raddish; Watermelon
 4407,Himachal Pradesh,Una,SMY Takarla,
 3500,Jammu and Kashmir,Anantnag,Batengoo Anantnag (F&V),
 4399,Jammu and Kashmir,Anantnag,Jablipora Anantnag (F&V),
@@ -1123,7 +1123,7 @@ market_id,state_ut,district,market,commodities_reported
 474,Jammu and Kashmir,Budgam,Zaloosa-Chararishrief (F&V),
 2260,Jammu and Kashmir,Ganderbal,Market Administrative Committee Zazna,
 95,Jammu and Kashmir,Jammu,Akhnoor (F&V),
-472,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,"Apple, Peach, Plum; Cauliflower, Cabbage, Tomato"
+472,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Apple; Cabbage; Cauliflower; Peach; Plum; Tomato
 2173,Jammu and Kashmir,Kathua,Kathua (F&V),
 2169,Jammu and Kashmir,Kulgam,Kulgam (F&V),
 475,Jammu and Kashmir,Kupwara,Bumhama Kupwara (F&V),
@@ -1138,32 +1138,32 @@ market_id,state_ut,district,market,commodities_reported
 1875,Jharkhand,Bokaro,Bermo APMC,
 481,Jharkhand,Bokaro,Bokaro (Chas) APMC,
 3681,Jharkhand,Chatra,Chatra APMC,
-28,Jharkhand,Deogarh,Deoghar APMC,"Banana, Jack Fruit, Mango, Papaya, Watermelon; Garlic; Maize, Paddy; Onion, Tomato, Potato, Lady Finger, Cabbage, Brinjal"
+28,Jharkhand,Deogarh,Deoghar APMC,Banana; Brinjal; Cabbage; Garlic; Jack Fruit; Lady Finger; Maize; Mango; Onion; Paddy; Papaya; Potato; Tomato; Watermelon
 1882,Jharkhand,Deogarh,Madhupur APMC,
-29,Jharkhand,Dhanbad,Dhanbad APMC,"Banana, Mango; Cabbage, Onion, Potato, Carrot, Brinjal, Lady Finger; Chana, Peas; Chilli, Cumin, Garlic; Mahua Flower; Maize, Paddy,"
-30,Jharkhand,Dumka,Dumka APMC,"Guava, Jack Fruit, Papaya; Lobia, Peas Green; Maize, Paddy"
+29,Jharkhand,Dhanbad,Dhanbad APMC,Banana; Brinjal; Cabbage; Carrot; Chana; Chilli; Cumin; Garlic; Lady Finger; Mahua Flower; Maize; Mango; Onion; Paddy; Peas; Potato
+30,Jharkhand,Dumka,Dumka APMC,Guava; Jack Fruit; Lobia; Maize; Paddy; Papaya; Peas Green
 1878,Jharkhand,East Singhbhum,Chakulia APMC,Paddy
-31,Jharkhand,East Singhbhum,Jamshedpur APMC,"Banana, Coconut, Pineapple, Watermelon; Chilli, Coriandar, Ginger; Mahua Flower; Na; Onion, Tomato, Potato, Lady; Paddy, Ragi; Peas Green (Pods)"
+31,Jharkhand,East Singhbhum,Jamshedpur APMC,Banana; Chilli; Coconut; Coriandar; Ginger; Lady; Mahua Flower; Na; Onion; Paddy; Peas Green (Pods); Pineapple; Potato; Ragi; Tomato; Watermelon
 480,Jharkhand,Garhwa,Gadhwah APMC,
-479,Jharkhand,Giridih,Giridih APMC,"Amla, Watermelon; Chilli; Mahua Flower; Paddy, Wheat,; Potato, Tomato, Onion, Cabbage, Brinjal, Cauliflower; Sal Seed"
+479,Jharkhand,Giridih,Giridih APMC,Amla; Brinjal; Cabbage; Cauliflower; Chilli; Mahua Flower; Onion; Paddy; Potato; Sal Seed; Tomato; Watermelon; Wheat
 1881,Jharkhand,Godda,Godda APMC,
-482,Jharkhand,Gumla,Gumla APMC,"Almond(Badam; Brinjal, Cabbage, Sweet Potato, Cauliflower, French Beans, Lady Finger; Mahua Flower; Maize, Paddy, Ragi; Peas Green (Pods)"
-33,Jharkhand,Hazaribagh,Hazaribagh APMC,"Ajwain, Chilli, Coriandar,; Amla, Watermelon, Watermelon; Channa; Ground Nut, Mustard Seed, Sal Seed; Mahua Flower; Maize, Paddy, Wheat; Potato, Tomato, Onion, Cabbage, Brinjal, Cauliflower, Raddish, Cucumbar"
-1874,Jharkhand,Hazaribagh,Ramgarh APMC,"Bitter Gourd, Onion, Potato, Cauliflower, Bitter Gourd; Ginger; Mahua Flower; Maize, Paddy Ragi; Peas Green (Pods); Water Melon"
+482,Jharkhand,Gumla,Gumla APMC,Almond(Badam; Brinjal; Cabbage; Cauliflower; French Beans; Lady Finger; Mahua Flower; Maize; Paddy; Peas Green (Pods); Ragi; Sweet Potato
+33,Jharkhand,Hazaribagh,Hazaribagh APMC,Ajwain; Amla; Brinjal; Cabbage; Cauliflower; Channa; Chilli; Coriandar; Cucumbar; Ground Nut; Mahua Flower; Maize; Mustard Seed; Onion; Paddy; Potato; Raddish; Sal Seed; Tomato; Watermelon; Wheat
+1874,Jharkhand,Hazaribagh,Ramgarh APMC,Bitter Gourd; Cauliflower; Ginger; Mahua Flower; Maize; Onion; Paddy Ragi; Peas Green (Pods); Potato; Water Melon
 1983,Jharkhand,Jamtara,Jamtara APMC,
-483,Jharkhand,Koderma,Koderma APMC,"Banana, Grapes, Lichi, Mango, Papaya; Channa, Lentil, Peas; Chilli, Garlic; Mahua Flower; Maize, Paddy, Wheat; Onion, Tomato, Potato, Lady Finger, Cabbage, Brinjal, Bottle Gourd, Bitter Gourd"
+483,Jharkhand,Koderma,Koderma APMC,Banana; Bitter Gourd; Bottle Gourd; Brinjal; Cabbage; Channa; Chilli; Garlic; Grapes; Lady Finger; Lentil; Lichi; Mahua Flower; Maize; Mango; Onion; Paddy; Papaya; Peas; Potato; Tomato; Wheat
 1982,Jharkhand,Latehar,Latehar APMC,
-1876,Jharkhand,Lohardaga,Lohardaga APMC,"Cabbage, Cauliflower, Green Chilli, Potato, Tomato; Ground Nut; Maize, Paddy, Wheat, Ragi; Na"
-1880,Jharkhand,Pakur,Pakur APMC,"Bitter Guard, Brinjal, Cabbage, Potato, Tomato, Raddish,; Channa, Peas; Chilli; Guava, Jack Fruit, Papaya, Watermelon; Maize, Paddy; Mustard Seed (Sarson)"
+1876,Jharkhand,Lohardaga,Lohardaga APMC,Cabbage; Cauliflower; Green Chilli; Ground Nut; Maize; Na; Paddy; Potato; Ragi; Tomato; Wheat
+1880,Jharkhand,Pakur,Pakur APMC,Bitter Guard; Brinjal; Cabbage; Channa; Chilli; Guava; Jack Fruit; Maize; Mustard Seed (Sarson); Paddy; Papaya; Peas; Potato; Raddish; Tomato; Watermelon
 808,Jharkhand,Palamu,Daltenganj APMC,
 1883,Jharkhand,Ranchi,Khunti APMC,
 2005,Jharkhand,Ranchi,Pandara APMC,
-40,Jharkhand,Ranchi,Ranchi APMC,"Cabbage, Onion, Potato; Mahua Flower; Maize, Ragi, Wheat; Na; Tamarind; Watermelon"
-1879,Jharkhand,Sahebgang,Sahebganj APMC,"Ajwain; Bamboo; Cauliflower, Lady Finger, Onion, Potato; Custard Apple (Sharifa), Jack Fruits, Papaya; Maize, Paddy, Wheat; Urad (Black Gram)"
+40,Jharkhand,Ranchi,Ranchi APMC,Cabbage; Mahua Flower; Maize; Na; Onion; Potato; Ragi; Tamarind; Watermelon; Wheat
+1879,Jharkhand,Sahebgang,Sahebganj APMC,Ajwain; Bamboo; Cauliflower; Custard Apple (Sharifa); Jack Fruits; Lady Finger; Maize; Onion; Paddy; Papaya; Potato; Urad (Black Gram); Wheat
 1984,Jharkhand,Saraikela(Kharsanwa),Saraikela APMC,
 3682,Jharkhand,Simdega,Barhmba APMC,
 1877,Jharkhand,Simdega,Simdega APMC,Mahua Seed(Hippe; Musk Melon; Paddy; Tamarind
-809,Jharkhand,West Singbhum,Chaibasa APMC,"Ginger; Potato, Tomato"
+809,Jharkhand,West Singbhum,Chaibasa APMC,Ginger; Potato; Tomato
 686,Karnataka,Bagalkot,Badami APMC,
 685,Karnataka,Bagalkot,Bagalkot APMC,
 3279,Karnataka,Bagalkot,Bilagi APMC,
@@ -1256,7 +1256,7 @@ market_id,state_ut,district,market,commodities_reported
 733,Karnataka,Kalaburagi,Chincholi APMC,
 511,Karnataka,Kalaburagi,Chittapur APMC,
 3281,Karnataka,Kalaburagi,Jevargi APMC,Paddy
-728,Karnataka,Kalaburagi,Kalaburagi APMC,"Ground Nut, Soyabean; Jowar; Paddy; Tur, Channa, Green Gram, Black Gram"
+728,Karnataka,Kalaburagi,Kalaburagi APMC,Black Gram; Channa; Green Gram; Ground Nut; Jowar; Paddy; Soyabean; Tur
 731,Karnataka,Kalaburagi,sedam,
 740,Karnataka,Kodagu,APMC Somavarpet Head Quarter Kushalnagar,Paddy
 741,Karnataka,Kodagu,Gonikappal APMC,Paddy
@@ -1671,7 +1671,7 @@ market_id,state_ut,district,market,commodities_reported
 4424,Madhya Pradesh,Anupur,Anuppur(F&V) APMC,
 3009,Madhya Pradesh,Anupur,Jaithari APMC,Paddy
 3010,Madhya Pradesh,Anupur,Kotma APMC,Paddy
-177,Madhya Pradesh,Ashoknagar,Ashoknagar APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+177,Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3061,Madhya Pradesh,Ashoknagar,Ashoknagar(F&V) APMC,
 3666,Madhya Pradesh,Ashoknagar,Chanderi APMC,Paddy
 2655,Madhya Pradesh,Ashoknagar,Isagarh APMC,
@@ -1679,16 +1679,16 @@ market_id,state_ut,district,market,commodities_reported
 4510,Madhya Pradesh,Ashoknagar,Mungawali(F&V) APMC,
 2999,Madhya Pradesh,Ashoknagar,Piprai APMC,Paddy
 2664,Madhya Pradesh,Ashoknagar,Shadora APMC,
-2324,Madhya Pradesh,Badwani,Anjad APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Cotton; Wheat, Maize, Paddy"
+2324,Madhya Pradesh,Badwani,Anjad APMC,Arhar; Bengal Gram); Cotton; Maize; Moong; Paddy; Tur; Urad; Wheat
 4423,Madhya Pradesh,Badwani,Anjad(F&V) APMC,
 2119,Madhya Pradesh,Badwani,Badwani APMC,
 4429,Madhya Pradesh,Badwani,Badwani(F&V) APMC,
 2648,Madhya Pradesh,Badwani,Balwadi APMC,
 4486,Madhya Pradesh,Badwani,Khetia (F&V) APMC,
 2317,Madhya Pradesh,Badwani,Khetia APMC,
-1091,Madhya Pradesh,Badwani,Sendhwa APMC,"Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+1091,Madhya Pradesh,Badwani,Sendhwa APMC,Maize; Mustard; Paddy; Soya Seeds; Wheat
 4539,Madhya Pradesh,Badwani,Sendhwa(F&V) APMC,
-1082,Madhya Pradesh,Balaghat,Balaghat APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Paddy; Wheat, Maize, Paddy"
+1082,Madhya Pradesh,Balaghat,Balaghat APMC,Arhar; Bengal Gram); Maize; Moong; Paddy; Tur; Urad; Wheat
 3074,Madhya Pradesh,Balaghat,Balaghat(F&aV) APMC,
 2125,Madhya Pradesh,Balaghat,Katangi APMC,Paddy
 4479,Madhya Pradesh,Balaghat,Katangi(F&V) APMC,
@@ -1702,7 +1702,7 @@ market_id,state_ut,district,market,commodities_reported
 4521,Madhya Pradesh,Balaghat,Paraswada(F&V) APMC,
 4559,Madhya Pradesh,Balaghat,Varaseoni (F&V) APMC,
 2100,Madhya Pradesh,Balaghat,Varaseoni APMC,Paddy
-531,Madhya Pradesh,Betul,Betul APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+531,Madhya Pradesh,Betul,Betul APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4438,Madhya Pradesh,Betul,Betul(F&V) APMC,
 4439,Madhya Pradesh,Betul,Bhensdehi (F&V) APMC,
 2665,Madhya Pradesh,Betul,Bhensdehi APMC,
@@ -1719,15 +1719,15 @@ market_id,state_ut,district,market,commodities_reported
 3001,Madhya Pradesh,Bhind,Mehgaon APMC,Paddy
 4505,Madhya Pradesh,Bhind,Mehgaon(F&V) APMC,
 2660,Madhya Pradesh,Bhind,Mow APMC,Paddy
-1088,Madhya Pradesh,Bhopal,Berasia APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Paddy; Wheat, Maize, Paddy"
+1088,Madhya Pradesh,Bhopal,Berasia APMC,Arhar; Bengal Gram); Maize; Moong; Paddy; Tur; Urad; Wheat
 172,Madhya Pradesh,Bhopal,Bhopal APMC,Paddy
 173,Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,
-811,Madhya Pradesh,Burhanpur,Burhanpur APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+811,Madhya Pradesh,Burhanpur,Burhanpur APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3052,Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,
 2110,Madhya Pradesh,Chhatarpur,Badamalhera APMC,
 3780,Madhya Pradesh,Chhatarpur,Bakswaha APMC,
 3779,Madhya Pradesh,Chhatarpur,Bijawar APMC,
-4445,Madhya Pradesh,Chhatarpur,Chhatarpur (F&V) APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+4445,Madhya Pradesh,Chhatarpur,Chhatarpur (F&V) APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 789,Madhya Pradesh,Chhatarpur,Chhatarpur APMC,
 2319,Madhya Pradesh,Chhatarpur,Harpalpur APMC,Paddy
 1243,Madhya Pradesh,Chhatarpur,LavKush Nagar(Laundi) APMC,
@@ -1736,39 +1736,39 @@ market_id,state_ut,district,market,commodities_reported
 3789,Madhya Pradesh,Chhindwara,Amarwda APMC,Paddy
 4448,Madhya Pradesh,Chhindwara,Chaurai (F&V) APMC,
 1245,Madhya Pradesh,Chhindwara,Chaurai APMC,
-517,Madhya Pradesh,Chhindwara,Chhindwara APMC,"Paddy; Wheat, Maize, Paddy"
+517,Madhya Pradesh,Chhindwara,Chhindwara APMC,Maize; Paddy; Wheat
 3075,Madhya Pradesh,Chhindwara,Chhindwara(F&V) APMC,
-541,Madhya Pradesh,Damoh,Damoh APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+541,Madhya Pradesh,Damoh,Damoh APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3068,Madhya Pradesh,Damoh,Damoh(F&V) APMC,
 2344,Madhya Pradesh,Damoh,Hata APMC,Paddy
 2126,Madhya Pradesh,Damoh,Javera APMC,Paddy
 1242,Madhya Pradesh,Damoh,Patharia APMC,
 2649,Madhya Pradesh,Datia,Bhander APMC,Paddy
 4440,Madhya Pradesh,Datia,Bhander(F&V) APMC,
-542,Madhya Pradesh,Datia,Datia APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+542,Madhya Pradesh,Datia,Datia APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4450,Madhya Pradesh,Datia,Datia(F&V) APMC,
 2368,Madhya Pradesh,Datia,Sevda APMC,Paddy
 2728,Madhya Pradesh,Dewas,Bagli APMC,
-174,Madhya Pradesh,Dewas,Dewas APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+174,Madhya Pradesh,Dewas,Dewas APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3054,Madhya Pradesh,Dewas,Dewas(F&V) APMC,
 4463,Madhya Pradesh,Dewas,Haatpipliya (F&V) APMC,
 2345,Madhya Pradesh,Dewas,Haatpipliya APMC,
 2101,Madhya Pradesh,Dewas,Kannod APMC,
 4476,Madhya Pradesh,Dewas,Kannod(F&V) APMC,
-1233,Madhya Pradesh,Dewas,Khategaon APMC,"Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+1233,Madhya Pradesh,Dewas,Khategaon APMC,Maize; Mustard; Paddy; Soya Seeds; Wheat
 4485,Madhya Pradesh,Dewas,Khategaon(F&V) APMC,
 2320,Madhya Pradesh,Dewas,Loharda APMC,
 4495,Madhya Pradesh,Dewas,Loharda(F&V) APMC,
 4548,Madhya Pradesh,Dewas,Sonkatch (F&V) APMC,
 1234,Madhya Pradesh,Dewas,Sonkatch APMC,
-2076,Madhya Pradesh,Dhar,Badnawar APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2076,Madhya Pradesh,Dhar,Badnawar APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3048,Madhya Pradesh,Dhar,Badnawar(F&V) APMC,
-1083,Madhya Pradesh,Dhar,Dhamnod APMC,"Mustard, Soya; Wheat, Maize, Paddy"
+1083,Madhya Pradesh,Dhar,Dhamnod APMC,Maize; Mustard; Paddy; Soya; Wheat
 4452,Madhya Pradesh,Dhar,Dhamnod(F&V) APMC,
-518,Madhya Pradesh,Dhar,Dhar APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+518,Madhya Pradesh,Dhar,Dhar APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3047,Madhya Pradesh,Dhar,Dhar(F&V) APMC,
-2657,Madhya Pradesh,Dhar,Gandhwani APMC,"Cotton; Mustard, Soya Seeds; Wheat, Maize, Paddy"
-1227,Madhya Pradesh,Dhar,Kukshi APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2657,Madhya Pradesh,Dhar,Gandhwani APMC,Cotton; Maize; Mustard; Paddy; Soya Seeds; Wheat
+1227,Madhya Pradesh,Dhar,Kukshi APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4491,Madhya Pradesh,Dhar,Kukshi(F&V) APMC,
 2087,Madhya Pradesh,Dhar,Manawar APMC,
 4503,Madhya Pradesh,Dhar,Manawar(F&V) APMC,
@@ -1780,39 +1780,39 @@ market_id,state_ut,district,market,commodities_reported
 4415,Madhya Pradesh,Guna,Aron (F&V) APMC,
 2099,Madhya Pradesh,Guna,Aron APMC,
 2330,Madhya Pradesh,Guna,Binaganj APMC,
-520,Madhya Pradesh,Guna,Guna APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+520,Madhya Pradesh,Guna,Guna APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3060,Madhya Pradesh,Guna,Guna(F&V) APMC,
 1237,Madhya Pradesh,Guna,Kumbhraj APMC,Paddy
 2329,Madhya Pradesh,Guna,Maksudangarh APMC,
 2659,Madhya Pradesh,Guna,Raghogarh APMC,Paddy
 3776,Madhya Pradesh,Gwalior,Bhitarwar APMC,Paddy
-178,Madhya Pradesh,Gwalior,Dabra APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+178,Madhya Pradesh,Gwalior,Dabra APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4449,Madhya Pradesh,Gwalior,Dabra(F&V) APMC,
-521,Madhya Pradesh,Gwalior,Lashkar APMC,"Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+521,Madhya Pradesh,Gwalior,Lashkar APMC,Maize; Mustard; Paddy; Soya Seeds; Wheat
 3059,Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,
-1084,Madhya Pradesh,Harda,Harda APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+1084,Madhya Pradesh,Harda,Harda APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3045,Madhya Pradesh,Harda,Harda(F&V) APMC,
-2080,Madhya Pradesh,Harda,Khirkiya APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2080,Madhya Pradesh,Harda,Khirkiya APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4487,Madhya Pradesh,Harda,Khirkiya(F&V) APMC,
 3770,Madhya Pradesh,Harda,Sirali APMC,
 4546,Madhya Pradesh,Harda,Sirali(F&V) APMC,
-2078,Madhya Pradesh,Harda,Timarni APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+2078,Madhya Pradesh,Harda,Timarni APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4557,Madhya Pradesh,Harda,Timarni(F&V) APMC,
 2113,Madhya Pradesh,Indore,Gautampura APMC,
 4458,Madhya Pradesh,Indore,Gautampura(F&V) APMC,
-3046,Madhya Pradesh,Indore,Indore APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+3046,Madhya Pradesh,Indore,Indore APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 179,Madhya Pradesh,Indore,Indore(F&V) APMC,
 4506,Madhya Pradesh,Indore,Mhow (Ambedkar Nagar) (F&V) APMC,
 790,Madhya Pradesh,Indore,Mhow (Ambedkar Nagar) APMC,
-2074,Madhya Pradesh,Indore,Sanwer APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2074,Madhya Pradesh,Indore,Sanwer APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4535,Madhya Pradesh,Indore,Sanwer(F&V) APMC,
-535,Madhya Pradesh,Jabalpur,Jabalpur APMC,"Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+535,Madhya Pradesh,Jabalpur,Jabalpur APMC,Maize; Mustard; Paddy; Soya Seeds; Wheat
 3071,Madhya Pradesh,Jabalpur,Jabalpur(F&V) APMC,
 4522,Madhya Pradesh,Jabalpur,Paatan (F&V) APMC,
 3787,Madhya Pradesh,Jabalpur,Paatan APMC,Paddy
-3070,Madhya Pradesh,Jabalpur,Sehora (F&V) APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Wheat, Maize, Paddy"
+3070,Madhya Pradesh,Jabalpur,Sehora (F&V) APMC,Arhar; Bengal Gram); Maize; Moong; Paddy; Tur; Urad; Wheat
 1608,Madhya Pradesh,Jabalpur,Sehora APMC,Paddy
-3072,Madhya Pradesh,Jabalpur,Shahpura Bhitoni (F&V) APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+3072,Madhya Pradesh,Jabalpur,Shahpura Bhitoni (F&V) APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 1244,Madhya Pradesh,Jabalpur,Shahpura Bhitoni APMC,Paddy
 2115,Madhya Pradesh,Jhabua,Jhabua APMC,Paddy
 4470,Madhya Pradesh,Jhabua,Jhabua(F&V) APMC,
@@ -1820,23 +1820,23 @@ market_id,state_ut,district,market,commodities_reported
 4523,Madhya Pradesh,Jhabua,Petlawad(F&V) APMC,
 2096,Madhya Pradesh,Jhabua,Thandla APMC,
 4555,Madhya Pradesh,Jhabua,Thandla(F&V) APMC,
-180,Madhya Pradesh,Katni,Katni APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+180,Madhya Pradesh,Katni,Katni APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3073,Madhya Pradesh,Katni,Katni(F&V) APMC,
 2349,Madhya Pradesh,Khandwa,Harsood APMC,
-523,Madhya Pradesh,Khandwa,Khandwa APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Cotton; Mustard, Soya Seeds; Wheat, Maize, Paddy"
+523,Madhya Pradesh,Khandwa,Khandwa APMC,Arhar; Bengal Gram); Cotton; Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3050,Madhya Pradesh,Khandwa,Khandwa(F&V) APMC,
 3969,Madhya Pradesh,Khandwa,Mundi APMC,
 2107,Madhya Pradesh,Khandwa,Pandhana APMC,
 3051,Madhya Pradesh,Khandwa,Pandhana(F&V) APMC,
-4428,Madhya Pradesh,Khargone,Badwaha (F&V) APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Cotton; Mustard, Soya Seeds; Wheat, Maize, Paddy"
+4428,Madhya Pradesh,Khargone,Badwaha (F&V) APMC,Arhar; Bengal Gram); Cotton; Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 2095,Madhya Pradesh,Khargone,Badwaha APMC,
 3968,Madhya Pradesh,Khargone,Bedia APMC,
-2079,Madhya Pradesh,Khargone,Bhikangaon APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Cotton; Mustard, Soya Seeds; Wheat, Maize, Paddy"
-2321,Madhya Pradesh,Khargone,Karhi APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Cotton; Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2079,Madhya Pradesh,Khargone,Bhikangaon APMC,Arhar; Bengal Gram); Cotton; Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
+2321,Madhya Pradesh,Khargone,Karhi APMC,Arhar; Bengal Gram); Cotton; Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 2328,Madhya Pradesh,Khargone,Kasrawad APMC,Paddy
-524,Madhya Pradesh,Khargone,Khargone APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+524,Madhya Pradesh,Khargone,Khargone APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4484,Madhya Pradesh,Khargone,Khargone(F&V) APMC,
-1230,Madhya Pradesh,Khargone,Sanawad APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+1230,Madhya Pradesh,Khargone,Sanawad APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4534,Madhya Pradesh,Khargone,Sanawad(F&V) APMC,
 2343,Madhya Pradesh,Khargone,Segaon APMC,
 2641,Madhya Pradesh,Maihar,Amarpatan APMC,Paddy
@@ -1846,7 +1846,7 @@ market_id,state_ut,district,market,commodities_reported
 3007,Madhya Pradesh,Maihar,Ramnagar APMC,Paddy
 4443,Madhya Pradesh,Mandla,Bichhiya (F&V) APMC,Paddy
 2366,Madhya Pradesh,Mandla,Krishi Upaj Mandi Samiti Bichhiya,Paddy
-791,Madhya Pradesh,Mandla,Mandla APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+791,Madhya Pradesh,Mandla,Mandla APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4504,Madhya Pradesh,Mandla,Mandla(F&V) APMC,
 2646,Madhya Pradesh,Mandla,Nainpur APMC,Paddy
 3106,Madhya Pradesh,Mandsaur,Bhanpura APMC,
@@ -1854,7 +1854,7 @@ market_id,state_ut,district,market,commodities_reported
 3773,Madhya Pradesh,Mandsaur,Daloda APMC,
 3285,Madhya Pradesh,Mandsaur,Garoth APMC,
 4457,Madhya Pradesh,Mandsaur,Garoth(F&V) APMC,
-522,Madhya Pradesh,Mandsaur,Mandsaur APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+522,Madhya Pradesh,Mandsaur,Mandsaur APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3055,Madhya Pradesh,Mandsaur,Mandsaur(F&V) APMC,
 4525,Madhya Pradesh,Mandsaur,Piplya (F&V) APMC,
 2336,Madhya Pradesh,Mandsaur,Piplya APMC,
@@ -1873,28 +1873,28 @@ market_id,state_ut,district,market,commodities_reported
 4473,Madhya Pradesh,Morena,Jora(F&V) APMC,
 1239,Madhya Pradesh,Morena,Kailaras APMC,Paddy
 4474,Madhya Pradesh,Morena,Kailaras(F&V) APMC,
-530,Madhya Pradesh,Morena,Morena APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+530,Madhya Pradesh,Morena,Morena APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3064,Madhya Pradesh,Morena,Morena(F&V) APMC,
 2367,Madhya Pradesh,Morena,Porsa APMC,
 3065,Madhya Pradesh,Morena,Porsa(F&V) APMC,
 2121,Madhya Pradesh,Morena,Sabalgarh APMC,
 4532,Madhya Pradesh,Morena,Sabalgarh(F&V) APMC,
 3772,Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy
-2077,Madhya Pradesh,Narmadapuram,Banapura APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2077,Madhya Pradesh,Narmadapuram,Banapura APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4433,Madhya Pradesh,Narmadapuram,Banapura(F&V) APMC,
 2112,Madhya Pradesh,Narmadapuram,Bankhedi APMC,Paddy
-519,Madhya Pradesh,Narmadapuram,Itarsi APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+519,Madhya Pradesh,Narmadapuram,Itarsi APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4466,Madhya Pradesh,Narmadapuram,Itarsi(F&V) APMC,
 4464,Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Paddy
 2667,Madhya Pradesh,Narmadapuram,Narmadapuram APMC,Paddy
-529,Madhya Pradesh,Narmadapuram,Pipariya APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+529,Madhya Pradesh,Narmadapuram,Pipariya APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4524,Madhya Pradesh,Narmadapuram,Pipariya(F&V) APMC,
 2109,Madhya Pradesh,Narmadapuram,Semriharchand APMC,Paddy
 4454,Madhya Pradesh,Narsinghpur,Gadarwada (F&V) APMC,
 2090,Madhya Pradesh,Narsinghpur,Gadarwada APMC,Paddy
 2094,Madhya Pradesh,Narsinghpur,Gotegaon APMC,
 4461,Madhya Pradesh,Narsinghpur,Gotegaon(F&V) APMC,
-2081,Madhya Pradesh,Narsinghpur,Kareli APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Paddy"
+2081,Madhya Pradesh,Narsinghpur,Kareli APMC,Arhar; Bengal Gram); Moong; Paddy; Tur; Urad
 4477,Madhya Pradesh,Narsinghpur,Kareli(F&V) APMC,
 533,Madhya Pradesh,Narsinghpur,Narsinghpur APMC,
 4514,Madhya Pradesh,Narsinghpur,Narsinghpur(F&V) APMC,
@@ -1903,12 +1903,12 @@ market_id,state_ut,district,market,commodities_reported
 2727,Madhya Pradesh,Neemuch,Javad APMC,
 2111,Madhya Pradesh,Neemuch,Manasa APMC,
 4502,Madhya Pradesh,Neemuch,Manasa(F&V) APMC,
-182,Madhya Pradesh,Neemuch,Neemuch APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+182,Madhya Pradesh,Neemuch,Neemuch APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4515,Madhya Pradesh,Neemuch,Neemuch(F&V) APMC,
 2108,Madhya Pradesh,Niwadi,Niwadi APMC,
 3069,Madhya Pradesh,Niwadi,Niwadi(F&V) APMC,
 3786,Madhya Pradesh,Niwadi,Prithvipur APMC,
-2075,Madhya Pradesh,Pandhurna,Pandhurna APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2075,Madhya Pradesh,Pandhurna,Pandhurna APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3076,Madhya Pradesh,Pandhurna,Pandhurna(F&V) APMC,
 4549,Madhya Pradesh,Pandhurna,Saunsar (F&V) APMC,
 2089,Madhya Pradesh,Pandhurna,Saunsar APMC,
@@ -1918,7 +1918,7 @@ market_id,state_ut,district,market,commodities_reported
 4520,Madhya Pradesh,Panna,Panna(F&V) APMC,
 3782,Madhya Pradesh,Panna,Pawai APMC,Paddy
 3783,Madhya Pradesh,Panna,Simariya APMC,Paddy
-2093,Madhya Pradesh,Raisen,Bareli APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+2093,Madhya Pradesh,Raisen,Bareli APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4434,Madhya Pradesh,Raisen,Bareli(F&V) APMC,
 2106,Madhya Pradesh,Raisen,Begamganj APMC,Paddy
 4436,Madhya Pradesh,Raisen,Begamganj(F&V) APMC,
@@ -1926,11 +1926,11 @@ market_id,state_ut,district,market,commodities_reported
 4455,Madhya Pradesh,Raisen,Gairatganj(F&V) APMC,
 1661,Madhya Pradesh,Raisen,Obedullaganj APMC,Paddy
 4517,Madhya Pradesh,Raisen,Obedullaganj(F&V) APMC,
-534,Madhya Pradesh,Raisen,Raisen APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+534,Madhya Pradesh,Raisen,Raisen APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4527,Madhya Pradesh,Raisen,Raisen(F&V) APMC,
 3771,Madhya Pradesh,Raisen,Silvani APMC,Paddy
-2091,Madhya Pradesh,Raisen,Udaipura APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Paddy"
-1660,Madhya Pradesh,Rajgarh,Biaora APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Cashew; Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2091,Madhya Pradesh,Raisen,Udaipura APMC,Arhar; Bengal Gram); Moong; Paddy; Tur; Urad
+1660,Madhya Pradesh,Rajgarh,Biaora APMC,Arhar; Bengal Gram); Cashew; Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4442,Madhya Pradesh,Rajgarh,Biaora(F&V) APMC,
 2350,Madhya Pradesh,Rajgarh,Chhapiheda APMC,
 4471,Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,
@@ -1950,9 +1950,9 @@ market_id,state_ut,district,market,commodities_reported
 2656,Madhya Pradesh,Rajgarh,Suthalia APMC,
 4420,Madhya Pradesh,Ratlam,A lot (F&V) APMC,
 1235,Madhya Pradesh,Ratlam,A lot APMC,
-4469,Madhya Pradesh,Ratlam,Jaora (F&V) APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+4469,Madhya Pradesh,Ratlam,Jaora (F&V) APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 1085,Madhya Pradesh,Ratlam,Jaora APMC,
-527,Madhya Pradesh,Ratlam,Ratlam APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+527,Madhya Pradesh,Ratlam,Ratlam APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3057,Madhya Pradesh,Ratlam,Ratlam(F&V) APMC,
 2088,Madhya Pradesh,Ratlam,Sailana APMC,
 4533,Madhya Pradesh,Ratlam,Sailana(F&V) APMC,
@@ -1962,35 +1962,35 @@ market_id,state_ut,district,market,commodities_reported
 4430,Madhya Pradesh,Rewa,Baikunthpur(F&V) APMC,
 4444,Madhya Pradesh,Rewa,Chaakghat (F&V) APMC,
 2651,Madhya Pradesh,Rewa,Chaakghat APMC,Paddy
-536,Madhya Pradesh,Rewa,Rewa APMC,"Paddy; Wheat, Maize,"
+536,Madhya Pradesh,Rewa,Rewa APMC,Maize; Paddy; Wheat
 4531,Madhya Pradesh,Rewa,Rewa(F&V) APMC,
 2338,Madhya Pradesh,Sagar,Bamora APMC,Paddy
 2122,Madhya Pradesh,Sagar,Banda APMC,
-2083,Madhya Pradesh,Sagar,Bina APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+2083,Madhya Pradesh,Sagar,Bina APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4451,Madhya Pradesh,Sagar,Deori (F&V) APMC,
 1241,Madhya Pradesh,Sagar,Deori APMC,Paddy
 2117,Madhya Pradesh,Sagar,Gadakota APMC,Paddy
 4453,Madhya Pradesh,Sagar,Gadakota(F&V) APMC,
 3778,Madhya Pradesh,Sagar,Jaisinagar APMC,
 2652,Madhya Pradesh,Sagar,Kesli APMC,Paddy
-1240,Madhya Pradesh,Sagar,Khurai APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+1240,Madhya Pradesh,Sagar,Khurai APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4489,Madhya Pradesh,Sagar,Khurai(F&V) APMC,
 3400,Madhya Pradesh,Sagar,Malthone APMC,
 4501,Madhya Pradesh,Sagar,Malthone(F&V) APMC,
 2335,Madhya Pradesh,Sagar,Rahatgarh APMC,
 2116,Madhya Pradesh,Sagar,Rehli APMC,
 4529,Madhya Pradesh,Sagar,Rehli(F&V) APMC,
-525,Madhya Pradesh,Sagar,Sagar APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+525,Madhya Pradesh,Sagar,Sagar APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3067,Madhya Pradesh,Sagar,Sagar(F&V) APMC,
 2359,Madhya Pradesh,Sagar,Shahagarh APMC,Paddy
-2092,Madhya Pradesh,Satna,Nagod APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
-185,Madhya Pradesh,Satna,Satna APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+2092,Madhya Pradesh,Satna,Nagod APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
+185,Madhya Pradesh,Satna,Satna APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3079,Madhya Pradesh,Satna,Satna(F&V) APMC,
-4416,Madhya Pradesh,Sehore,Ashta  APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+4416,Madhya Pradesh,Sehore,Ashta  APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 528,Madhya Pradesh,Sehore,Ashta APMC,Paddy
 2666,Madhya Pradesh,Sehore,Baktara APMC,Paddy
 4432,Madhya Pradesh,Sehore,Baktara(F&V) APMC,
-4516,Madhya Pradesh,Sehore,Bherunda (Nasrullaganj) (F&V) APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+4516,Madhya Pradesh,Sehore,Bherunda (Nasrullaganj) (F&V) APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 1659,Madhya Pradesh,Sehore,Bherunda (Nasrullaganj) APMC,Paddy
 2642,Madhya Pradesh,Sehore,Ichhawar APMC,
 4465,Madhya Pradesh,Sehore,Ichhawar(F&V) APMC,
@@ -1998,7 +1998,7 @@ market_id,state_ut,district,market,commodities_reported
 4468,Madhya Pradesh,Sehore,Jawar(F&V) APMC,
 4530,Madhya Pradesh,Sehore,Rehati (F&V) APMC,
 2322,Madhya Pradesh,Sehore,Rehati APMC,Paddy
-526,Madhya Pradesh,Sehore,Sehore APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+526,Madhya Pradesh,Sehore,Sehore APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4538,Madhya Pradesh,Sehore,Sehore(F&V) APMC,
 2355,Madhya Pradesh,Sehore,Shyampur APMC,
 3006,Madhya Pradesh,Seoni,Barghat APMC,Paddy
@@ -2013,9 +2013,9 @@ market_id,state_ut,district,market,commodities_reported
 3078,Madhya Pradesh,Seoni,Lakhnadon(F&V) APMC,
 3790,Madhya Pradesh,Seoni,Palari APMC,
 4519,Madhya Pradesh,Seoni,Palari(F&V) APMC,
-537,Madhya Pradesh,Seoni,Seoni APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+537,Madhya Pradesh,Seoni,Seoni APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4540,Madhya Pradesh,Seoni,Seoni(F&V) APMC,
-1236,Madhya Pradesh,Shajapur,Agar APMC,"Arhar, Tur, Moong, Urad,; Mustard, Soya Seeds; Wheat, Maize, Paddy"
+1236,Madhya Pradesh,Shajapur,Agar APMC,Arhar; Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3286,Madhya Pradesh,Shajapur,Akodiya APMC,
 4418,Madhya Pradesh,Shajapur,Akodiya(F&V) APMC,
 2353,Madhya Pradesh,Shajapur,Badod APMC,
@@ -2027,16 +2027,16 @@ market_id,state_ut,district,market,commodities_reported
 4500,Madhya Pradesh,Shajapur,Maksi(F&V) APMC,
 2342,Madhya Pradesh,Shajapur,Momanbadodiya APMC,
 4508,Madhya Pradesh,Shajapur,Momanbadodiya(F&V) APMC,
-2097,Madhya Pradesh,Shajapur,Shajapur APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2097,Madhya Pradesh,Shajapur,Shajapur APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3058,Madhya Pradesh,Shajapur,Shajapur(F&V) APMC,
-1086,Madhya Pradesh,Shajapur,Shujalpur APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+1086,Madhya Pradesh,Shajapur,Shujalpur APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4544,Madhya Pradesh,Shajapur,Shujalpur(F&V) APMC,
 2351,Madhya Pradesh,Shehdol,Beohari APMC,Paddy
 3008,Madhya Pradesh,Shehdol,Budhar APMC,Paddy
 538,Madhya Pradesh,Shehdol,Shahdol APMC,Paddy
 2326,Madhya Pradesh,Sheopur,Sheopurbadod APMC,Paddy
 4542,Madhya Pradesh,Sheopur,Sheopurbadod(F&V) APMC,
-3066,Madhya Pradesh,Sheopur,Sheopurkalan (F&V) APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+3066,Madhya Pradesh,Sheopur,Sheopurkalan (F&V) APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 1087,Madhya Pradesh,Sheopur,Sheopurkalan APMC,Paddy
 2654,Madhya Pradesh,Sheopur,Vijaypur APMC,
 2331,Madhya Pradesh,Shivpuri,Badarwas APMC,Paddy
@@ -2048,7 +2048,7 @@ market_id,state_ut,district,market,commodities_reported
 4483,Madhya Pradesh,Shivpuri,Khaniadhana (F&V) APMC,
 2124,Madhya Pradesh,Shivpuri,Khaniadhana APMC,
 3000,Madhya Pradesh,Shivpuri,Khatora APMC,Paddy
-2105,Madhya Pradesh,Shivpuri,Kolaras APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+2105,Madhya Pradesh,Shivpuri,Kolaras APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4490,Madhya Pradesh,Shivpuri,Kolaras(F&V) APMC,
 2361,Madhya Pradesh,Shivpuri,Magroni APMC,Paddy
 4497,Madhya Pradesh,Shivpuri,Magroni(F&V) APMC,
@@ -2056,7 +2056,7 @@ market_id,state_ut,district,market,commodities_reported
 4526,Madhya Pradesh,Shivpuri,Pohari (F&V) APMC,
 2102,Madhya Pradesh,Shivpuri,Pohari APMC,
 3774,Madhya Pradesh,Shivpuri,Rannod APMC,
-539,Madhya Pradesh,Shivpuri,Shivpuri APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+539,Madhya Pradesh,Shivpuri,Shivpuri APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3062,Madhya Pradesh,Shivpuri,Shivpuri(F&V) APMC,
 792,Madhya Pradesh,Sidhi,Sidhi APMC,Paddy
 2354,Madhya Pradesh,Singroli,Singroli APMC,Paddy
@@ -2064,31 +2064,31 @@ market_id,state_ut,district,market,commodities_reported
 2362,Madhya Pradesh,Tikamgarh,Jatara APMC,
 3784,Madhya Pradesh,Tikamgarh,Khargapur APMC,
 3785,Madhya Pradesh,Tikamgarh,Palera APMC,
-540,Madhya Pradesh,Tikamgarh,Tikamgarh APMC,"Arhar, Tur,; Mustard, Soya Seeds; Wheat, Maize, Paddy"
+540,Madhya Pradesh,Tikamgarh,Tikamgarh APMC,Arhar; Maize; Mustard; Paddy; Soya Seeds; Tur; Wheat
 4556,Madhya Pradesh,Tikamgarh,Tikamgarh(F&V) APMC,
-2082,Madhya Pradesh,Ujjain,Badnagar APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+2082,Madhya Pradesh,Ujjain,Badnagar APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4426,Madhya Pradesh,Ujjain,Badnagar(F&V) APMC,
 4481,Madhya Pradesh,Ujjain,Khachrod (F&V) APMC,
 2333,Madhya Pradesh,Ujjain,Khachrod APMC,
-1231,Madhya Pradesh,Ujjain,Mahidpur APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Wheat, Maize, Paddy"
+1231,Madhya Pradesh,Ujjain,Mahidpur APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4498,Madhya Pradesh,Ujjain,Mahidpur(F&V) APMC,
 2118,Madhya Pradesh,Ujjain,Nagda APMC,
 4511,Madhya Pradesh,Ujjain,Nagda(F&V) APMC,
 1232,Madhya Pradesh,Ujjain,Tarana APMC,
 4554,Madhya Pradesh,Ujjain,Tarana(F&V) APMC,
-186,Madhya Pradesh,Ujjain,Ujjain APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+186,Madhya Pradesh,Ujjain,Ujjain APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 3053,Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,
 2341,Madhya Pradesh,Ujjain,Unhel APMC,
 4558,Madhya Pradesh,Ujjain,Unhel(F&V) APMC,
 1248,Madhya Pradesh,Umariya,Umariya APMC,Paddy
-187,Madhya Pradesh,Vidisha,Ganjbasoda APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+187,Madhya Pradesh,Vidisha,Ganjbasoda APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4456,Madhya Pradesh,Vidisha,Ganjbasoda(F&V) APMC,
 2998,Madhya Pradesh,Vidisha,Gulabganj APMC,Paddy
 2369,Madhya Pradesh,Vidisha,Kurwai APMC,Paddy
 2643,Madhya Pradesh,Vidisha,Lateri APMC,
 2332,Madhya Pradesh,Vidisha,Shamshabad APMC,Paddy
 2084,Madhya Pradesh,Vidisha,Sironj APMC,
-188,Madhya Pradesh,Vidisha,Vidisha APMC,"Arhar, Tur, Moong, Urad, Bengal Gram); Mustard, Soya Seeds; Paddy; Wheat, Maize, Paddy"
+188,Madhya Pradesh,Vidisha,Vidisha APMC,Arhar; Bengal Gram); Maize; Moong; Mustard; Paddy; Soya Seeds; Tur; Urad; Wheat
 4560,Madhya Pradesh,Vidisha,Vidisha(F&V) APMC,
 145,Maharashtra,Ahilyanagar,APMC Ahilyanagar,
 1601,Maharashtra,Ahilyanagar,APMC Akole,
@@ -2114,8 +2114,8 @@ market_id,state_ut,district,market,commodities_reported
 4024,Maharashtra,Ahilyanagar,"Shree Sairaj Krushi Market, Dist Ahilyanagar",
 2709,Maharashtra,Ahilyanagar,Shrigonda(Ghogargaon),
 2132,Maharashtra,Ahilyanagar,Shrirampur(Belapur),
-146,Maharashtra,Akola,APMC Akola,"Ajwain; Arhar, Chana, Moong, Rajma, Urad; Bajra, Jowar, Maize, Wheat; Cowpea; Sunflower, Seame, Soyabean"
-1207,Maharashtra,Akola,APMC Akot,"Arhar, Moong, Chana; Jowar, Maize, Wheat; Soyabean"
+146,Maharashtra,Akola,APMC Akola,Ajwain; Arhar; Bajra; Chana; Cowpea; Jowar; Maize; Moong; Rajma; Seame; Soyabean; Sunflower; Urad; Wheat
+1207,Maharashtra,Akola,APMC Akot,Arhar; Chana; Jowar; Maize; Moong; Soyabean; Wheat
 1327,Maharashtra,Akola,APMC Balapur,
 1916,Maharashtra,Akola,APMC Barshi Takli,
 569,Maharashtra,Akola,APMC Murtizapur,Arhar (Tur/Red Gram); Sesamum(Sesa me/Gingelly/Til); Wheat
@@ -2124,23 +2124,23 @@ market_id,state_ut,district,market,commodities_reported
 3447,Maharashtra,Akola,Akola(Borgaon Manju),
 4009,Maharashtra,Akola,"Late Vasantraoji Dandale Khajgi Krushi Bazar, Tal Balapur, Dist Akola",
 4005,Maharashtra,Akola,"Shri Gajanan Maharaj Khajagi Krushi Utpanna Bazar, Akot, Dist Akola",
-570,Maharashtra,Amarawati,APMC Achalpur,"Groundnut, Soyabeans; Jowar, Maize, Wheat"
+570,Maharashtra,Amarawati,APMC Achalpur,Groundnut; Jowar; Maize; Soyabeans; Wheat
 147,Maharashtra,Amarawati,APMC Amarawati,
 571,Maharashtra,Amarawati,APMC Anajngaon,
-1329,Maharashtra,Amarawati,APMC Chandur Bazar,"Arhar, Chana; Jowar, Wheat; Soyabean"
+1329,Maharashtra,Amarawati,APMC Chandur Bazar,Arhar; Chana; Jowar; Soyabean; Wheat
 1918,Maharashtra,Amarawati,APMC Chandur Railway,
-1638,Maharashtra,Amarawati,APMC Daryapur,"Arhar, Chana; Jowar, Wheat; Soyabean"
+1638,Maharashtra,Amarawati,APMC Daryapur,Arhar; Chana; Jowar; Soyabean; Wheat
 1639,Maharashtra,Amarawati,APMC Dhamngaon-Railway,
 1919,Maharashtra,Amarawati,APMC Dharni,
 1330,Maharashtra,Amarawati,APMC Morshi,Arhar (Tur/Red Gram); Maize; Soyabeans
 1920,Maharashtra,Amarawati,APMC Nandgaon Khandeshwar,
 1921,Maharashtra,Amarawati,APMC Tiwasa,
 1331,Maharashtra,Amarawati,APMC Varud,
-2704,Maharashtra,Amarawati,Amrawati(Frui & Veg. Market),"Arhar, Chana, Moong, Urad; Bajra, Jowar, Maize, Wheat, Rice; Groundnut, Soyabeans, Sesame"
+2704,Maharashtra,Amarawati,Amrawati(Frui & Veg. Market),Arhar; Bajra; Chana; Groundnut; Jowar; Maize; Moong; Rice; Sesame; Soyabeans; Urad; Wheat
 3972,Maharashtra,Amarawati,Shetkari Krushi Utapanna Bazar Roshankheda Tal Varud Dist Amravati,
 2157,Maharashtra,Amarawati,Varud(Rajura Bazar),
-1363,Maharashtra,Beed,APMC Ambejogai,"Jowar; Soyabean; Tur, Chana"
-559,Maharashtra,Beed,APMC Beed,"Arhar, Chana, Moong; Bajra, Jowar, Maize; Coriander; Cowpea; Groundnut, Mustard, Soyabean; Tamrind"
+1363,Maharashtra,Beed,APMC Ambejogai,Chana; Jowar; Soyabean; Tur
+559,Maharashtra,Beed,APMC Beed,Arhar; Bajra; Chana; Coriander; Cowpea; Groundnut; Jowar; Maize; Moong; Mustard; Soyabean; Tamrind
 1364,Maharashtra,Beed,APMC Gevrai,
 1365,Maharashtra,Beed,APMC Kada,
 1367,Maharashtra,Beed,APMC Kaij,
@@ -2182,7 +2182,7 @@ market_id,state_ut,district,market,commodities_reported
 1933,Maharashtra,Chandrapur,APMC  Rajura,
 1935,Maharashtra,Chandrapur,APMC Bhadrawati,Paddy
 1348,Maharashtra,Chandrapur,APMC Brahmpuri,Paddy
-580,Maharashtra,Chandrapur,APMC Chandrapur,"Arhar, Chana; Soyabean"
+580,Maharashtra,Chandrapur,APMC Chandrapur,Arhar; Chana; Soyabean
 1352,Maharashtra,Chandrapur,APMC Gondpimpri,Paddy
 1936,Maharashtra,Chandrapur,APMC Korpana,
 1350,Maharashtra,Chandrapur,APMC Mul,Paddy
@@ -2194,8 +2194,8 @@ market_id,state_ut,district,market,commodities_reported
 2163,Maharashtra,Chandrapur,Chandrapur(Ganjwad),
 557,Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,
 1906,Maharashtra,Chattrapati Sambhajinagar,APMC Fulmbri,
-1319,Maharashtra,Chattrapati Sambhajinagar,APMC Gangapur,"Arhar, Chana, Moth Dal; Bajra, Jowar; Soyabean"
-1320,Maharashtra,Chattrapati Sambhajinagar,APMC Kannad,"Bajra, Jowar; Soyabean"
+1319,Maharashtra,Chattrapati Sambhajinagar,APMC Gangapur,Arhar; Bajra; Chana; Jowar; Moth Dal; Soyabean
+1320,Maharashtra,Chattrapati Sambhajinagar,APMC Kannad,Bajra; Jowar; Soyabean
 2044,Maharashtra,Chattrapati Sambhajinagar,APMC Khultabad,
 1321,Maharashtra,Chattrapati Sambhajinagar,APMC Lasur Station,
 1645,Maharashtra,Chattrapati Sambhajinagar,APMC Paithan,
@@ -2208,21 +2208,21 @@ market_id,state_ut,district,market,commodities_reported
 2043,Maharashtra,Chattrapati Sambhajinagar,Sillod(Soygaon),
 1959,Maharashtra,Dharashiv,APMC Bhoom,
 1655,Maharashtra,Dharashiv,APMC Dharashiv,
-1599,Maharashtra,Dharashiv,APMC Kalamb (Dharashiv),"Bajra, Jowar, Wheat; Cotton; Groundnut, Linseed; Moong, Urad; Turmeric"
+1599,Maharashtra,Dharashiv,APMC Kalamb (Dharashiv),Bajra; Cotton; Groundnut; Jowar; Linseed; Moong; Turmeric; Urad; Wheat
 1600,Maharashtra,Dharashiv,APMC Murum,Arhar (Tur/Red Gram); Bajra; Coriandar; Ground Nut; Paddy
 1960,Maharashtra,Dharashiv,APMC Paranda,
 1961,Maharashtra,Dharashiv,APMC Tuljapur,
 1962,Maharashtra,Dharashiv,APMC Umarga,
 2053,Maharashtra,Dharashiv,APMC Washi (Dharashiv),
-149,Maharashtra,Dhule,APMC Dhule,"Arhar, Chana; Bajra, Jowar; Chilli; Groundnut, Soyabean; Onion"
-545,Maharashtra,Dhule,APMC Dondaicha,"Arhar, Chana; Bajra, Jowa; Chilli; Groundnut, Soyabean"
+149,Maharashtra,Dhule,APMC Dhule,Arhar; Bajra; Chana; Chilli; Groundnut; Jowar; Onion; Soyabean
+545,Maharashtra,Dhule,APMC Dondaicha,Arhar; Bajra; Chana; Chilli; Groundnut; Jowa; Soyabean
 1288,Maharashtra,Dhule,APMC Sakri,
 1289,Maharashtra,Dhule,APMC Shirpur,Arhar (Tur/Red Gram); Bajra; Chilli; Cowpea; Ground Nut
 2133,Maharashtra,Dhule,Dondaicha (Sindhkheda),
 4029,Maharashtra,Dhule,"Janata Agri Market (DLS Agro Infrastructure Pvt Ltd), Dist Dhule",
 3973,Maharashtra,Dhule,"Keshranand Cottex Pvt Agro, Dondicha, Dist Dhule",
 4034,Maharashtra,Dhule,"Pratap Nana Mahale Khajgi Krushi Uttpana Bazar, Samati-Dhule",
-1937,Maharashtra,Gadchiroli,APMC Aheri,"Arhar, Chana, Moong; Arhar, Chana, Moong, Masoor, Lobia, Greengram, Rajma, Urad; Castor Seed, Groundnut, Soyabean, Mustard, Sunflower; Chilli, Turmeric; Cowpea; Jowar, Maize, Paddy; Soyabean; Tamarind; ggery"
+1937,Maharashtra,Gadchiroli,APMC Aheri,Arhar; Castor Seed; Chana; Chilli; Cowpea; Greengram; Groundnut; Jowar; Lobia; Maize; Masoor; Moong; Mustard; Paddy; Rajma; Soyabean; Sunflower; Tamarind; Turmeric; Urad; ggery
 1642,Maharashtra,Gadchiroli,APMC Armori,Paddy
 1647,Maharashtra,Gadchiroli,APMC Chamorshi,Paddy
 581,Maharashtra,Gadchiroli,APMC Gadchiroli,Paddy
@@ -2235,7 +2235,7 @@ market_id,state_ut,district,market,commodities_reported
 3459,Maharashtra,Gondiya,APMC Sadak Arjuni,
 1362,Maharashtra,Gondiya,APMC Tiroda,Arhar (Tur/Red Gram); Linseed; Paddy; Paddy(Dhan)
 1912,Maharashtra,Hingoli,APMC Akhadabalapur,
-1913,Maharashtra,Hingoli,APMC Basmat,"Arhar, Chana; Groundnut, Soyabean; Jowar, Wheat; Turmeric"
+1913,Maharashtra,Hingoli,APMC Basmat,Arhar; Chana; Groundnut; Jowar; Soyabean; Turmeric; Wheat
 565,Maharashtra,Hingoli,APMC Hingoli,Arhar; Cotton; Soyabean; Turmeric
 1915,Maharashtra,Hingoli,APMC Jawala-Bajar,
 1657,Maharashtra,Hingoli,APMC Kalamnuri,
@@ -2249,7 +2249,7 @@ market_id,state_ut,district,market,commodities_reported
 4007,Maharashtra,Hingoli,"Sant Namdev Krushi Bazar, Tal Sengaon Dist Hingoli",
 3990,Maharashtra,Hingoli,"Vitthal Krushi Utpanna Bazar Pvt Ltd, Washim",
 1296,Maharashtra,Jalgaon,APMC  Yawal,
-546,Maharashtra,Jalgaon,APMC Amalner,"Ajwain, Chilli, Coriander; Bajra, Jowar, Maize, Wheat; Chana, Moong, Urad; Cotton; Sesame, Soyabean"
+546,Maharashtra,Jalgaon,APMC Amalner,Ajwain; Bajra; Chana; Chilli; Coriander; Cotton; Jowar; Maize; Moong; Sesame; Soyabean; Urad; Wheat
 1290,Maharashtra,Jalgaon,APMC Bhusaval,
 1291,Maharashtra,Jalgaon,APMC Bodwad,
 547,Maharashtra,Jalgaon,APMC Chalisgaon,
@@ -2275,7 +2275,7 @@ market_id,state_ut,district,market,commodities_reported
 3982,Maharashtra,Jalgaon,"Vijaya Agri Private Market, Jamner, Dist Jalgaon",
 4002,Maharashtra,Jalgaon,"Yashika Agro Marketing, Tal Bhusawal, Jalgaon",
 1650,Maharashtra,Jalna,APMC Ambad (Vadigodri),
-2045,Maharashtra,Jalna,APMC Ashti(Jalna),"Arhar, Chana; Bajra, Jowar; Mustard, Soyabean"
+2045,Maharashtra,Jalna,APMC Ashti(Jalna),Arhar; Bajra; Chana; Jowar; Mustard; Soyabean
 560,Maharashtra,Jalna,APMC BHOKARDAN,
 2155,Maharashtra,Jalna,APMC Badnapur,
 2046,Maharashtra,Jalna,APMC Ghansawangi,
@@ -2286,14 +2286,14 @@ market_id,state_ut,district,market,commodities_reported
 2154,Maharashtra,Jalna,Bhokardan(Pimpalgaon Renu),
 3135,Maharashtra,Jalna,Partur(Vatur),
 1302,Maharashtra,Kolhapur,APMC Gadhinglaj,
-152,Maharashtra,Kolhapur,APMC Kolhapur,"Apple, Mango, Orange, Papaya; Carrot, Onion, Cauliflower, Drumstic, Potato, Spinach, Tomato; Garlic, Ginger; ggery"
+152,Maharashtra,Kolhapur,APMC Kolhapur,Apple; Carrot; Cauliflower; Drumstic; Garlic; Ginger; Mango; Onion; Orange; Papaya; Potato; Spinach; Tomato; ggery
 1304,Maharashtra,Kolhapur,APMC Vadgaonpeth,
 2143,Maharashtra,Kolhapur,Kolhapur(Laxmipuri),
 2144,Maharashtra,Kolhapur,Kolhapur(Malkapur),
-153,Maharashtra,Latur,APMC  Latur,"Bajra, Jowar, Maize"
+153,Maharashtra,Latur,APMC  Latur,Bajra; Jowar; Maize
 1652,Maharashtra,Latur,APMC Ahmedpur,
 1949,Maharashtra,Latur,APMC Aurad Shahajani,
-1946,Maharashtra,Latur,APMC Ausa,"Chana, Moong, Urad; Jowar, Maize, Paddy, Wheat; Soyabean, Sunflower"
+1946,Maharashtra,Latur,APMC Ausa,Chana; Jowar; Maize; Moong; Paddy; Soyabean; Sunflower; Urad; Wheat
 1948,Maharashtra,Latur,APMC Chakur,
 3455,Maharashtra,Latur,APMC Devani,
 2705,Maharashtra,Latur,APMC Jalkot,
@@ -2311,7 +2311,7 @@ market_id,state_ut,district,market,commodities_reported
 3452,Maharashtra,Nagpur,APMC Hingna,
 1355,Maharashtra,Nagpur,APMC Kalmeshwar,
 3142,Maharashtra,Nagpur,APMC Kamthi,
-1356,Maharashtra,Nagpur,APMC Katol,"Arhar, Chana; Groundnut, Soyabean; Jowar, Maize"
+1356,Maharashtra,Nagpur,APMC Katol,Arhar; Chana; Groundnut; Jowar; Maize; Soyabean
 1938,Maharashtra,Nagpur,APMC Mandhal,Paddy
 3461,Maharashtra,Nagpur,APMC Mauda,
 155,Maharashtra,Nagpur,APMC Nagpur,Apple; Bajra; Castor Seed; Chilli; Lemon; Moong Whole (Green Gram); Paddy
@@ -2321,7 +2321,7 @@ market_id,state_ut,district,market,commodities_reported
 582,Maharashtra,Nagpur,APMC Savner,
 156,Maharashtra,Nagpur,APMC Umared,Paddy
 3983,Maharashtra,Nagpur,"M/S Kalpana Agri Commodities Marketing, Nagpur",Paddy
-562,Maharashtra,Nanded,APMC Bhokar,"Arhar, Chana; Bajra, Jowar, Rice; Cotton; Soyabean, Sunflower; Turmeric"
+562,Maharashtra,Nanded,APMC Bhokar,Arhar; Bajra; Chana; Cotton; Jowar; Rice; Soyabean; Sunflower; Turmeric
 563,Maharashtra,Nanded,APMC Deglur,
 1206,Maharashtra,Nanded,APMC Dharmabad,
 1368,Maharashtra,Nanded,APMC Hadgaon,
@@ -2349,7 +2349,7 @@ market_id,state_ut,district,market,commodities_reported
 1897,Maharashtra,Nandurbar,APMC Taloda,
 550,Maharashtra,Nashik,APMC Chandwad,
 1895,Maharashtra,Nashik,APMC Devala,
-1300,Maharashtra,Nashik,APMC Dindori,"Maize, Rice; Onion; Soyabean"
+1300,Maharashtra,Nashik,APMC Dindori,Maize; Onion; Rice; Soyabean
 1653,Maharashtra,Nashik,APMC Ghoti,
 1298,Maharashtra,Nashik,APMC Kalvan,
 161,Maharashtra,Nashik,APMC Lasalgaon,
@@ -2393,12 +2393,12 @@ market_id,state_ut,district,market,commodities_reported
 4023,Maharashtra,Parbhani,"Hari Har Khajagi Bazar Parisar, Gangakhed, Dist Parbhani",
 4006,Maharashtra,Parbhani,"Samartha Krushi Bajar Pvt Ltd, Dist Parbhani",
 4019,Maharashtra,Parbhani,"Shree Salasar Krushi Bazar, Dist Parbhani",
-552,Maharashtra,Pune,APMC Baramati,"Arhar, Chna, Moong, Urad; Bajra, Jowar, Maize, Wheat; Cotton; Geoundnut, Soyabean; ggery"
+552,Maharashtra,Pune,APMC Baramati,Arhar; Bajra; Chna; Cotton; Geoundnut; Jowar; Maize; Moong; Soyabean; Urad; Wheat; ggery
 1899,Maharashtra,Pune,APMC Bhor,
-1305,Maharashtra,Pune,APMC Dound,"Arhar, Chana; Bajra, Jowar; Groundnut, Soyabean; Onion"
-1118,Maharashtra,Pune,APMC Indapur,"Arhar; Bajra, Jowar; Groundnut"
-1306,Maharashtra,Pune,APMC Junnar,"Garlic; Onion, Potato"
-165,Maharashtra,Pune,APMC Khed,"Chilli; Guar Seed; Sweetcorn; Sweetpotato, Cabbage, Cauli Flower"
+1305,Maharashtra,Pune,APMC Dound,Arhar; Bajra; Chana; Groundnut; Jowar; Onion; Soyabean
+1118,Maharashtra,Pune,APMC Indapur,Arhar; Bajra; Groundnut; Jowar
+1306,Maharashtra,Pune,APMC Junnar,Garlic; Onion; Potato
+165,Maharashtra,Pune,APMC Khed,Cabbage; Cauli Flower; Chilli; Guar Seed; Sweetcorn; Sweetpotato
 553,Maharashtra,Pune,APMC Manchar,
 1307,Maharashtra,Pune,APMC Nira,
 164,Maharashtra,Pune,APMC Pune,Apple; Bajra; Bottle Gourd; Chilli; Ground Nut; Peas Green (Pods); ggery
@@ -2437,7 +2437,7 @@ market_id,state_ut,district,market,commodities_reported
 2150,Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market)",
 1309,Maharashtra,Satara,APMC Dahivadi,
 1904,Maharashtra,Satara,APMC Jawali,
-1310,Maharashtra,Satara,APMC Karad,"Brinjal, Onion, Potato; ggery"
+1310,Maharashtra,Satara,APMC Karad,Brinjal; Onion; Potato; ggery
 1311,Maharashtra,Satara,APMC Koregaon,
 554,Maharashtra,Satara,APMC Lonand,Onion
 1658,Maharashtra,Satara,APMC Patan,
@@ -2448,9 +2448,9 @@ market_id,state_ut,district,market,commodities_reported
 1892,Maharashtra,Sindhudurg,APMC Sindhudurg,
 1636,Maharashtra,Solapur,APMC Akkalkot,
 1637,Maharashtra,Solapur,APMC Akluj,
-167,Maharashtra,Solapur,APMC Barshi,"Bajra, Jowar; Chana, Moong; Ginger; Onion; Soyabean; Tamarind"
+167,Maharashtra,Solapur,APMC Barshi,Bajra; Chana; Ginger; Jowar; Moong; Onion; Soyabean; Tamarind
 3141,Maharashtra,Solapur,APMC Dudhani,
-1316,Maharashtra,Solapur,APMC Karmala,"Arhar, Chana; Bajra, Jowar; Onion; Sunflower"
+1316,Maharashtra,Solapur,APMC Karmala,Arhar; Bajra; Chana; Jowar; Onion; Sunflower
 1317,Maharashtra,Solapur,APMC Kurdwadi,
 1318,Maharashtra,Solapur,APMC Mangal Wedha,Arhar (Tur/Red Gram); Bajra; Onion
 1905,Maharashtra,Solapur,APMC Mohol,
@@ -2467,9 +2467,9 @@ market_id,state_ut,district,market,commodities_reported
 1891,Maharashtra,Thane,APMC Shahapur,
 1281,Maharashtra,Thane,APMC Ulhasnagar,
 3133,Maharashtra,Thane,Kalyan(Cattle Market),
-1358,Maharashtra,Wardha,APMC Arvi,"Arhar, Chana; Soyabean; Wheat"
+1358,Maharashtra,Wardha,APMC Arvi,Arhar; Chana; Soyabean; Wheat
 1941,Maharashtra,Wardha,APMC Ashti,
-170,Maharashtra,Wardha,APMC Hinganghat,"Arhar, Chana; Coriander(Leave s); Jowar, Wheat; Mustard, Soyabean"
+170,Maharashtra,Wardha,APMC Hinganghat,Arhar; Chana; Coriander(Leave s); Jowar; Mustard; Soyabean; Wheat
 1359,Maharashtra,Wardha,APMC Pulgaon,
 1942,Maharashtra,Wardha,APMC Samudrapur,
 1360,Maharashtra,Wardha,APMC Sindi,Ajwain; Arhar (Tur/Red Gram); Ground Nut; Jowar (Sorghum); Turnip
@@ -2480,7 +2480,7 @@ market_id,state_ut,district,market,commodities_reported
 3994,Maharashtra,Wardha,"Sai Agro Infratrade Pvt Agri Market, Dist Wardha",
 3139,Maharashtra,Wardha,Sindi (Selu),
 2162,Maharashtra,Washim,AGRICALTUR PRODUCE MARKET COMMITEE SUB YARD ANSING,
-568,Maharashtra,Washim,APMC Karanja,"Arhar, Chana; Soyabean; Wheat"
+568,Maharashtra,Washim,APMC Karanja,Arhar; Chana; Soyabean; Wheat
 1932,Maharashtra,Washim,APMC Malegaon(Washim),Arhar (Tur/Red Gram); Jowar (Sorghum); Soyabeans
 1343,Maharashtra,Washim,APMC Mangrulpeer,Arhar (Tur/Red Gram); Jowar (Sorghum); Soyabeans
 1344,Maharashtra,Washim,APMC Manora,Ground Nut; Urad (Black Gram); Wheat
@@ -2495,7 +2495,7 @@ market_id,state_ut,district,market,commodities_reported
 2048,Maharashtra,Yavatmal,APMC Aarni,
 1929,Maharashtra,Yavatmal,APMC Babhulgaon,
 1337,Maharashtra,Yavatmal,APMC Darwha,
-575,Maharashtra,Yavatmal,APMC Digras,"Arhar, Chana; Jowar, Wheat; Soyabean"
+575,Maharashtra,Yavatmal,APMC Digras,Arhar; Chana; Jowar; Soyabean; Wheat
 1338,Maharashtra,Yavatmal,APMC Ghatanji,
 1931,Maharashtra,Yavatmal,APMC Kalamb,
 1339,Maharashtra,Yavatmal,APMC Mahagaon,
@@ -2570,23 +2570,23 @@ market_id,state_ut,district,market,commodities_reported
 3289,Nagaland,Zunheboto,Ghathashi APMC,
 1696,Nagaland,Zunheboto,Zunheboto APMC,
 3090,Odisha,Angul,Angaura APMC,
-197,Odisha,Angul,Angul APMC,"Cashew Nut; Green Banana, Brinjal, Cabbage, Caluliflower, Drumstick, Green Chilli, Lobia Pods, Onion, Pointed Gourd, Potato, Pumpkin, Sweet Potato, Tomato; Papaya"
+197,Odisha,Angul,Angul APMC,Brinjal; Cabbage; Caluliflower; Cashew Nut; Drumstick; Green Banana; Green Chilli; Lobia Pods; Onion; Papaya; Pointed Gourd; Potato; Pumpkin; Sweet Potato; Tomato
 2712,Odisha,Angul,Angul(Atthamallick) APMC,
 2711,Odisha,Angul,Angul(Jarapada) APMC,
 3307,Odisha,Angul,Pallahara APMC,
 1515,Odisha,Angul,Talcher APMC,
-4677,Odisha,Balasore,Balasore APMC,"Bitter Gourd, Brinjal, Broad Beans, Cabbage, Carrot, Capsicum, Cauli; Papaya"
+4677,Odisha,Balasore,Balasore APMC,Bitter Gourd; Brinjal; Broad Beans; Cabbage; Capsicum; Carrot; Cauli; Papaya
 1122,Odisha,Balasore,Bampada APMC,
 3085,Odisha,Balasore,Barikpur APMC,
-1513,Odisha,Balasore,Jaleswar APMC,"Banana, Papaya, Water Melon; Betel Leaves; Ginger; Green Banana, Beet Root, Bitter Gourd, Bottle Gourd, Brinjal, Broad Beans, Cabbage, Carrot, Caluliflower, Colacasia, Coriander Leaves, Cucumber, Drum Stick, Frech Beans, Green Chilli, Ivy Gourd, Ladies Finger, Onion, Pointed Gourd, Potato, Pumpkin, Raddish, Ridge Gourd, Sem, Spinach, Sweet Potato, Tomato; Green Peas (Pods)"
+1513,Odisha,Balasore,Jaleswar APMC,Banana; Beet Root; Betel Leaves; Bitter Gourd; Bottle Gourd; Brinjal; Broad Beans; Cabbage; Caluliflower; Carrot; Colacasia; Coriander Leaves; Cucumber; Drum Stick; Frech Beans; Ginger; Green Banana; Green Chilli; Green Peas (Pods); Ivy Gourd; Ladies Finger; Onion; Papaya; Pointed Gourd; Potato; Pumpkin; Raddish; Ridge Gourd; Sem; Spinach; Sweet Potato; Tomato; Water Melon
 3306,Odisha,Balasore,Nilagiri APMC,
-198,Odisha,Bargarh,Attabira APMC,"Bitter Gourd, Bottle Gourd, Brinjal, Cabbage, Carrot, Caluliflower, Ivy Gourd, Ladies Finger, Pointed Gourd, Pumpkin, Ridge Gourd, Raddish, Tomato"
-199,Odisha,Bargarh,Bargarh APMC,"Bitter Gourd, Brinjal, Cabbage, Caluliflower, Cluster Beans, Ivy Gourd, Ladies Finger, Pointed Gourd, Potato, Ridge Gourd, Raddish, Tomato"
+198,Odisha,Bargarh,Attabira APMC,Bitter Gourd; Bottle Gourd; Brinjal; Cabbage; Caluliflower; Carrot; Ivy Gourd; Ladies Finger; Pointed Gourd; Pumpkin; Raddish; Ridge Gourd; Tomato
+199,Odisha,Bargarh,Bargarh APMC,Bitter Gourd; Brinjal; Cabbage; Caluliflower; Cluster Beans; Ivy Gourd; Ladies Finger; Pointed Gourd; Potato; Raddish; Ridge Gourd; Tomato
 2714,Odisha,Bargarh,Bargarh(Barapalli) APMC,
 3086,Odisha,Bargarh,Godbhaga APMC,
-593,Odisha,Bargarh,Padampur APMC,"Brinjal, Cabbage, Cauliflower, Ladies Finger, Pointed Gourd, Pumpkin, Tomato; Red Chilli"
+593,Odisha,Bargarh,Padampur APMC,Brinjal; Cabbage; Cauliflower; Ladies Finger; Pointed Gourd; Pumpkin; Red Chilli; Tomato
 3093,Odisha,Bargarh,Sohela APMC,
-200,Odisha,Bhadrak,Bhadrak APMC,"Bitter Gourd, Brinjal, Cabbage, Caluliflower, Ladies Finger, Mushroom, Pointed Gourd, Pumpkin, Spinach, Tomato; Papaya, Water Melon"
+200,Odisha,Bhadrak,Bhadrak APMC,Bitter Gourd; Brinjal; Cabbage; Caluliflower; Ladies Finger; Mushroom; Papaya; Pointed Gourd; Pumpkin; Spinach; Tomato; Water Melon
 1526,Odisha,Bhadrak,Chandabali APMC,
 3087,Odisha,Bhadrak,Sahidngar APMC,
 595,Odisha,Bolangir,Bolangir APMC,
@@ -2597,60 +2597,60 @@ market_id,state_ut,district,market,commodities_reported
 3082,Odisha,Boudh,Khunthabandha APMC,
 3305,Odisha,Cuttack,Athagarh APMC,
 1517,Odisha,Cuttack,Banki APMC,
-1502,Odisha,Cuttack,Kendupatna APMC,"Bottle Gourd, Brinjal, Carrot, Ladies Finger, Potato, Pumpkin; Green Gram"
+1502,Odisha,Cuttack,Kendupatna APMC,Bottle Gourd; Brinjal; Carrot; Green Gram; Ladies Finger; Potato; Pumpkin
 2722,Odisha,Cuttack,Kendupatna(Niali) APMC,
 4747,Odisha,Cuttack,Narasinghpur APMC,
 4767,Odisha,Cuttack,Rairangpur APMC,
-1518,Odisha,Deogarh,Deogarh APMC,"Banana, Orange, Papaya, Water Melon; Bitter Gourd, Bottle Gourd, Brinjal, Cabbage, Carrot, Caluliflower,; Chilli, Garlic, Ginger"
+1518,Odisha,Deogarh,Deogarh APMC,Banana; Bitter Gourd; Bottle Gourd; Brinjal; Cabbage; Caluliflower; Carrot; Chilli; Garlic; Ginger; Orange; Papaya; Water Melon
 3094,Odisha,Deogarh,Tileibani APMC,
 1514,Odisha,Dhenkanal,Dhenkanal APMC,
-3308,Odisha,Dhenkanal,Hindol APMC,"Cashew Nut; Green Banana, Bitter Gourd, Brinjal, Broccoli, Cabbage, Caluliflower, Colacasia, Coriander Leaves, Cucumber, Green Chilli, Ladies Finger, Lemon, Lobia Pods, Mushroom, Pointed Gourd, Pumpkin, Raddish, Ridge Gourd, Snake Gourd, Tomato; Green Peas (Pods); Ground Nut; Maize, Sweet Corn; Papaya, Water Melon"
+3308,Odisha,Dhenkanal,Hindol APMC,Bitter Gourd; Brinjal; Broccoli; Cabbage; Caluliflower; Cashew Nut; Colacasia; Coriander Leaves; Cucumber; Green Banana; Green Chilli; Green Peas (Pods); Ground Nut; Ladies Finger; Lemon; Lobia Pods; Maize; Mushroom; Papaya; Pointed Gourd; Pumpkin; Raddish; Ridge Gourd; Snake Gourd; Sweet Corn; Tomato; Water Melon
 1516,Odisha,Dhenkanal,Kamakhyanagar APMC,
 3088,Odisha,Dhenkanal,Mottagaon APMC,
 3081,Odisha,Gajapati,Kasinagar APMC,
 1505,Odisha,Gajapati,Parlakhemundi APMC,
 1506,Odisha,Ganjam,Bhanjanagar APMC,
-1607,Odisha,Ganjam,Digapahandi APMC,"Brinjal, Cabbage, Caluliflower, Cucumber, Ladies Finger, Pumpkin, Tomato; Cotton; Maize; Pine Apple, Water Melon"
+1607,Odisha,Ganjam,Digapahandi APMC,Brinjal; Cabbage; Caluliflower; Cotton; Cucumber; Ladies Finger; Maize; Pine Apple; Pumpkin; Tomato; Water Melon
 1527,Odisha,Ganjam,Hinjilicut APMC,
-1503,Odisha,Jagatsinghpur,Jagatsinghpur APMC,"Brinjal, Cabbage, Caluliflower, Cluster Beans, Colacasia, Cucumber, Drum Stick, Green Chilli, Ladies Finger, Lobia Pods, Pumpkin, Raddish, Ridge Gourd, Snake Gourd, Tomato; Green Gram; Papaya; Red Chilli"
-3304,Odisha,Jagatsinghpur,Rahama APMC,"Brinjal, Cabbage, Carrot, Cauliflower, Cucumber, Ladies Finger, Onion, Potato, Pumpkin, Tomato; Moong Whole ( Green)"
+1503,Odisha,Jagatsinghpur,Jagatsinghpur APMC,Brinjal; Cabbage; Caluliflower; Cluster Beans; Colacasia; Cucumber; Drum Stick; Green Chilli; Green Gram; Ladies Finger; Lobia Pods; Papaya; Pumpkin; Raddish; Red Chilli; Ridge Gourd; Snake Gourd; Tomato
+3304,Odisha,Jagatsinghpur,Rahama APMC,Brinjal; Cabbage; Carrot; Cauliflower; Cucumber; Ladies Finger; Moong Whole ( Green); Onion; Potato; Pumpkin; Tomato
 204,Odisha,Jajpur,Jajpur APMC,Moong Whole (Green)
 3091,Odisha,Jajpur,Jhumpura APMC,
 1204,Odisha,Jharsuguda,Jharsuguda APMC,
-207,Odisha,Kalahandi,Bhawanipatna APMC,"Bitter Gourd, Brinjal, Cabbage, Carrot,; Cotton; Lobia; Papaya, Water Melon"
+207,Odisha,Kalahandi,Bhawanipatna APMC,Bitter Gourd; Brinjal; Cabbage; Carrot; Cotton; Lobia; Papaya; Water Melon
 205,Odisha,Kalahandi,Junagarh APMC,
 2718,Odisha,Kalahandi,Kalahandi(Dharamagarh) APMC,
-206,Odisha,Kalahandi,Kesinga APMC,"Banana Green, Bitter Gourd, Bottle Gourd, Brinjal, Broad Beans, Cabbage, Cauliflower, Cucumber, Drumstick, Ivy Gourd, Ladies Finger, Onion, Pointed Gourd, Pumpkin, Ridge Gourd, Sem, Tomato; Banana, Papaya; Cotton; Red Chilli; Red Gram"
+206,Odisha,Kalahandi,Kesinga APMC,Banana; Banana Green; Bitter Gourd; Bottle Gourd; Brinjal; Broad Beans; Cabbage; Cauliflower; Cotton; Cucumber; Drumstick; Ivy Gourd; Ladies Finger; Onion; Papaya; Pointed Gourd; Pumpkin; Red Chilli; Red Gram; Ridge Gourd; Sem; Tomato
 1528,Odisha,Kalahandi,Mukhiguda APMC,
-1524,Odisha,Kandhamal,Kandhamal APMC,"Brinjal, Broccoli, Cabbage, Cauliflower, Cluster Beans, Ladies Finger, Tomato; Tamarind Seed; Turmeric"
-208,Odisha,Kandhamal,Tikabali APMC,"Brinjal, Cabbage, Cauli Flower, Cluster Beans, Tomato; Green Peas (Pods); Turmeric"
+1524,Odisha,Kandhamal,Kandhamal APMC,Brinjal; Broccoli; Cabbage; Cauliflower; Cluster Beans; Ladies Finger; Tamarind Seed; Tomato; Turmeric
+208,Odisha,Kandhamal,Tikabali APMC,Brinjal; Cabbage; Cauli Flower; Cluster Beans; Green Peas (Pods); Tomato; Turmeric
 3302,Odisha,Kendrapara,Chatta Krushak Bazar APMC,
 3300,Odisha,Kendrapara,Gopa APMC,
-203,Odisha,Kendrapara,Kendrapara APMC,"Bitter Gourd, Brinjal, Cabbage, Cauliflower, Cluster Beans,; Moong Whole (Green), Black Gram"
+203,Odisha,Kendrapara,Kendrapara APMC,Bitter Gourd; Black Gram; Brinjal; Cabbage; Cauliflower; Cluster Beans; Moong Whole (Green)
 2720,Odisha,Kendrapara,Kendrapara(Marshaghai) APMC,
 3301,Odisha,Kendrapara,Pattamundai APMC,
-1522,Odisha,Keonjhar,Anandapur APMC,"Brinjal, Cabbage, Caluliflower,; Ground Nut; Jute; Sweet Corn"
+1522,Odisha,Keonjhar,Anandapur APMC,Brinjal; Cabbage; Caluliflower; Ground Nut; Jute; Sweet Corn
 1521,Odisha,Keonjhar,Champua APMC,
 2715,Odisha,Keonjhar,Champua(Jhumpura) APMC,
 1520,Odisha,Keonjhar,Keonjhar APMC,
 2721,Odisha,Keonjhar,Keonjhar(Dhekikote) APMC,
 3092,Odisha,Keonjhar,Saharpada APMC,
 3309,Odisha,Khurda,Aiginia Mandi APMC,
-1523,Odisha,Khurda,Balugaon APMC,"Banana, Papaya, Water Melon; Brinjal, Cabbage, Capsicum, Caluliflower, Cucumber, Ladies Finger, Pointed Gourd, Pumpkin, Sweet Potato, Tomato; Cashew Nut; Moong Dal (Green)"
+1523,Odisha,Khurda,Balugaon APMC,Banana; Brinjal; Cabbage; Caluliflower; Capsicum; Cashew Nut; Cucumber; Ladies Finger; Moong Dal (Green); Papaya; Pointed Gourd; Pumpkin; Sweet Potato; Tomato; Water Melon
 3303,Odisha,Khurda,Damana Hat APMC,
 1123,Odisha,Khurda,Jatni APMC,Bajra; Moong Whole (Green); Papaya; Red Chilli
-211,Odisha,Koraput,Jeypore APMC,"Bajra, Ragi; Brinjal, Cabbage, Cauliflower, Cucumber, Ladies Finger, Pumpkin, Raddish, Tomato; Cashew Nut; Niger Seeds; Papaya"
+211,Odisha,Koraput,Jeypore APMC,Bajra; Brinjal; Cabbage; Cashew Nut; Cauliflower; Cucumber; Ladies Finger; Niger Seeds; Papaya; Pumpkin; Raddish; Ragi; Tomato
 2717,Odisha,Koraput,Jeypore(Kotpad) APMC,
-591,Odisha,Koraput,Koraput APMC,"Bottle Gourd, Brinjal, Cabbage, Cauli Flower, Cluster Beans, Carrot, Corinader Leaves, Cucumber, Drum Stick, Green Chilli, Potato, Sweet Potato,; Ginger; Jack Fruit; Tamarind"
+591,Odisha,Koraput,Koraput APMC,Bottle Gourd; Brinjal; Cabbage; Carrot; Cauli Flower; Cluster Beans; Corinader Leaves; Cucumber; Drum Stick; Ginger; Green Chilli; Jack Fruit; Potato; Sweet Potato; Tamarind
 1688,Odisha,Koraput,Koraput(Semilguda) APMC,
 209,Odisha,Malkangiri,Malkanagiri APMC,
-2723,Odisha,Malkangiri,Malkangiri(Korakunda) APMC,"Banana, Papaya, Water Melon; Bitter Gourd, Bottle Gourd, Brinjal, Broad Beans, Cabbage, Cauliflower, Cluster Beans, Cucumber, French Beans, Green Chilli, Ivy Gourd, Ladies Finger, Pointed Gourd, Pumpkin, Ridge Gourd, Snake Gourd, Tomato; Ground Nut, Sesame Seeds; Mahua Flower; Mahua Seeds"
-592,Odisha,Mayurbhanja,Baripada APMC,"Banana, Papaya, Water Melon; Green Banana, Bitter Gourd, Bottle Gourd, Brinjal, Cabbage, Carrot, Caluliflower, Colacasia, Cucumber,; Green Peas (Pods)"
-1519,Odisha,Mayurbhanja,Betnoti APMC,"Banana, Papaya, Water Melon; Green Banana, Bitter Gourd, Bottle Gourd, Brinjal, Cabbage, Caluliflower, Colacasia, Cucumber, Green Chilli, Ivy Gourd, Ladies Finger, Pointed Gourd, Potato, Pumpkin, Ridge Gourd, Tomato; Sweet Corn"
+2723,Odisha,Malkangiri,Malkangiri(Korakunda) APMC,Banana; Bitter Gourd; Bottle Gourd; Brinjal; Broad Beans; Cabbage; Cauliflower; Cluster Beans; Cucumber; French Beans; Green Chilli; Ground Nut; Ivy Gourd; Ladies Finger; Mahua Flower; Mahua Seeds; Papaya; Pointed Gourd; Pumpkin; Ridge Gourd; Sesame Seeds; Snake Gourd; Tomato; Water Melon
+592,Odisha,Mayurbhanja,Baripada APMC,Banana; Bitter Gourd; Bottle Gourd; Brinjal; Cabbage; Caluliflower; Carrot; Colacasia; Cucumber; Green Banana; Green Peas (Pods); Papaya; Water Melon
+1519,Odisha,Mayurbhanja,Betnoti APMC,Banana; Bitter Gourd; Bottle Gourd; Brinjal; Cabbage; Caluliflower; Colacasia; Cucumber; Green Banana; Green Chilli; Ivy Gourd; Ladies Finger; Papaya; Pointed Gourd; Potato; Pumpkin; Ridge Gourd; Sweet Corn; Tomato; Water Melon
 3299,Odisha,Mayurbhanja,Chuliaposi APMC,
 1512,Odisha,Mayurbhanja,Karanjia APMC,Paddy
 3084,Odisha,Mayurbhanja,Saraskana APMC,
-1511,Odisha,Mayurbhanja,Udala APMC,"Beet Root, Bitter Gourd, Bottle Gourd, Brinjal, Cabbage, Capsicum, Carrot,; Jack Fruit, Papaya, Water Melon; Maize, Sweet Corn"
+1511,Odisha,Mayurbhanja,Udala APMC,Beet Root; Bitter Gourd; Bottle Gourd; Brinjal; Cabbage; Capsicum; Carrot; Jack Fruit; Maize; Papaya; Sweet Corn; Water Melon
 1124,Odisha,Nayagarh,Bahadajholla APMC,
 3089,Odisha,Nayagarh,Sarankul APMC,
 2724,Odisha,Nowarangpur,Nabarangpur(Umerkote) APMC,Maize
@@ -2661,22 +2661,22 @@ market_id,state_ut,district,market,commodities_reported
 3096,Odisha,Puri,Gabadkunda APMC,
 1504,Odisha,Puri,Nimapara APMC,Coconut
 2725,Odisha,Puri,Puri(Brahmagiri) APMC,
-213,Odisha,Puri,Sakhigopal APMC,"Banana, Coconut; Cashew Nut; Green Banana, Cauli Flower, Pumpkin"
+213,Odisha,Puri,Sakhigopal APMC,Banana; Cashew Nut; Cauli Flower; Coconut; Green Banana; Pumpkin
 210,Odisha,Rayagada,Gunpur APMC,
-214,Odisha,Rayagada,Rayagada APMC,"Brinjal, Cabbage, Cauli Flower, Drum Stick; Cotton; Custard Apple, Jack Fruit; Tamarind"
+214,Odisha,Rayagada,Rayagada APMC,Brinjal; Cabbage; Cauli Flower; Cotton; Custard Apple; Drum Stick; Jack Fruit; Tamarind
 2716,Odisha,Rayagada,Rayagada(Muniguda) APMC,
 3083,Odisha,Sambalpur,Gosala APMC,
-1509,Odisha,Sambalpur,Kuchinda APMC,"Brinjal, Cabbage, Cauliflower, Cucumber, Drum Stick, Green Chilli, Ladies Finger, Pointed Gourd, Pumpkin, Raddish, Tomato; Jack Fruit, Papaya; Mahua Flower; Red Chilli, Ginger"
+1509,Odisha,Sambalpur,Kuchinda APMC,Brinjal; Cabbage; Cauliflower; Cucumber; Drum Stick; Ginger; Green Chilli; Jack Fruit; Ladies Finger; Mahua Flower; Papaya; Pointed Gourd; Pumpkin; Raddish; Red Chilli; Tomato
 1508,Odisha,Sambalpur,Rairakhol APMC,
 3298,Odisha,Sambalpur,Sahaspur APMC,
 596,Odisha,Sambalpur,Sambalpur APMC,
 1525,Odisha,Sonepur,Birmaharajpur APMC,
 201,Odisha,Sonepur,Dungurapalli APMC,
 3095,Odisha,Sonepur,Pandkital APMC,
-2713,Odisha,Sundergarh,Bonai APMC,"Brinjal, Cabbage, Caluliflower, Ladies Finger, Pumpkin, Tomato; Mahua Flower"
-1125,Odisha,Sundergarh,Panposh APMC,"Banana; Bitter Gourd, Bottle Gourd, Brinjal, Broad Beans, Cabbage, Capsicum, Carrot, Cauliflower, Cluster Beans, Cucumber, Green Chilli, Ladies Finger, Pointed Gourd, Potato, Pumpkin, Tomato"
+2713,Odisha,Sundergarh,Bonai APMC,Brinjal; Cabbage; Caluliflower; Ladies Finger; Mahua Flower; Pumpkin; Tomato
+1125,Odisha,Sundergarh,Panposh APMC,Banana; Bitter Gourd; Bottle Gourd; Brinjal; Broad Beans; Cabbage; Capsicum; Carrot; Cauliflower; Cluster Beans; Cucumber; Green Chilli; Ladies Finger; Pointed Gourd; Potato; Pumpkin; Tomato
 1510,Odisha,Sundergarh,Sargipali APMC,
-3359,Puducherry,Karaikal,Karaikal APMC,"Paddy; Paddy, Paddy Ponni"
+3359,Puducherry,Karaikal,Karaikal APMC,Paddy; Paddy Ponni
 1126,Puducherry,Pondicherry,Madagadipet APMC,Paddy
 242,Puducherry,Pondicherry,Thattanchavady APMC,Paddy
 3416,Punjab,Amritsar,Ajnala (Sudhar) APMC,
@@ -2704,12 +2704,12 @@ market_id,state_ut,district,market,commodities_reported
 3421,Punjab,Bhatinda,Bhagta Bhai Ka (Jalal) APMC,Paddy
 1569,Punjab,Bhatinda,Bhagta Bhai Ka APMC,
 2507,Punjab,Bhatinda,Bhagta Bhai Ka(Kotha Guru Ka) APMC,Paddy
-1421,Punjab,Bhatinda,Bhucho APMC,"0164- 5009372, 2741040; Paddy"
+1421,Punjab,Bhatinda,Bhucho APMC,0164- 5009372; 2741040; Paddy
 1127,Punjab,Bhatinda,Goniana APMC,
 3022,Punjab,Bhatinda,Goniana(Mehma Sarja) APMC,
 1422,Punjab,Bhatinda,Maur APMC,
 605,Punjab,Bhatinda,Raman APMC,01655- 240027; Paddy
-604,Punjab,Bhatinda,Rampura Phul APMC,"01651- 201209, 9338100007; Paddy"
+604,Punjab,Bhatinda,Rampura Phul APMC,01651- 201209; 9338100007; Paddy
 3024,Punjab,Bhatinda,Rampuraphul(Bhai Rupan) APMC,Paddy
 3027,Punjab,Bhatinda,Rampuraphul(Chowke) APMC,Paddy
 3025,Punjab,Bhatinda,Rampuraphul(Dhapali) APMC,Paddy
@@ -2928,7 +2928,7 @@ market_id,state_ut,district,market,commodities_reported
 1610,Rajasthan,Ajmer,Ajmer(F&V) APMC,
 1374,Rajasthan,Ajmer,Kekri APMC,
 1132,Rajasthan,Ajmer,Madanganj Kishangarh APMC,(1463)24331 9
-244,Rajasthan,Alwar,Alwar APMC,"(144)237207 9, 2373668"
+244,Rajasthan,Alwar,Alwar APMC,(144)237207 9; 2373668
 2742,Rajasthan,Alwar,Barodamev APMC,(1492)23200 2
 3567,Rajasthan,Alwar,Govindgarh APMC,
 246,Rajasthan,Alwar,Kherli APMC,(1492)28006 1
@@ -2949,36 +2949,36 @@ market_id,state_ut,district,market,commodities_reported
 3887,Rajasthan,Barmer,Dhorimanna APMC,
 623,Rajasthan,Beawar,Beawar APMC,(1462)22489 3
 1372,Rajasthan,Beawar,Bijaynagar APMC,(1462)23003 7
-1613,Rajasthan,Beawar,Jaitaran APMC,"Bajra, Barley, Jowar; Cummin; Guarseed, Moong; Isabgol; Mustard, Taramira"
+1613,Rajasthan,Beawar,Jaitaran APMC,Bajra; Barley; Cummin; Guarseed; Isabgol; Jowar; Moong; Mustard; Taramira
 1377,Rajasthan,Bharatpur,Bayana APMC,(5648)22204 7
 248,Rajasthan,Bharatpur,Bharatpur APMC,(5644)23872 9
 4393,Rajasthan,Bharatpur,Bhusawar Bair APMC,
 1379,Rajasthan,Bharatpur,Nadwai APMC,
 250,Rajasthan,Bhilwara,Bhilwara APMC,(1482)22016 8
 2472,Rajasthan,Bhilwara,Bijolia APMC,
-2460,Rajasthan,Bhilwara,Gangapur APMC,"Bajra, Barley, Jowar, Wheat, Maize; Banana; Cotton; Guarseed, Black Urad; Mustard"
+2460,Rajasthan,Bhilwara,Gangapur APMC,Bajra; Banana; Barley; Black Urad; Cotton; Guarseed; Jowar; Maize; Mustard; Wheat
 2761,Rajasthan,Bhilwara,Gulabpura APMC,
 2459,Rajasthan,Bhilwara,Mandalgarh APMC,(1489)23003 1
 3555,Rajasthan,Bhilwara,Shahpura APMC,
 3665,Rajasthan,Bikaner,Bajju APMC,(1535)29425 4
 1611,Rajasthan,Bikaner,Bikaner (F&V) APMC,
-626,Rajasthan,Bikaner,Bikaner (Grain) APMC,"Barley, Wheat; Chana, Guarseed, Moong Whole, Mooth; Cotton; Cummin, Fenugreek; Groundnut, Mustard; Isabgol; Methi Leave"
+626,Rajasthan,Bikaner,Bikaner (Grain) APMC,Barley; Chana; Cotton; Cummin; Fenugreek; Groundnut; Guarseed; Isabgol; Methi Leave; Moong Whole; Mooth; Mustard; Wheat
 1381,Rajasthan,Bikaner,Khajuwala APMC,(1520)23226 8
 1382,Rajasthan,Bikaner,Lunkaransar APMC,(1428)27207 1
-1383,Rajasthan,Bikaner,Nokha APMC,"Bajra, Barley, Wheat; Chana, Guarseed, Mooth, Moong; Coorianadar Leave; Cooriandar, Cummin, Fenugreek, Sounf; Cotton; Groundnut, Mustard, Seasame Seed, Taramira; Isabgol; Muskmalon"
+1383,Rajasthan,Bikaner,Nokha APMC,Bajra; Barley; Chana; Coorianadar Leave; Cooriandar; Cotton; Cummin; Fenugreek; Groundnut; Guarseed; Isabgol; Moong; Mooth; Muskmalon; Mustard; Seasame Seed; Sounf; Taramira; Wheat
 3884,Rajasthan,Bikaner,Pugal Road Grain APMC,
 2463,Rajasthan,Bikaner,Sridungargarh APMC,
-251,Rajasthan,Bundi,Bundi APMC,"Barley, Jau, Maize, Paddy, Wheat; Chana, Masoor, Urad; Cooriandar; Coorinadar Leave, Red Gourd; Musk Malon; Mustard, Soyabean, Taramira; Paddy"
+251,Rajasthan,Bundi,Bundi APMC,Barley; Chana; Cooriandar; Coorinadar Leave; Jau; Maize; Masoor; Musk Malon; Mustard; Paddy; Red Gourd; Soyabean; Taramira; Urad; Wheat
 2480,Rajasthan,Bundi,Dei APMC,(7437)25516 1
 2466,Rajasthan,Bundi,Keshoraipatan APMC,(7438)26424 3; Paddy
 2467,Rajasthan,Bundi,Sumerganj APMC,(7458)25381 5
 2469,Rajasthan,Chittorgarh,Barisadri APMC,(1473)26424 3
 1415,Rajasthan,Chittorgarh,Begu APMC,(1474)22011 2
-1416,Rajasthan,Chittorgarh,Chittorgarh APMC,"Apple, Banana, Chikoo, Grapes, Mango, Orange, Watermalon, Muskmalon, Pine Apple, Pomeo Granate; Brinjal, Carrot, Lady Finger, Lemon, Onion, Potato, Tomato, Cabbage, Beans-Cluster; Chana, Peas Green; Garlic, Ginger; Groundnut; Sweet Corn"
+1416,Rajasthan,Chittorgarh,Chittorgarh APMC,Apple; Banana; Beans-Cluster; Brinjal; Cabbage; Carrot; Chana; Chikoo; Garlic; Ginger; Grapes; Groundnut; Lady Finger; Lemon; Mango; Muskmalon; Onion; Orange; Peas Green; Pine Apple; Pomeo Granate; Potato; Sweet Corn; Tomato; Watermalon
 2471,Rajasthan,Chittorgarh,Kapasan APMC,(1476)23023 6
 252,Rajasthan,Chittorgarh,Nimbahera APMC,(1477)22004 0
 627,Rajasthan,Churu,Churu APMC,(1562)25024 2
-4674,Rajasthan,Churu,Ratangarh APMC,"Bajra, Barley, Wheat; Ber, Kinnow, Pomeogranate, Watermalon; Bottel Gourd, Bitter Gourd, Brinjal, Cabbage, Capsicum, Carrot, Cauliflower, Beans-Cluster, Arbi, Cooriandar, Cucumber, Green Chili, Lady Finger, Spinch, Spring Onion, Sweet Potato, Tomato; Carnation; Cooriandar; Groundnut, Mustard, Seasame Seed; Guarseed, Lobia, Moong, Mooth, Peas Green"
+4674,Rajasthan,Churu,Ratangarh APMC,Arbi; Bajra; Barley; Beans-Cluster; Ber; Bitter Gourd; Bottel Gourd; Brinjal; Cabbage; Capsicum; Carnation; Carrot; Cauliflower; Cooriandar; Cucumber; Green Chili; Groundnut; Guarseed; Kinnow; Lady Finger; Lobia; Moong; Mooth; Mustard; Peas Green; Pomeogranate; Seasame Seed; Spinch; Spring Onion; Sweet Potato; Tomato; Watermalon; Wheat
 254,Rajasthan,Churu,Sadulpur APMC,(1559)22207 7
 2462,Rajasthan,Churu,Sardar Shahar APMC,(1564)22000 1
 1385,Rajasthan,Churu,Sujangarh APMC,
@@ -2997,15 +2997,15 @@ market_id,state_ut,district,market,commodities_reported
 3560,Rajasthan,Deeg,Pahari APMC,
 3561,Rajasthan,Deeg,Sikri APMC,
 625,Rajasthan,Dholpur,Dholpur APMC,(5642)24068 2
-2470,Rajasthan,Dungarpur,Dungarpur APMC,"Amla, Banana, Chikoo, Coconut, Grapes, Guava, Mango Raw, Orange, Papaya, Pear, Sweet Lemon; Bitter Gourd, Brinjal, Cabbage, Capsicum, Carrot, Cauliflower, Beans-Cluster, Arbi, Cooriandar, Cucumber, Green Chili; Chana, Peas Green; Chilli, Garlic, Ginger, Turmaric,; Groundnut, Mustard, Soyabean; Sweet Corn, Wheat"
+2470,Rajasthan,Dungarpur,Dungarpur APMC,Amla; Arbi; Banana; Beans-Cluster; Bitter Gourd; Brinjal; Cabbage; Capsicum; Carrot; Cauliflower; Chana; Chikoo; Chilli; Coconut; Cooriandar; Cucumber; Garlic; Ginger; Grapes; Green Chili; Groundnut; Guava; Mango Raw; Mustard; Orange; Papaya; Pear; Peas Green; Soyabean; Sweet Corn; Sweet Lemon; Turmaric; Wheat
 256,Rajasthan,Ganganagar,Anupgarh APMC,Paddy
-1409,Rajasthan,Ganganagar,Gajsinghpur APMC,"Bajra, Barley, Wheat; Chana, Guarseed,; Cotton; Mustard, Taramira"
-1135,Rajasthan,Ganganagar,Gharsana APMC,"Bajra, Barley, Wheat; Chana, Guarseed, Mooth, Moong; Cotton; Mustard, Seasame Seed, Taramira"
-1410,Rajasthan,Ganganagar,Jaitsar APMC,"Barley, Wheat; Chana, Guarseed, Moong Whole; Cotton; Mustard, Taramira; Paddy"
+1409,Rajasthan,Ganganagar,Gajsinghpur APMC,Bajra; Barley; Chana; Cotton; Guarseed; Mustard; Taramira; Wheat
+1135,Rajasthan,Ganganagar,Gharsana APMC,Bajra; Barley; Chana; Cotton; Guarseed; Moong; Mooth; Mustard; Seasame Seed; Taramira; Wheat
+1410,Rajasthan,Ganganagar,Jaitsar APMC,Barley; Chana; Cotton; Guarseed; Moong Whole; Mustard; Paddy; Taramira; Wheat
 1411,Rajasthan,Ganganagar,Kesarisinghpur APMC,
 2484,Rajasthan,Ganganagar,Lalgarh Jatan - Sri Ganganagar Grain APMC,
-1136,Rajasthan,Ganganagar,Padampur APMC,"Bajra, Barley, Wheat; Chana, Guarseed, Moong; Cotton; Muskmalon; Mustard, Taramira"
-640,Rajasthan,Ganganagar,Raisingh Nagar APMC,"Bajra, Barley, Wheat Cotton; Beetroot, Cooriandar Leave; Chana, Guarseed, Moong Whole; Chana, Guarseed, Mooth, White Peas; Chilli, Cummin, Garlic, Sounf; Grapes, Guava; Groundnut, Mustard, Taramira; Mustard, Taramira"
+1136,Rajasthan,Ganganagar,Padampur APMC,Bajra; Barley; Chana; Cotton; Guarseed; Moong; Muskmalon; Mustard; Taramira; Wheat
+640,Rajasthan,Ganganagar,Raisingh Nagar APMC,Bajra; Barley; Beetroot; Chana; Chilli; Cooriandar Leave; Cummin; Garlic; Grapes; Groundnut; Guarseed; Guava; Moong Whole; Mooth; Mustard; Sounf; Taramira; Wheat Cotton; White Peas
 1412,Rajasthan,Ganganagar,Rawla APMC,(1506)26304 0
 3623,Rajasthan,Ganganagar,Ridmalsar APMC,(150)241239
 1390,Rajasthan,Ganganagar,Sadulshahar APMC,(1503)22203 0
@@ -3016,91 +3016,91 @@ market_id,state_ut,district,market,commodities_reported
 1391,Rajasthan,Ganganagar,Suratgarh APMC,(1509)22014 0; Paddy
 1386,Rajasthan,Hanumangarh,Bhadara APMC,
 3626,Rajasthan,Hanumangarh,Dablirathan APMC,
-1387,Rajasthan,Hanumangarh,Goluwala APMC,"Bajra, Barley, Wheat; Chana, Guarseed, Moong Whole; Cotton; Mustard, Seasame Seed, Taramira"
-258,Rajasthan,Hanumangarh,Hanumangarh APMC,"Bajra, Barley, Maize, Paddy, Wheat; Chana,; Cotton; Ground Nut, Mustard, Seasame Seed, Taramira; Paddy"
+1387,Rajasthan,Hanumangarh,Goluwala APMC,Bajra; Barley; Chana; Cotton; Guarseed; Moong Whole; Mustard; Seasame Seed; Taramira; Wheat
+258,Rajasthan,Hanumangarh,Hanumangarh APMC,Bajra; Barley; Chana; Cotton; Ground Nut; Maize; Mustard; Paddy; Seasame Seed; Taramira; Wheat
 2758,Rajasthan,Hanumangarh,HanumangarhTown APMC,Paddy
-1388,Rajasthan,Hanumangarh,Nohar APMC,"Bajra, Barley, Wheat; Castor Seed, Groundnut, Mustard Seed, Seasame Seed, Taramira; Chana, Guarseed, Mooth, Moong; Cotton"
-260,Rajasthan,Hanumangarh,Pilibanga APMC,"Bajra, Barley, Wheat, Paddy; Chana, Guarseed, Moong; Cotton; Groundnut, Mustard, Taramira; Paddy"
+1388,Rajasthan,Hanumangarh,Nohar APMC,Bajra; Barley; Castor Seed; Chana; Cotton; Groundnut; Guarseed; Moong; Mooth; Mustard Seed; Seasame Seed; Taramira; Wheat
+260,Rajasthan,Hanumangarh,Pilibanga APMC,Bajra; Barley; Chana; Cotton; Groundnut; Guarseed; Moong; Mustard; Paddy; Taramira; Wheat
 1389,Rajasthan,Hanumangarh,Rawatsar APMC,
 259,Rajasthan,Hanumangarh,Sangriya APMC,Paddy
 4675,Rajasthan,Hanumangarh,Tibbi APMC,Paddy
 2475,Rajasthan,Jaipur,Bagru APMC,
 2744,Rajasthan,Jaipur,Bassi APMC,(1429)22628 3
-1612,Rajasthan,Jaipur,Chaksu APMC,"Bajra, Barley, Jowar, Wheat, Maize; Groundnut, Mustard,"
-2739,Rajasthan,Jaipur,Chomu FV APMC,"Bor; Brinjal, Carrot, Lady Finger, Lemon, Onion, Potato,; Chilli; Chironji; Tomato, Cabbage, Beans-Cluster, Tinda, Pumpkin"
-262,Rajasthan,Jaipur,Chomu Grain APMC,"Bajra, Barley, Wheat; Chana, Guarseed; Groundnut, Mustard, Taramira"
+1612,Rajasthan,Jaipur,Chaksu APMC,Bajra; Barley; Groundnut; Jowar; Maize; Mustard; Wheat
+2739,Rajasthan,Jaipur,Chomu FV APMC,Beans-Cluster; Bor; Brinjal; Cabbage; Carrot; Chilli; Chironji; Lady Finger; Lemon; Onion; Potato; Pumpkin; Tinda; Tomato
+262,Rajasthan,Jaipur,Chomu Grain APMC,Bajra; Barley; Chana; Groundnut; Guarseed; Mustard; Taramira; Wheat
 4394,Rajasthan,Jaipur,Dudu APMC,
-261,Rajasthan,Jaipur,Jaipur (F&V) APMC,"Apple, Banana, Chikoo, Grapes, Mango, Orange, Watermalon, Muskmalon, Pine Apple, Pomeo Granate; Bitter Gourd, Brinjal, Cabbage, Capsicum, Carrot, Cauliflower, Beans-Cluster, Arbi, Cooriandar, Cucumber, Green Chili; Chilli, Cooriandar, Garlic, Ginger"
-263,Rajasthan,Jaipur,Jaipur (Grain) APMC,"Bajra, Barley, Jowar, Wheat; Chana, Guarseed; Ground Nut, Mustard, Taramira"
+261,Rajasthan,Jaipur,Jaipur (F&V) APMC,Apple; Arbi; Banana; Beans-Cluster; Bitter Gourd; Brinjal; Cabbage; Capsicum; Carrot; Cauliflower; Chikoo; Chilli; Cooriandar; Cucumber; Garlic; Ginger; Grapes; Green Chili; Mango; Muskmalon; Orange; Pine Apple; Pomeo Granate; Watermalon
+263,Rajasthan,Jaipur,Jaipur (Grain) APMC,Bajra; Barley; Chana; Ground Nut; Guarseed; Jowar; Mustard; Taramira; Wheat
 264,Rajasthan,Jaipur,Kishangarh Renwal APMC,
 3962,Rajasthan,Jaipur,Rajdhanai Mandi KukarKheda APMC,
-630,Rajasthan,Jaisalmer,Jaisalmer APMC,"Apple, Banana, Chikoo, Grapes, Mango, Orange, Watermalon, Muskmalon, Pine Apple, Pomeo Granate; Barley; Bitter Gourd, Brinjal, Cabbage, Capsicum, Carrot, Cauliflower, Beans-Cluster, Arbi, Cooriandar, Cucumber, Green Chili; Chilli,; Mustard; Peas Green"
+630,Rajasthan,Jaisalmer,Jaisalmer APMC,Apple; Arbi; Banana; Barley; Beans-Cluster; Bitter Gourd; Brinjal; Cabbage; Capsicum; Carrot; Cauliflower; Chikoo; Chilli; Cooriandar; Cucumber; Grapes; Green Chili; Mango; Muskmalon; Mustard; Orange; Peas Green; Pine Apple; Pomeo Granate; Watermalon
 3661,Rajasthan,Jaisalmer,Mohangarh APMC,
 1396,Rajasthan,Jalore,Bhinmal APMC,(2969)22009 0
-631,Rajasthan,Jalore,Jalore APMC,"Bitter Gourd, Brinjal, Cabbage, Capsicum, Carrot, Cauliflower, Beans-Cluster, Arbi, Cooriandar, Cucumber, Green Chili; Garlic, Ginger; Grapes, Mango, Musk Malon, Orange, Papaya, Pine Apple, Pomeo Granate, Wahter Malon,; Maize, Wheat; Peas Green; Taramind"
-2759,Rajasthan,Jalore,Raniwara APMC,"Bajra, Barley, Wheat; Castor Seed, Ground Nut, Mustard; Cummin"
+631,Rajasthan,Jalore,Jalore APMC,Arbi; Beans-Cluster; Bitter Gourd; Brinjal; Cabbage; Capsicum; Carrot; Cauliflower; Cooriandar; Cucumber; Garlic; Ginger; Grapes; Green Chili; Maize; Mango; Musk Malon; Orange; Papaya; Peas Green; Pine Apple; Pomeo Granate; Taramind; Wahter Malon; Wheat
+2759,Rajasthan,Jalore,Raniwara APMC,Bajra; Barley; Castor Seed; Cummin; Ground Nut; Mustard; Wheat
 2465,Rajasthan,Jalore,Sanchore APMC,(2979)22201 5
 1401,Rajasthan,Jhalawar,Bhawani Mandi APMC,(7433)22218 0
 2751,Rajasthan,Jhalawar,Choumahla APMC,
 3890,Rajasthan,Jhalawar,Dag APMC,
-1403,Rajasthan,Jhalawar,Iklera APMC,"Chana, Urad Black; Maize, Wheat; Mustard, Soyabean"
+1403,Rajasthan,Jhalawar,Iklera APMC,Chana; Maize; Mustard; Soyabean; Urad Black; Wheat
 633,Rajasthan,Jhalawar,Jhalarapatan APMC,
 1405,Rajasthan,Jhalawar,Khanpur APMC,(7430)26122 5
 3592,Rajasthan,Jhalawar,Manohararthana APMC,
-1406,Rajasthan,Jhunjhunu,Chirawa APMC,"Bajra; Chana, Guarseed; Cowpea; Mustard"
-3580,Rajasthan,Jhunjhunu,Gudhagorji APMC,"Banana; Barley, Bajra, Wheat; Chana, Guarseed, Lobia, Moong Whole; Groundnut, Mustard Seed"
+1406,Rajasthan,Jhunjhunu,Chirawa APMC,Bajra; Chana; Cowpea; Guarseed; Mustard
+3580,Rajasthan,Jhunjhunu,Gudhagorji APMC,Bajra; Banana; Barley; Chana; Groundnut; Guarseed; Lobia; Moong Whole; Mustard Seed; Wheat
 636,Rajasthan,Jhunjhunu,Jhunjhunu APMC,(1592)23936 9
 265,Rajasthan,Jhunjhunu,Nawalgarh APMC,(1594)22205 9
 1408,Rajasthan,Jhunjhunu,Surajgarh APMC,(1596)23730 8
 2731,Rajasthan,Jodhpur,Bhagat Ki Kothi APMC,(291)257199 9
-1397,Rajasthan,Jodhpur,Bilara APMC,"Chana, Guar Seed, Moong; Cotton; Cummin, Fennal Seed; Isabgol; Mustard Seed, Rape Seed; Wheat"
+1397,Rajasthan,Jodhpur,Bilara APMC,Chana; Cotton; Cummin; Fennal Seed; Guar Seed; Isabgol; Moong; Mustard Seed; Rape Seed; Wheat
 266,Rajasthan,Jodhpur,Jodhpur (F&V) APMC,(291)257017 6
 267,Rajasthan,Jodhpur,Jodhpur (Grain) APMC,(291)257199 9
 2477,Rajasthan,Jodhpur,Osiyan Mathania APMC,
-2464,Rajasthan,Jodhpur,Pipar City APMC,"Chana, Guarseed, Mooth, Moong; Cummin, Sounf; Isabgol; Jowar, Wheat; Mustard"
-1133,Rajasthan,Karauli,Hindoun APMC,"Bajra, Wheat; Chana; Muskmalon; Mustard, Seasame Seed; Spring Onion"
+2464,Rajasthan,Jodhpur,Pipar City APMC,Chana; Cummin; Guarseed; Isabgol; Jowar; Moong; Mooth; Mustard; Sounf; Wheat
+1133,Rajasthan,Karauli,Hindoun APMC,Bajra; Chana; Muskmalon; Mustard; Seasame Seed; Spring Onion; Wheat
 245,Rajasthan,Khairthal Tijara,Khairthal APMC,(1460)22211 2
 3882,Rajasthan,Khairthal Tijara,Kishangarhbas APMC,
 3568,Rajasthan,Khairthal Tijara,Tijara APMC,
-1404,Rajasthan,Kota,Itawa APMC,"Barley, Wheat; Chana, Urad; Coorianadar, Fenugreek; Mustard, Soyabean; Paddy"
+1404,Rajasthan,Kota,Itawa APMC,Barley; Chana; Coorianadar; Fenugreek; Mustard; Paddy; Soyabean; Urad; Wheat
 4395,Rajasthan,Kota,Khatauli APMC,
 2481,Rajasthan,Kota,Kota (F&V) APMC,(744)236018 1
 268,Rajasthan,Kota,Kota APMC,Paddy
-634,Rajasthan,Kota,Ramganjmandi APMC,"Barley, Jowar, Maize, Wheat; Chana, Lentil, Masoor, Moong,; Linseed, Mustard, Soyabean; Muskmalon Isabgol"
+634,Rajasthan,Kota,Ramganjmandi APMC,Barley; Chana; Jowar; Lentil; Linseed; Maize; Masoor; Moong; Muskmalon Isabgol; Mustard; Soyabean; Wheat
 3566,Rajasthan,Kotputli- Behror,Bansoor APMC,
 3571,Rajasthan,Kotputli- Behror,Behror APMC,
 1393,Rajasthan,Kotputli- Behror,Kotputli APMC,(1421)22209 6
 270,Rajasthan,Nagaur,Degana APMC,(1587)22293 3
 3892,Rajasthan,Nagaur,Jayal APMC,
 637,Rajasthan,Nagaur,Merta City APMC,(1590)22003 9
-269,Rajasthan,Nagaur,Nagaur APMC,"(1582)24084 9, 246637"
-632,Rajasthan,Pali,Pali APMC,"Castor Seed, Mustard, Seasame Seed; Jowar, Wheat"
-1398,Rajasthan,Pali,Rani APMC,"Bajra, Barley, Jowar, Maize, Rice, Wheat; Castor, Mustard, Seasame Seed, Taramira; Chana, Guarseed, Moong, Urad; Cotton; Cummin; Isabgol; Methi Leave"
+269,Rajasthan,Nagaur,Nagaur APMC,(1582)24084 9; 246637
+632,Rajasthan,Pali,Pali APMC,Castor Seed; Jowar; Mustard; Seasame Seed; Wheat
+1398,Rajasthan,Pali,Rani APMC,Bajra; Barley; Castor; Chana; Cotton; Cummin; Guarseed; Isabgol; Jowar; Maize; Methi Leave; Moong; Mustard; Rice; Seasame Seed; Taramira; Urad; Wheat
 2732,Rajasthan,Pali,Sojat City APMC,
 1399,Rajasthan,Pali,Sojat Road APMC,
 1134,Rajasthan,Pali,Sumerpur APMC,(2933)25824 7
-2745,Rajasthan,Phalodi,Phalodi APMC,"Bajra, Jowar, Wheat; Castor, Groundnut, Mustard, Taramira; Chana, Guarseed, Mooth, Moong; Cotton; Cummin, Sounf; Isabgol; Taramind"
+2745,Rajasthan,Phalodi,Phalodi APMC,Bajra; Castor; Chana; Cotton; Cummin; Groundnut; Guarseed; Isabgol; Jowar; Moong; Mooth; Mustard; Sounf; Taramind; Taramira; Wheat
 4396,Rajasthan,Pratapgarh,Arnod APMC,
 3658,Rajasthan,Pratapgarh,Chhotisadri APMC,
-253,Rajasthan,Pratapgarh,Pratapgarh APMC,"Ajwain, Cooriandar, Garlic, Fenugreek; Arhar, Chana, Masoor; Barley, Maize, Wheat; Mustard, Soyabean, Taramira; Onion"
-1418,Rajasthan,Rajsamand,Rajsamand APMC,"Amla, Apple, Banana, Ber, Custard Apple, Grape, Guava, Mango Raw, Orange, Papaya, Pineapple, Watermalon; Arhar, Chana, Peas Green; Barley, Maize, Swet Corn, Wheat; Bitter Gourd, Brinjal, Cabbage, Capsicum, Carrot, Cauliflower, Beans-Cluster, Arbi, Cooriandar, Cucumber, Green Chili, Lady Finger, Spinch, Spring Onion, Sweet Potato, Tomato; Cooriandar, Ginger, Turmaric; Groundnut; Mari Gold"
-2468,Rajasthan,Sikar,Fatehpur APMC,"Almond; Amla; Bajra, Barley, Jowar, Wheat; Chana, Guarseed, Moong Whole; Cowpea Red; Mustard, Seasame Seed"
+253,Rajasthan,Pratapgarh,Pratapgarh APMC,Ajwain; Arhar; Barley; Chana; Cooriandar; Fenugreek; Garlic; Maize; Masoor; Mustard; Onion; Soyabean; Taramira; Wheat
+1418,Rajasthan,Rajsamand,Rajsamand APMC,Amla; Apple; Arbi; Arhar; Banana; Barley; Beans-Cluster; Ber; Bitter Gourd; Brinjal; Cabbage; Capsicum; Carrot; Cauliflower; Chana; Cooriandar; Cucumber; Custard Apple; Ginger; Grape; Green Chili; Groundnut; Guava; Lady Finger; Maize; Mango Raw; Mari Gold; Orange; Papaya; Peas Green; Pineapple; Spinch; Spring Onion; Sweet Potato; Swet Corn; Tomato; Turmaric; Watermalon; Wheat
+2468,Rajasthan,Sikar,Fatehpur APMC,Almond; Amla; Bajra; Barley; Chana; Cowpea Red; Guarseed; Jowar; Moong Whole; Mustard; Seasame Seed; Wheat
 1407,Rajasthan,Sikar,Neem Ka Thana APMC,(1574)23006 9
-3963,Rajasthan,Sikar,Palsana APMC,"Bajra, Barley, Wheat; Chana, Guarseed, Mooth, Moong; Groundnut, Mustard, Taramira"
+3963,Rajasthan,Sikar,Palsana APMC,Bajra; Barley; Chana; Groundnut; Guarseed; Moong; Mooth; Mustard; Taramira; Wheat
 638,Rajasthan,Sikar,Sikar APMC,
 639,Rajasthan,Sikar,Sri Madhopur APMC,
 642,Rajasthan,Sirohi,Abu Road APMC,
-273,Rajasthan,Swai Madhopur,Gangapur City APMC,"Bajra, Barley, Paddy, Wheat; Chana, Guarseed, Moong Whold, Urad; Fenugreek; Fenugreek Leaves; Muskmalon; Mustard, Soyabean, Taramira, Seasame Seed"
+273,Rajasthan,Swai Madhopur,Gangapur City APMC,Bajra; Barley; Chana; Fenugreek; Fenugreek Leaves; Guarseed; Moong Whold; Muskmalon; Mustard; Paddy; Seasame Seed; Soyabean; Taramira; Urad; Wheat
 4676,Rajasthan,Swai Madhopur,Khandar APMC,
 635,Rajasthan,Swai Madhopur,Sawai Madhopur APMC,
 1373,Rajasthan,Tonk,Deoli APMC,(1434)23023 3; Paddy
 3791,Rajasthan,Tonk,Dooni APMC,(1434)23563 3
 1375,Rajasthan,Tonk,Malpura APMC,(1437)22571 7
-1376,Rajasthan,Tonk,Niwai APMC,"Bajra, Barley, Jowar, Maize, Wheat; Chana, Guarseed, Moong, Urad; Groundnut, Mustard, Seasame Seed, Taramira; Macewhole, Fenugreek, Sounf; Methi Leave; Muskmalon"
+1376,Rajasthan,Tonk,Niwai APMC,Bajra; Barley; Chana; Fenugreek; Groundnut; Guarseed; Jowar; Macewhole; Maize; Methi Leave; Moong; Muskmalon; Mustard; Seasame Seed; Sounf; Taramira; Urad; Wheat
 2748,Rajasthan,Tonk,Todaraisingh APMC,
 624,Rajasthan,Tonk,Tonk APMC,(1432)24675 0
 2461,Rajasthan,Tonk,Uniyara APMC,
-1417,Rajasthan,Udaipur,Fatehnagar APMC,"Ajwain; Barley, Jowar, Maize, Wheat; Chana, Guarseed; Grapes; Isabgol; Mustard, Sesame Seed"
+1417,Rajasthan,Udaipur,Fatehnagar APMC,Ajwain; Barley; Chana; Grapes; Guarseed; Isabgol; Jowar; Maize; Mustard; Sesame Seed; Wheat
 2738,Rajasthan,Udaipur,Udaipur (F&V) APMC,
 643,Rajasthan,Udaipur,Udaipur (Grain) APMC,Cereals
 2815,Sikkim,East,East Shikkim APMC,
@@ -3132,14 +3132,14 @@ market_id,state_ut,district,market,commodities_reported
 4221,Tamil Nadu,Chengalpet,Thirukalukundram(Uzhavar Sandhai ),
 2911,Tamil Nadu,Chengalpet,Thirukkalukundram RM,Paddy
 2417,Tamil Nadu,Coimbatore,Anaimalai RM,Copra; Copra Grade-1
-1675,Tamil Nadu,Coimbatore,Annur RM,"Banana; Copra, Ground Nut; Cotton; Navane, Jowar, Maize Paddy"
+1675,Tamil Nadu,Coimbatore,Annur RM,Banana; Copra; Cotton; Ground Nut; Jowar; Maize Paddy; Navane
 277,Tamil Nadu,Coimbatore,Coimbatore RM,
 2429,Tamil Nadu,Coimbatore,Karamadai RM,
 2431,Tamil Nadu,Coimbatore,Kinathukkadavu RM,
 4061,Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),
 2821,Tamil Nadu,Coimbatore,Malayadipalayam(Senjeri) RM,
 4060,Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),
-2817,Tamil Nadu,Coimbatore,Negamam RM,"Banana, Coconut; Copra; Cumbu Hybrid, Maize"
+2817,Tamil Nadu,Coimbatore,Negamam RM,Banana; Coconut; Copra; Cumbu Hybrid; Maize
 278,Tamil Nadu,Coimbatore,Pollachi RM,Maize
 4059,Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),
 4057,Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),
@@ -3157,7 +3157,7 @@ market_id,state_ut,district,market,commodities_reported
 2424,Tamil Nadu,Cuddalore,Kattumannarkoil RM,Paddy
 4847,Tamil Nadu,Cuddalore,Kattumannarkoil(Uzhavar Sandhai),
 2423,Tamil Nadu,Cuddalore,Kurunchipadi RM,
-1217,Tamil Nadu,Cuddalore,Panruti RM,"Bajra, Maize, Paddy; Copra, Ground Nut; Cotton; Paddy; Urad"
+1217,Tamil Nadu,Cuddalore,Panruti RM,Bajra; Copra; Cotton; Ground Nut; Maize; Paddy; Urad
 4068,Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),
 3399,Tamil Nadu,Cuddalore,Sethiyathoppu RM,
 2933,Tamil Nadu,Cuddalore,Srimushnam RM,Paddy
@@ -3169,7 +3169,7 @@ market_id,state_ut,district,market,commodities_reported
 4074,Tamil Nadu,Dharmapuri,A.Jattihalli(Uzhavar Sandhai ),
 1472,Tamil Nadu,Dharmapuri,Dharampuri RM,
 4070,Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),
-2038,Tamil Nadu,Dharmapuri,Harur RM,"Bajra, Millet, Maize; Banana; Cotton"
+2038,Tamil Nadu,Dharmapuri,Harur RM,Bajra; Banana; Cotton; Maize; Millet
 4073,Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),
 2985,Tamil Nadu,Dharmapuri,Kambainallur RM,
 4846,Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),
@@ -3186,20 +3186,20 @@ market_id,state_ut,district,market,commodities_reported
 4075,Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),
 2956,Tamil Nadu,Dindigul,Gopalpatti RM,
 4078,Tamil Nadu,Dindigul,Kodaikkanal(Uzhavar Sandhai),
-2955,Tamil Nadu,Dindigul,Natham RM,"Bottle Gourd, Pumpkin; Coconut; Cotton; Gingelli Seeds; Ragi, Cumbu, Maize Paddy"
-2438,Tamil Nadu,Dindigul,Oddanchatram RM,"Coconut; Copra; Cotton; Cucumber, Lady Finger; Maize; Paddy"
+2955,Tamil Nadu,Dindigul,Natham RM,Bottle Gourd; Coconut; Cotton; Cumbu; Gingelli Seeds; Maize Paddy; Pumpkin; Ragi
+2438,Tamil Nadu,Dindigul,Oddanchatram RM,Coconut; Copra; Cotton; Cucumber; Lady Finger; Maize; Paddy
 2440,Tamil Nadu,Dindigul,Palani RM,Paddy
 4076,Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),
 3313,Tamil Nadu,Dindigul,Vadamadurai  RM,
 3312,Tamil Nadu,Dindigul,Vedachandur RM,
 4080,Tamil Nadu,Dindigul,Vedasandur(Uzhavar Sandhai ),
-1223,Tamil Nadu,Erode,Anthiyur RM,"Banana; Copra, Ground Nut; Cotton; Maize; Turmeric, Turmeric Bulb"
+1223,Tamil Nadu,Erode,Anthiyur RM,Banana; Copra; Cotton; Ground Nut; Maize; Turmeric; Turmeric Bulb
 1225,Tamil Nadu,Erode,Avalpoonthurai RM,
 2822,Tamil Nadu,Erode,Bhavani RM,
 281,Tamil Nadu,Erode,Boothapadi RM,Paddy
 2823,Tamil Nadu,Erode,Chithode RM,
 2835,Tamil Nadu,Erode,Elumathur RM,
-280,Tamil Nadu,Erode,Erode RM,"Turmeric, Turmeric Bulb"
+280,Tamil Nadu,Erode,Erode RM,Turmeric; Turmeric Bulb
 2825,Tamil Nadu,Erode,Gobichettipalayam RM,
 4082,Tamil Nadu,Erode,Gobichettipalayam(Uzhavar Sandhai ),
 1224,Tamil Nadu,Erode,Kavundhampadi RM,
@@ -3212,21 +3212,21 @@ market_id,state_ut,district,market,commodities_reported
 4668,Tamil Nadu,Erode,Punjai Pulliyampatti RM,
 4081,Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),
 4083,Tamil Nadu,Erode,Sathiyamagalam(Uzhavar Sandhai ),
-3370,Tamil Nadu,Erode,Sathyamangalam RM,"Coconut; Copra; Cotton; Maize, Paddy"
+3370,Tamil Nadu,Erode,Sathyamangalam RM,Coconut; Copra; Cotton; Maize; Paddy
 2427,Tamil Nadu,Erode,Sivagiri RM,
 2831,Tamil Nadu,Erode,Thalavadi RM,
 4086,Tamil Nadu,Erode,Thalavadi(Uzhavar Sandhai ),
 2833,Tamil Nadu,Erode,Vellankoil RM,
 2414,Tamil Nadu,Kallakurichi,Chinnasalem RM,
-1216,Tamil Nadu,Kallakurichi,Kallakurichi RM,"Bajra, Maize, Ragi; Groundnut, Raw Groundnut; Horse Gram, Green Gram, Urad; Paddy"
+1216,Tamil Nadu,Kallakurichi,Kallakurichi RM,Bajra; Green Gram; Groundnut; Horse Gram; Maize; Paddy; Ragi; Raw Groundnut; Urad
 4222,Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),
 2837,Tamil Nadu,Kallakurichi,Manalurpet RM,
-1215,Tamil Nadu,Kallakurichi,Sankarapuram RM,"Bajra, Maize, Paddy; Groundnut; Paddy; Urad"
+1215,Tamil Nadu,Kallakurichi,Sankarapuram RM,Bajra; Groundnut; Maize; Paddy; Urad
 4224,Tamil Nadu,Kallakurichi,Sankarapuram(Uzhavar Sandhai ),
 1670,Tamil Nadu,Kallakurichi,Thiagadurgam RM,Paddy
 4888,Tamil Nadu,Kallakurichi,Thirunavalur RM,Paddy
 292,Tamil Nadu,Kallakurichi,Ulundurpet RM,Paddy
-4223,Tamil Nadu,Kallakurichi,Ulundurpettai(Uzhavar Sandhai ),"Arhar; Bajra, Maize, Paddy; Coconut; Cowpea Black; Groundnut, Gingelly"
+4223,Tamil Nadu,Kallakurichi,Ulundurpettai(Uzhavar Sandhai ),Arhar; Bajra; Coconut; Cowpea Black; Gingelly; Groundnut; Maize; Paddy
 1467,Tamil Nadu,Kancheepuram,Kancheepuram RM,Paddy
 4087,Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),
 4090,Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),
@@ -3276,11 +3276,11 @@ market_id,state_ut,district,market,commodities_reported
 4721,Tamil Nadu,Madurai,T.Kallupatti RM,Paddy
 1682,Tamil Nadu,Madurai,Thirumangalam RM,Paddy
 4105,Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),
-2951,Tamil Nadu,Madurai,Usilampatti RM,"Bajra, Jowar, Maize; Coconut; Cotton; Jaggery Black; Paddy"
+2951,Tamil Nadu,Madurai,Usilampatti RM,Bajra; Coconut; Cotton; Jaggery Black; Jowar; Maize; Paddy
 4104,Tamil Nadu,Madurai,Usilampatti(Uzhavar Sandhai ),
 4789,Tamil Nadu,Madurai,Vadipatti RM,
 2960,Tamil Nadu,Mayiladuthurai,Kuttalam RM,Paddy
-2961,Tamil Nadu,Mayiladuthurai,Mayiladuthurai RM,"Coconut; Cotton, Cotton Bags; Gingelli Oil; Paddy"
+2961,Tamil Nadu,Mayiladuthurai,Mayiladuthurai RM,Coconut; Cotton; Cotton Bags; Gingelli Oil; Paddy
 4108,Tamil Nadu,Mayiladuthurai,Mayiladuthurai(Uzhavar Sandhai ),
 1680,Tamil Nadu,Mayiladuthurai,Sembanarkoil RM,Coconut; Copra; Cotton Bags; Paddy; Tur/Arhar
 4110,Tamil Nadu,Mayiladuthurai,Sirkali(Uzhavar Sandhai ),Coconut; Cotton
@@ -3297,7 +3297,7 @@ market_id,state_ut,district,market,commodities_reported
 2426,Tamil Nadu,Namakkal,Namagiripettai RM,
 646,Tamil Nadu,Namakkal,Namakkal RM,
 4111,Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),
-4115,Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),"Coconut,; Copra, Castor Seeds; Jaggery; Turmeric, Turmeric Bulb"
+4115,Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),Castor Seeds; Coconut; Copra; Jaggery; Turmeric; Turmeric Bulb
 2939,Tamil Nadu,Namakkal,Rasipuram RM,
 4113,Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),
 2940,Tamil Nadu,Namakkal,Tiruchengode RM,
@@ -3327,17 +3327,17 @@ market_id,state_ut,district,market,commodities_reported
 2981,Tamil Nadu,Ramanathapuram,Kamuthi RM,Chillies; Cotton; Paddy
 4131,Tamil Nadu,Ramanathapuram,Kamuthi(Uzhavar Sandhai ),
 4744,Tamil Nadu,Ramanathapuram,Mudukulathur RM,
-2437,Tamil Nadu,Ramanathapuram,Paramakudi RM,"Bajra, Paddy; Cotton; Ground Nut; Paddy; Turmeric, Turmeric Bulb"
+2437,Tamil Nadu,Ramanathapuram,Paramakudi RM,Bajra; Cotton; Ground Nut; Paddy; Turmeric; Turmeric Bulb
 4130,Tamil Nadu,Ramanathapuram,Paramakudi(Uzhavar Sandhai ),
 2983,Tamil Nadu,Ramanathapuram,Rajasingamangalam RM,Chillies; Cotton; Paddy
 1475,Tamil Nadu,Ramanathapuram,Ramanathapuram RM,Paddy
 4129,Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),
 4785,Tamil Nadu,Ramanathapuram,Thiruvadanai RM,
-1063,Tamil Nadu,Ranipet,Ammoor RM,"Bajra, Millet, Paddy Ragi; Chillies; Groundnut; Paddy; Red Gram"
+1063,Tamil Nadu,Ranipet,Ammoor RM,Bajra; Chillies; Groundnut; Millet; Paddy; Paddy Ragi; Red Gram
 2927,Tamil Nadu,Ranipet,Arakonam RM,
 2923,Tamil Nadu,Ranipet,Arcot RM,Paddy
 4226,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),
-1668,Tamil Nadu,Ranipet,Kalavai RM,"Ground Nut; Paddy; Paddy, Wheat"
+1668,Tamil Nadu,Ranipet,Kalavai RM,Ground Nut; Paddy; Wheat
 2929,Tamil Nadu,Ranipet,Kaveripakkam RM,Paddy
 4225,Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),
 2922,Tamil Nadu,Ranipet,Thimiri RM,
@@ -3413,12 +3413,12 @@ market_id,state_ut,district,market,commodities_reported
 4155,Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),
 2952,Tamil Nadu,Theni,Chinnamanur RM,
 4159,Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),
-2439,Tamil Nadu,Theni,Cumbum RM,"Cumbu, Jowar; Groundnut, Gingeli; Horse Gram"
+2439,Tamil Nadu,Theni,Cumbum RM,Cumbu; Gingeli; Groundnut; Horse Gram; Jowar
 4157,Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),
 4154,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),
 4879,Tamil Nadu,Theni,Periyakulam RM,
 4156,Tamil Nadu,Theni,Periyakulam(Uzhavar Sandhai ),
-1473,Tamil Nadu,Theni,Theni RM,"Arhar; Bajra, Jowar, Paddy; Coconut; Copra, Ground Nuts; Cotton; Garlic; Paddy; Pumpkin"
+1473,Tamil Nadu,Theni,Theni RM,Arhar; Bajra; Coconut; Copra; Cotton; Garlic; Ground Nuts; Jowar; Paddy; Pumpkin
 4153,Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),
 4787,Tamil Nadu,Theni,Uthamapalayam RM,
 4857,Tamil Nadu,Thenkasi,Alangulam RM,Paddy
@@ -3462,7 +3462,7 @@ market_id,state_ut,district,market,commodities_reported
 4237,Tamil Nadu,Thiruppur,Kangayam(Uzhavar Sandhai ),
 2827,Tamil Nadu,Thiruppur,Kunnathur RM,
 2432,Tamil Nadu,Thiruppur,Madathukkulam RM,Paddy
-1677,Tamil Nadu,Thiruppur,Moolanur RM,"Copra, Ground Nut; Cotton"
+1677,Tamil Nadu,Thiruppur,Moolanur RM,Copra; Cotton; Ground Nut
 2834,Tamil Nadu,Thiruppur,Muthur RM,
 2416,Tamil Nadu,Thiruppur,Palladam RM,Paddy
 4232,Tamil Nadu,Thiruppur,Palladam(Uzhavar Sandhai ),
@@ -3472,7 +3472,7 @@ market_id,state_ut,district,market,commodities_reported
 276,Tamil Nadu,Thiruppur,Thiruppur RM,Bajra; Coconut; Cotton
 4234,Tamil Nadu,Thiruppur,Tiruppur (North) (Uzhavar Sandhai ),
 4235,Tamil Nadu,Thiruppur,Tiruppur (South) (Uzhavar Sandhai ),
-4233,Tamil Nadu,Thiruppur,Udumalpet(Uzhavar Sandhai ),"Coconut; Copra; Maize, Paddy"
+4233,Tamil Nadu,Thiruppur,Udumalpet(Uzhavar Sandhai ),Coconut; Copra; Maize; Paddy
 1061,Tamil Nadu,Thiruppur,Udumalpettai RM,
 2832,Tamil Nadu,Thiruppur,Vellakkoil RM,
 4167,Tamil Nadu,Thiruvallur,Ambattur(Uzhavar Sandhai ),
@@ -3490,7 +3490,7 @@ market_id,state_ut,district,market,commodities_reported
 4166,Tamil Nadu,Thiruvallur,Tiruvallur(Uzhavar Sandhai ),
 2913,Tamil Nadu,Thiruvallur,Uthukottai RM,Paddy
 4856,Tamil Nadu,Thiruvannamalai,Adamangalampudur RM,
-1669,Tamil Nadu,Thiruvannamalai,Arani RM,"Paddy; Paddy, Paddy Common"
+1669,Tamil Nadu,Thiruvannamalai,Arani RM,Paddy; Paddy Common
 4182,Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),
 2916,Tamil Nadu,Thiruvannamalai,Chengam RM,
 4184,Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),
@@ -3550,7 +3550,7 @@ market_id,state_ut,district,market,commodities_reported
 2258,Tamil Nadu,Tiruvarur,Vaduvur RM,
 2254,Tamil Nadu,Tiruvarur,Valangaiman RM,
 4177,Tamil Nadu,Tiruvarur,Valangaiman(Uzhavar Sandhai ),
-2421,Tamil Nadu,Vellore,Gudiyatham RM,"Copra, Ground Nut; Cotton; Horse Gram; Paddy"
+2421,Tamil Nadu,Vellore,Gudiyatham RM,Copra; Cotton; Ground Nut; Horse Gram; Paddy
 4198,Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),
 4199,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),
 4197,Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),
@@ -3558,27 +3558,27 @@ market_id,state_ut,district,market,commodities_reported
 2993,Tamil Nadu,Vellore,Katpadi(Uzhavar Santhai),
 4849,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),
 4850,Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),
-1469,Tamil Nadu,Vellore,Vellore RM,"Copra, Groundnut; Jaggery; Paddy"
+1469,Tamil Nadu,Vellore,Vellore RM,Copra; Groundnut; Jaggery; Paddy
 4196,Tamil Nadu,Vellore,Vellore(Uzhavar Sandhai ),
 2936,Tamil Nadu,Villupuram,Ananthapuram RM,
-1062,Tamil Nadu,Villupuram,Avalurpet RM,"Ground Nut; Paddy; Paddy, Paddy Common; Urad"
-289,Tamil Nadu,Villupuram,Gingee RM,"Cotton; Green Gram, Urad; Ground Nut; Paddy; Paddy Bajra, Cumbu"
+1062,Tamil Nadu,Villupuram,Avalurpet RM,Ground Nut; Paddy; Paddy Common; Urad
+289,Tamil Nadu,Villupuram,Gingee RM,Cotton; Cumbu; Green Gram; Ground Nut; Paddy; Paddy Bajra; Urad
 4202,Tamil Nadu,Villupuram,Gingee(Uzhavar Sandhai ),
 1671,Tamil Nadu,Villupuram,Marakkanam RM,
 4875,Tamil Nadu,Villupuram,Melsithamur RM,
 2938,Tamil Nadu,Villupuram,Moongilthuraipattu RM,
 290,Tamil Nadu,Villupuram,Thirukoilur RM,Paddy
 2836,Tamil Nadu,Villupuram,Thiruvennainallur RM,Paddy
-1214,Tamil Nadu,Villupuram,Tindivanam RM,"Bajra, Cumbu; Gingelli, Ground Nut; Moath, Green Gram"
+1214,Tamil Nadu,Villupuram,Tindivanam RM,Bajra; Cumbu; Gingelli; Green Gram; Ground Nut; Moath
 4200,Tamil Nadu,Villupuram,Tindivanam(Uzhavar Sandhai ),
 2937,Tamil Nadu,Villupuram,Valathi RM,
 1672,Tamil Nadu,Villupuram,Vikaravandi RM,Paddy
-291,Tamil Nadu,Villupuram,Villupuram RM,"Cotton; Maize, Paddy; Paddy; Sesame Seed, Sunflower; Urad (Black Gram)"
+291,Tamil Nadu,Villupuram,Villupuram RM,Cotton; Maize; Paddy; Sesame Seed; Sunflower; Urad (Black Gram)
 4201,Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),
 1068,Tamil Nadu,Virudhunagar,Aruppukottai RM,
 4203,Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),
 4209,Tamil Nadu,Virudhunagar,Kariyapatti(Uzhavar Sandhai ),
-293,Tamil Nadu,Virudhunagar,Rajapalayam RM,"Coconut; Copra; Cotton; Maize, Paddy; Paddy"
+293,Tamil Nadu,Virudhunagar,Rajapalayam RM,Coconut; Copra; Cotton; Maize; Paddy
 4204,Tamil Nadu,Virudhunagar,Rajapalayam(Uzhavar Sandhai ),
 2977,Tamil Nadu,Virudhunagar,Sathur RM,
 4208,Tamil Nadu,Virudhunagar,Sathur(Uzhavar Sandhai ),
@@ -3617,19 +3617,19 @@ market_id,state_ut,district,market,commodities_reported
 3332,Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,
 3479,Telangana,Jagtial,APMC Pegadapally,Paddy
 868,Telangana,Jagtial,Dharmapuri APMC,Paddy
-881,Telangana,Jagtial,Gollapally APMC,"Paddy; Paddy,Maize; Red Gram; Turmeric"
+881,Telangana,Jagtial,Gollapally APMC,Maize; Paddy; Red Gram; Turmeric
 3483,Telangana,Jagtial,Ibrahimpatnam,Paddy
-896,Telangana,Jagtial,Jagtial APMC,"Castor Seed, Ground Nut; Paddy; Paddy,Maize; Red Gram, Green Gram, Black Gram, Bengal Gram; Turmeric"
+896,Telangana,Jagtial,Jagtial APMC,Bengal Gram; Black Gram; Castor Seed; Green Gram; Ground Nut; Maize; Paddy; Red Gram; Turmeric
 3015,Telangana,Jagtial,KATHALAPUR,Paddy
 921,Telangana,Jagtial,Korutla,
 3761,Telangana,Jagtial,Mallapur,Paddy
 3016,Telangana,Jagtial,Medipally AMC,Paddy
-951,Telangana,Jagtial,Metpally APMC,"Paddy; Paddy,Maize; Turmeric"
+951,Telangana,Jagtial,Metpally APMC,Maize; Paddy; Turmeric
 4765,Telangana,Jagtial,Raikal APMC,Paddy
 4792,Telangana,Jagtial,Velgatoor APMC,Paddy
 901,Telangana,Jangaon,Jangaon APMC,Paddy
 830,Telangana,Jogulamba Gadwal,Alampur APMC,Paddy
-7,Telangana,Jogulamba Gadwal,Gadwal APMC,"Castor Seed, Ground Nut; Paddy; Red Gram"
+7,Telangana,Jogulamba Gadwal,Gadwal APMC,Castor Seed; Ground Nut; Paddy; Red Gram
 2408,Telangana,Kamareddy,Bhiknoor APMC,
 2409,Telangana,Kamareddy,Bichkunda APMC,
 3508,Telangana,Kamareddy,Birkur APMC,
@@ -3640,20 +3640,20 @@ market_id,state_ut,district,market,commodities_reported
 3509,Telangana,Kamareddy,Sadashivnagar APMC,
 372,Telangana,Kamareddy,Yellareddy APMC,
 3017,Telangana,Karimnagar,AMC Mallial,Paddy
-862,Telangana,Karimnagar,Choppadandi APMC,"Castor Seed; Paddy; Paddy,Maize; Red Gram, Black Gram, Green Gram"
-876,Telangana,Karimnagar,Gangadhara APMC,"Paddy; Paddy,Maize; Red Gram"
+862,Telangana,Karimnagar,Choppadandi APMC,Black Gram; Castor Seed; Green Gram; Maize; Paddy; Red Gram
+876,Telangana,Karimnagar,Gangadhara APMC,Maize; Paddy; Red Gram
 3498,Telangana,Karimnagar,Gopalraopet APMC,
 775,Telangana,Karimnagar,Husnabad APMC,Maize & Paddy; Paddy
 890,Telangana,Karimnagar,Huzzurabad APMC,Paddy
-4,Telangana,Karimnagar,Jammikunta APMC,"Paddy, Maize"
-3,Telangana,Karimnagar,Karimnagar APMC,"Castor Seed, Ground Nut; Paddy; Paddy,Maize; Red Gram, Green Gram, Black Gram, Bengal Gram"
+4,Telangana,Karimnagar,Jammikunta APMC,Maize; Paddy
+3,Telangana,Karimnagar,Karimnagar APMC,Bengal Gram; Black Gram; Castor Seed; Green Gram; Ground Nut; Maize; Paddy; Red Gram
 3762,Telangana,Karimnagar,Manakodur APMC,Paddy
 1026,Telangana,Karimnagar,Sultanabad APMC,Paddy
 4788,Telangana,Karimnagar,V.Saidapur APMC,Paddy
 1188,Telangana,Karimnagar,"Weekly Market Area,RBZ APMC",
 3496,Telangana,Khammam,Enkoor APMC,Chillies; Maize
 906,Telangana,Khammam,Kallur APMC,Paddy
-5,Telangana,Khammam,Khammam APMC,"Ground Nut; Maize; Red Gram, Green Gram, Black Gram"
+5,Telangana,Khammam,Khammam APMC,Black Gram; Green Gram; Ground Nut; Maize; Red Gram
 4737,Telangana,Khammam,Maddulapally APMC,
 3490,Telangana,Khammam,Madhira APMC,
 3491,Telangana,Khammam,Nelakondapally APMC,Paddy
@@ -3662,15 +3662,15 @@ market_id,state_ut,district,market,commodities_reported
 3497,Telangana,Khammam,Sattupally APMC,Paddy
 1057,Telangana,Khammam,Wyra APMC,Paddy
 378,Telangana,Mahabubabad,Kesamudram APMC,Paddy
-942,Telangana,Mahabubabad,Mahabubabad APMC,"Chillies; Ground Nut; Paddy; Paddy,Maize; Red Gram, Green Gram, Black,Gram"
+942,Telangana,Mahabubabad,Mahabubabad APMC,Black; Chillies; Gram; Green Gram; Ground Nut; Maize; Paddy; Red Gram
 1036,Telangana,Mahabubabad,Thorrur APMC,
-6,Telangana,Mahbubnagar,Badepally APMC,"Paddy; Paddy,Maize; Red Gram, Horse Gram; Sun Flower, Castor Seed, Ground Nut"
+6,Telangana,Mahbubnagar,Badepally APMC,Castor Seed; Ground Nut; Horse Gram; Maize; Paddy; Red Gram; Sun Flower
 4691,Telangana,Mahbubnagar,Balanagar APMC,
-1221,Telangana,Mahbubnagar,Devarakadra APMC,"Castor Seed, Ground Nut; Paddy; Red Gram"
+1221,Telangana,Mahbubnagar,Devarakadra APMC,Castor Seed; Ground Nut; Paddy; Red Gram
 3327,Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),
 8,Telangana,Mahbubnagar,Mahbubnagar APMC,Ground Nut; Maize; Paddy
 2401,Telangana,Mahbubnagar,Nagarkurnool(Talkapalli) APMC,
-2398,Telangana,Mahbubnagar,Nawabpet APMC,"Ground Nut; Paddy; Paddy,Maize; Red Gram"
+2398,Telangana,Mahbubnagar,Nawabpet APMC,Ground Nut; Maize; Paddy; Red Gram
 3476,Telangana,Mancherial,Bellampally APMC,Paddy
 858,Telangana,Mancherial,Chennur APMC,Paddy
 4718,Telangana,Mancherial,Jannaram APMC,Paddy
@@ -3685,12 +3685,12 @@ market_id,state_ut,district,market,commodities_reported
 1193,Telangana,Medchal Malkajgiri,"Kukatpally,RBZ",
 950,Telangana,Medchal Malkajgiri,Medchal APMC,
 954,Telangana,Mulugu,Mulugu APMC,
-824,Telangana,Nagarkurnool,Achampet APMC,"Castor Seed, Sufflower, Ground Nut; Maize, Bajra, Jowar; Red Gram, Horse Gram"
+824,Telangana,Nagarkurnool,Achampet APMC,Bajra; Castor Seed; Ground Nut; Horse Gram; Jowar; Maize; Red Gram; Sufflower
 2402,Telangana,Nagarkurnool,Amrabad APMC,
-907,Telangana,Nagarkurnool,Kalwakurthy APMC,"Maize; Red Gram; Sun Flower, Castor Seed, Ground Nut"
+907,Telangana,Nagarkurnool,Kalwakurthy APMC,Castor Seed; Ground Nut; Maize; Red Gram; Sun Flower
 919,Telangana,Nagarkurnool,Kollapur APMC,Paddy
 922,Telangana,Nagarkurnool,Kosgi APMC,Paddy
-771,Telangana,Nagarkurnool,Nagarkurnool APMC,"Castor Seed; Paddy; Paddy, Maize, Ragi; Red Gram"
+771,Telangana,Nagarkurnool,Nagarkurnool APMC,Castor Seed; Maize; Paddy; Ragi; Red Gram
 854,Telangana,Nalgonda,Chandur APMC,
 2403,Telangana,Nalgonda,Chandur(Mungodu) APMC,
 376,Telangana,Nalgonda,Chityal APMC,
@@ -3705,9 +3705,9 @@ market_id,state_ut,district,market,commodities_reported
 4663,Telangana,Nalgonda,Nidamanoor APMC,Paddy
 4780,Telangana,Nalgonda,Shaligowraram APMC,
 1048,Telangana,Nalgonda,Venkateswarnagar APMC,
-943,Telangana,Narayanpet,Makthal APMC,"Castor Seed, Ground Nut; Paddy"
-967,Telangana,Narayanpet,Narayanpet APMC,"Castor Seed, Sufflower, Ground Nut; Paddy; Red Gram, Bengal Gram, Green Gram, Black Gram"
-846,Telangana,Nirmal,Bhainsa APMC,"Red Gram, Bengal Gram; Turmeric"
+943,Telangana,Narayanpet,Makthal APMC,Castor Seed; Ground Nut; Paddy
+967,Telangana,Narayanpet,Narayanpet APMC,Bengal Gram; Black Gram; Castor Seed; Green Gram; Ground Nut; Paddy; Red Gram; Sufflower
+846,Telangana,Nirmal,Bhainsa APMC,Bengal Gram; Red Gram; Turmeric
 915,Telangana,Nirmal,Khanapur APMC,Paddy
 929,Telangana,Nirmal,Kuber APMC,
 350,Telangana,Nirmal,Nirmal APMC,
@@ -3718,7 +3718,7 @@ market_id,state_ut,district,market,commodities_reported
 3397,Telangana,Nizamabad,Kammarpally APMC,
 3507,Telangana,Nizamabad,Kotagiri APMC,
 1191,Telangana,Nizamabad,"NGOs Colony,RBZ",
-14,Telangana,Nizamabad,Nizamabad APMC,"Castor Seeds, Ground Nut; Field Bean; Paddy; Paddy, Maize, Bajra; Red Gram, Bengal Gram, Green Gram, Black Gram; Turmeric"
+14,Telangana,Nizamabad,Nizamabad APMC,Bajra; Bengal Gram; Black Gram; Castor Seeds; Field Bean; Green Gram; Ground Nut; Maize; Paddy; Red Gram; Turmeric
 1190,Telangana,Nizamabad,"Pullanga X Road,RBZ",
 2814,Telangana,Nizamabad,Varni APMC,
 3510,Telangana,Nizamabad,Velpur APMC,
@@ -3745,17 +3745,17 @@ market_id,state_ut,district,market,commodities_reported
 966,Telangana,Ranga Reddy,Narsingi APMC,
 1015,Telangana,Ranga Reddy,Sardarnagar APMC,Paddy
 1194,Telangana,Ranga Reddy,"Saroornagar,RBZ",
-9,Telangana,Ranga Reddy,Shadnagar APMC,"Maize, Paddy; Paddy; Red Gram; Tamarind"
+9,Telangana,Ranga Reddy,Shadnagar APMC,Maize; Paddy; Red Gram; Tamarind
 1019,Telangana,Ranga Reddy,Shankarapally APMC,Onion
 1195,Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",
 4757,Telangana,Sangareddy,APMC PATANCHERU,
-772,Telangana,Sangareddy,Jogipet APMC,"Ground Nut; Maize; Red Gram, Green Gram, Black Gram, Bengal Gram"
+772,Telangana,Sangareddy,Jogipet APMC,Bengal Gram; Black Gram; Green Gram; Ground Nut; Maize; Red Gram
 970,Telangana,Sangareddy,Narayankhed APMC,
 4766,Telangana,Sangareddy,Raikode APMC,
-11,Telangana,Sangareddy,Sadasivpet APMC,"Maize; Onion; Red Gram, Bengal Gram; Turmeric"
+11,Telangana,Sangareddy,Sadasivpet APMC,Bengal Gram; Maize; Onion; Red Gram; Turmeric
 1202,Telangana,Sangareddy,Sangareddy APMC,
-3763,Telangana,Sangareddy,Vatpally APMC,"Red Gram, Bengal Gram, Green Gram, Black Gram"
-375,Telangana,Sangareddy,Zaheerabad APMC,"Maize; Red Gram, Green Gram, Bengal Gram, Black Gram; Soya Been, Castor Seed, Sun Flower, Safflower"
+3763,Telangana,Sangareddy,Vatpally APMC,Bengal Gram; Black Gram; Green Gram; Red Gram
+375,Telangana,Sangareddy,Zaheerabad APMC,Bengal Gram; Black Gram; Castor Seed; Green Gram; Maize; Red Gram; Safflower; Soya Been; Sun Flower
 4693,Telangana,Siddipet,Bejjenki APMC,Paddy
 4700,Telangana,Siddipet,Chinnakodur APMC,
 4702,Telangana,Siddipet,Doulthabad APMC,
@@ -3765,7 +3765,7 @@ market_id,state_ut,district,market,commodities_reported
 4731,Telangana,Siddipet,Kondapaka APMC,
 4742,Telangana,Siddipet,Mirdoddi APMC,
 4746,Telangana,Siddipet,Nangunoor APMC,Paddy
-10,Telangana,Siddipet,Siddipet APMC,"Castor Seeds, Sunflower, Ground Nut; Paddy; Paddy,Maize; Red Gram, Green Gram,"
+10,Telangana,Siddipet,Siddipet APMC,Castor Seeds; Green Gram; Ground Nut; Maize; Paddy; Red Gram; Sunflower
 3328,Telangana,Siddipet,Siddipet(Rythu Bazar),
 2002,Telangana,Siddipet,Thoguta APMC,
 3401,Telangana,Siddipet,Vantamamidi APMC,
@@ -3773,15 +3773,15 @@ market_id,state_ut,district,market,commodities_reported
 891,Telangana,Suryapet,Huzurnagar APMC,Paddy
 773,Telangana,Suryapet,Kodad APMC,Paddy
 1995,Telangana,Suryapet,Neredcherla APMC,Paddy
-13,Telangana,Suryapet,Suryapeta APMC,"Castor Seed, Ground Nut; Paddy; Red Gram, Green Gram, Black Gram"
+13,Telangana,Suryapet,Suryapeta APMC,Black Gram; Castor Seed; Green Gram; Ground Nut; Paddy; Red Gram
 1037,Telangana,Suryapet,Thungathurthy APMC,Paddy
 4692,Telangana,Vikarabad,Basheerabad APMC,
 4701,Telangana,Vikarabad,Dharur APMC,Paddy
 4734,Telangana,Vikarabad,Kulkacherla APMC,
 949,Telangana,Vikarabad,Marapally APMC,
 985,Telangana,Vikarabad,Pargi APMC,Paddy
-1030,Telangana,Vikarabad,Tanduru APMC,"Castor Seed, Ground Nut; Paddy; Paddy,Maize; Red Gram, Green Gram, Black Gram; Red Gram, Green Gram, Black Gram, Bengal Gram; Safflower, Soya Bean; Turmeric"
-373,Telangana,Vikarabad,Vikarabad APMC,"Maize; Paddy; Red Gram, Green Gram, Bengal Gram, BlackGram; Turmeric"
+1030,Telangana,Vikarabad,Tanduru APMC,Bengal Gram; Black Gram; Castor Seed; Green Gram; Ground Nut; Maize; Paddy; Red Gram; Safflower; Soya Bean; Turmeric
+373,Telangana,Vikarabad,Vikarabad APMC,Bengal Gram; BlackGram; Green Gram; Maize; Paddy; Red Gram; Turmeric
 370,Telangana,Wanaparthy,Atmakur APMC,
 4759,Telangana,Wanaparthy,Pebbair APMC,
 1054,Telangana,Wanaparthy,Wanaparthy Road APMC,Castor Seed; Ground Nut
@@ -3789,7 +3789,7 @@ market_id,state_ut,district,market,commodities_reported
 856,Telangana,Warangal,Cherial APMC,Paddy
 971,Telangana,Warangal,Narsampet APMC,
 2410,Telangana,Warangal,Nekkonda APMC,Paddy
-19,Telangana,Warangal,Warangal APMC,"Maize, Chana; Red Gram, Green Gram,; Sun Flower, Castor Seed, Soya"
+19,Telangana,Warangal,Warangal APMC,Castor Seed; Chana; Green Gram; Maize; Red Gram; Soya; Sun Flower
 1056,Telangana,Warangal,Wardhannapet APMC,
 1994,Telangana,Yadadri Bhuvanagiri,Aler APMC,Paddy
 850,Telangana,Yadadri Bhuvanagiri,Bhongir APMC,Paddy
@@ -3831,7 +3831,7 @@ market_id,state_ut,district,market,commodities_reported
 2194,Uttar Pradesh,Agra,Achnera APMC,Paddy
 297,Uttar Pradesh,Agra,Agra APMC,
 2193,Uttar Pradesh,Agra,Fatehabad APMC,
-2197,Uttar Pradesh,Agra,Fatehpur Sikri APMC,"Bajra, Barley, Paddy, Wheat; Paddy; Potato"
+2197,Uttar Pradesh,Agra,Fatehpur Sikri APMC,Bajra; Barley; Paddy; Potato; Wheat
 2196,Uttar Pradesh,Agra,Jagnair APMC,
 4813,Uttar Pradesh,Agra,Jarar APMC,
 2195,Uttar Pradesh,Agra,Khairagarh APMC,
@@ -3843,49 +3843,49 @@ market_id,state_ut,district,market,commodities_reported
 1721,Uttar Pradesh,Ambedkarnagar,Akbarpur APMC,Paddy
 4824,Uttar Pradesh,Ambedkarnagar,Tanda Akbarpur APMC,Paddy
 1761,Uttar Pradesh,Amethi,Jafarganj APMC,Paddy
-659,Uttar Pradesh,Amethi,Sultanpur APMC,"Ginger; Mahua; Mango, Guava, Banana; Moong, Urad. Peas Green; Mustard, Sesame Seeds; Paddy; Paddy, Wheat; Tomato, Potato, Capsicum, Bottle Gourd, Pumpkin, Raddish"
+659,Uttar Pradesh,Amethi,Sultanpur APMC,Banana; Bottle Gourd; Capsicum; Ginger; Guava; Mahua; Mango; Moong; Mustard; Paddy; Potato; Pumpkin; Raddish; Sesame Seeds; Tomato; Urad. Peas Green; Wheat
 1140,Uttar Pradesh,Amroha,Amroha APMC,
 2209,Uttar Pradesh,Amroha,Dhanaura APMC,
-1787,Uttar Pradesh,Amroha,Hasanpur APMC,"Bajra, Paddy,; Banana; Chilli; Jaggery; Lemons, Onion, Raddish, Tomato; Paddy"
+1787,Uttar Pradesh,Amroha,Hasanpur APMC,Bajra; Banana; Chilli; Jaggery; Lemons; Onion; Paddy; Raddish; Tomato
 2223,Uttar Pradesh,Auraiya,Achalda APMC,Paddy
 796,Uttar Pradesh,Auraiya,Auraiya APMC,Paddy
 1765,Uttar Pradesh,Auraiya,Dibiapur APMC,Paddy
-4681,Uttar Pradesh,Ayodhya,Ayodhya APMC,"Apple, Banana, Mango; Carrot, Cucumber, Lemon, Onions; Paddy; Peas Green, Pes White; Red Chillies; Soyabeans; Wheat"
+4681,Uttar Pradesh,Ayodhya,Ayodhya APMC,Apple; Banana; Carrot; Cucumber; Lemon; Mango; Onions; Paddy; Peas Green; Pes White; Red Chillies; Soyabeans; Wheat
 2239,Uttar Pradesh,Ayodhya,Rudauli APMC,Paddy
-663,Uttar Pradesh,Azamgarh,Azamgarh APMC,"Arhar, Lobia, Peas Green; Banana, Custard Apple; Brinjal, Carrot, Cauliflower; Garlic; Maize; Paddy"
+663,Uttar Pradesh,Azamgarh,Azamgarh APMC,Arhar; Banana; Brinjal; Carrot; Cauliflower; Custard Apple; Garlic; Lobia; Maize; Paddy; Peas Green
 2215,Uttar Pradesh,Badaun,Babrala APMC,Paddy
 655,Uttar Pradesh,Badaun,Badayoun APMC,Paddy
-1790,Uttar Pradesh,Badaun,Bilsi APMC,"Bajra, Maize, Paddy, Wheat; Brinjal, Carrot, Cauliflower; Masoor, Urad; Mustard; Paddy"
+1790,Uttar Pradesh,Badaun,Bilsi APMC,Bajra; Brinjal; Carrot; Cauliflower; Maize; Masoor; Mustard; Paddy; Urad; Wheat
 2213,Uttar Pradesh,Badaun,Bisoli APMC,Paddy
 1792,Uttar Pradesh,Badaun,Dataganj APMC,Paddy
 4812,Uttar Pradesh,Badaun,Islam Nagar APMC,Paddy
 2216,Uttar Pradesh,Badaun,Shahaswan APMC,Paddy
-1744,Uttar Pradesh,Badaun,Ujhani APMC,"Apple, Banan, Jack Fruit; Bajra, Maize New, Paddy; Lobia, Peas Green, Masoor; Mustard, Sesame; Paddy; Potato, Tomato; inger, Garlic, Chillies"
-2214,Uttar Pradesh,Badaun,Wazirganj APMC,"Bajra, Maize, Paddy; Paddy; Urad (Black Gram)"
+1744,Uttar Pradesh,Badaun,Ujhani APMC,Apple; Bajra; Banan; Chillies; Garlic; Jack Fruit; Lobia; Maize New; Masoor; Mustard; Paddy; Peas Green; Potato; Sesame; Tomato; inger
+2214,Uttar Pradesh,Badaun,Wazirganj APMC,Bajra; Maize; Paddy; Urad (Black Gram)
 649,Uttar Pradesh,Baghpat,Baraut APMC,
 2181,Uttar Pradesh,Baghpat,Khekda APMC,
-299,Uttar Pradesh,Bahraich,Bahraich APMC,"Bajra, Jowar, Maize, Paddy, Wheat; Chana, Masoor, Urad; Garlic, Ginger; Mustard, Peanuts; Onion, Green Chillies, Cucumber; Paddy; Watermelons; unhemp"
+299,Uttar Pradesh,Bahraich,Bahraich APMC,Bajra; Chana; Cucumber; Garlic; Ginger; Green Chillies; Jowar; Maize; Masoor; Mustard; Onion; Paddy; Peanuts; Urad; Watermelons; Wheat; unhemp
 4815,Uttar Pradesh,Bahraich,Mihipurwa APMC,Paddy
 1763,Uttar Pradesh,Bahraich,Naanpara APMC,Paddy
 4820,Uttar Pradesh,Bahraich,Risia APMC,Paddy
 4821,Uttar Pradesh,Bahraich,Rupaidiha APMC,Paddy
-300,Uttar Pradesh,Ballia,Ballia APMC,"Banana; Brinjal, Carrot, Cauliflower; Chilli desi; Green Peas; Paddy; Wheat"
+300,Uttar Pradesh,Ballia,Ballia APMC,Banana; Brinjal; Carrot; Cauliflower; Chilli desi; Green Peas; Paddy; Wheat
 2246,Uttar Pradesh,Ballia,Chitwadagaon APMC,Paddy
 2245,Uttar Pradesh,Ballia,Rasda APMC,Paddy
 2247,Uttar Pradesh,Ballia,Vilthararoad APMC,Paddy
-1722,Uttar Pradesh,Balrampur,Balrampur APMC,"Apple, Banana, Mango; Brinjal, Carrot, Cauliflower; Chilli Badiga; Chironji; Lobia; Paddy; Paddy, Wheat"
+1722,Uttar Pradesh,Balrampur,Balrampur APMC,Apple; Banana; Brinjal; Carrot; Cauliflower; Chilli Badiga; Chironji; Lobia; Mango; Paddy; Wheat
 2251,Uttar Pradesh,Balrampur,Panchpedwa APMC,Paddy
-1772,Uttar Pradesh,Balrampur,Tulsipur APMC,"Guava; Lemon, Raddish potato, onion; Mustard; Paddy; Paddy, Wheat"
+1772,Uttar Pradesh,Balrampur,Tulsipur APMC,Guava; Lemon; Mustard; Paddy; Raddish potato; Wheat; onion
 4809,Uttar Pradesh,Balrampur,Utraula APMC,Paddy
 1747,Uttar Pradesh,Banda,Atarra APMC,Paddy
 1801,Uttar Pradesh,Banda,Baberu APMC,Paddy
-1725,Uttar Pradesh,Banda,Banda APMC,"Beetroot, Bitter; Carnation; Chilli Teja; Linseeds, Mustard; Maize, Paddy, Rice Wheat; Mango, Orange, Papaya; Masoor, Moong; Paddy"
-301,Uttar Pradesh,Barabanki,Barabanki APMC,"Apple, Mango, Papaya; Brinjal, Carrot, Cauliflower; Chana, Masoor, Urad; Chilli Badiga, Coriander, Ginger; Ground nut, Mustard; Jaggery; Maize, Paddy, heat; Paddy"
-1760,Uttar Pradesh,Barabanki,Safdarganj APMC,"Ground nut; Masoor; Paddy; Paddy, Rice, Wheat; Sweet Potato"
+1725,Uttar Pradesh,Banda,Banda APMC,Beetroot; Bitter; Carnation; Chilli Teja; Linseeds; Maize; Mango; Masoor; Moong; Mustard; Orange; Paddy; Papaya; Rice Wheat
+301,Uttar Pradesh,Barabanki,Barabanki APMC,Apple; Brinjal; Carrot; Cauliflower; Chana; Chilli Badiga; Coriander; Ginger; Ground nut; Jaggery; Maize; Mango; Masoor; Mustard; Paddy; Papaya; Urad; heat
+1760,Uttar Pradesh,Barabanki,Safdarganj APMC,Ground nut; Masoor; Paddy; Rice; Sweet Potato; Wheat
 2212,Uttar Pradesh,Bareilly,Anwala APMC,Paddy
 1745,Uttar Pradesh,Bareilly,Baheri APMC,Paddy
-302,Uttar Pradesh,Bareilly,Bareilly APMC,"Bajra, Barley, Paddy, Wheat; Banana, Mango, Grapes; Brinjal, Carrot, Cauliflower; Chana, Masur, Urad; Chilli, Garlic; Cotton; Ground nut, Mustard; Paddy"
-662,Uttar Pradesh,Basti,Basti APMC,"Banana, Mango, Orange; Brinjal, Carrot, Cauliflower; Chillies; Green Peas; Paddy; Paddy, Wheat"
+302,Uttar Pradesh,Bareilly,Bareilly APMC,Bajra; Banana; Barley; Brinjal; Carrot; Cauliflower; Chana; Chilli; Cotton; Garlic; Grapes; Ground nut; Mango; Masur; Mustard; Paddy; Urad; Wheat
+662,Uttar Pradesh,Basti,Basti APMC,Banana; Brinjal; Carrot; Cauliflower; Chillies; Green Peas; Mango; Orange; Paddy; Wheat
 1966,Uttar Pradesh,Bhadohi(Sant Ravi Nagar),Gopiganj APMC,Paddy
 1138,Uttar Pradesh,Bijnor,Bijnaur APMC,Paddy
 1742,Uttar Pradesh,Bijnor,Chaandpur APMC,
@@ -3895,11 +3895,11 @@ market_id,state_ut,district,market,commodities_reported
 2207,Uttar Pradesh,Bijnor,Nagina APMC,Paddy
 1791,Uttar Pradesh,Bijnor,Najibabad APMC,Paddy
 2185,Uttar Pradesh,Bulandshahar,Anoop Shahar APMC,Paddy
-647,Uttar Pradesh,Bulandshahar,Buland Shahr APMC,"Maize, Paddy, Wheat; Mango, Orange, Papaya; Mustard; Paddy; Peas Green, Pes White; Raisins"
+647,Uttar Pradesh,Bulandshahar,Buland Shahr APMC,Maize; Mango; Mustard; Orange; Paddy; Papaya; Peas Green; Pes White; Raisins; Wheat
 1781,Uttar Pradesh,Bulandshahar,Divai APMC,Paddy
 1783,Uttar Pradesh,Bulandshahar,Gulavati APMC,Paddy
-2182,Uttar Pradesh,Bulandshahar,Jahangirabad APMC,"Bajra, Paddy, Wheat; Bitter Goaurd, Arbi, Tomato, Potato; Chilli, Ginger; Guava Jack Fruit, Mango; Horse gram, Chana, Masoor; Mustard Seeds; Paddy"
-1753,Uttar Pradesh,Bulandshahar,Khurja APMC,"Apple, Banana, Guava; Bajra, Maize, Paddy, Wheat; Chilli Badiga, Coriander, Ginger; Ivy Gourd, Colacasia, Cabbage, Lady Finger, Tomato, Potato, Raddish; Mustard Goundnut, Castors seeds; Paddy"
+2182,Uttar Pradesh,Bulandshahar,Jahangirabad APMC,Arbi; Bajra; Bitter Goaurd; Chana; Chilli; Ginger; Guava Jack Fruit; Horse gram; Mango; Masoor; Mustard Seeds; Paddy; Potato; Tomato; Wheat
+1753,Uttar Pradesh,Bulandshahar,Khurja APMC,Apple; Bajra; Banana; Cabbage; Castors seeds; Chilli Badiga; Colacasia; Coriander; Ginger; Guava; Ivy Gourd; Lady Finger; Maize; Mustard Goundnut; Paddy; Potato; Raddish; Tomato; Wheat
 2184,Uttar Pradesh,Bulandshahar,Sikanderabad APMC,Paddy
 2186,Uttar Pradesh,Bulandshahar,Sikarpur APMC,Paddy
 2183,Uttar Pradesh,Bulandshahar,Siyana APMC,Paddy
@@ -3909,68 +3909,68 @@ market_id,state_ut,district,market,commodities_reported
 661,Uttar Pradesh,Deoria,Devariya APMC,Paddy
 2202,Uttar Pradesh,Etah,Aliganj APMC,Paddy
 2203,Uttar Pradesh,Etah,Awagarh APMC,Paddy
-652,Uttar Pradesh,Etah,Etah APMC,"Arbi, Brinjal, Cabbage, Carrot, Onion, Potato, Tomato; Bajra, Maize, Paddy, Wheat; Ground nut, Mustard, Sesame; Mango, MUSKMELON, Watermelon; Moong, Masoor, Urad; Paddy; Sounf"
+652,Uttar Pradesh,Etah,Etah APMC,Arbi; Bajra; Brinjal; Cabbage; Carrot; Ground nut; MUSKMELON; Maize; Mango; Masoor; Moong; Mustard; Onion; Paddy; Potato; Sesame; Sounf; Tomato; Urad; Watermelon; Wheat
 1741,Uttar Pradesh,Etawah,Bharthna APMC,Paddy
-309,Uttar Pradesh,Etawah,Etawah APMC,"Bajra, Maize, Paddy, Wheat; Mahua; Paddy"
+309,Uttar Pradesh,Etawah,Etawah APMC,Bajra; Mahua; Maize; Paddy; Wheat
 1770,Uttar Pradesh,Etawah,Jasvantnagar APMC,Paddy
 305,Uttar Pradesh,Farukhabad,Farukhabad APMC,Paddy
 2221,Uttar Pradesh,Farukhabad,Kamlaganj APMC,Paddy
 1737,Uttar Pradesh,Farukhabad,Kayamganj APMC,Paddy
 2222,Uttar Pradesh,Farukhabad,Mohamadabad APMC,Paddy
-1748,Uttar Pradesh,Fatehpur,Bindki APMC,"Moong; Mustard; Paddy; Paddy, Wheat"
-795,Uttar Pradesh,Fatehpur,Fatehpur APMC,"Apple, Grapes, Pomegranate; Chilli Desi, Garlic, Ginger; Maize, What; Onion, Potato, Pumpkin, Raddish; Paddy; Ridge Gourd, Snake Gourd, Tomato, Potato"
+1748,Uttar Pradesh,Fatehpur,Bindki APMC,Moong; Mustard; Paddy; Wheat
+795,Uttar Pradesh,Fatehpur,Fatehpur APMC,Apple; Chilli Desi; Garlic; Ginger; Grapes; Maize; Onion; Paddy; Pomegranate; Potato; Pumpkin; Raddish; Ridge Gourd; Snake Gourd; Tomato; What
 1769,Uttar Pradesh,Fatehpur,Jahanabad APMC,Paddy
 2238,Uttar Pradesh,Fatehpur,Khaga APMC,Paddy
 1767,Uttar Pradesh,Fatehpur,Kishunpur APMC,Paddy
-816,Uttar Pradesh,Firozabad,Firozabad APMC,"Arbi, Brinjal, Cabbage, Carrot, Onion, Potato, Tomato; Bajra, Maize, Wheat"
+816,Uttar Pradesh,Firozabad,Firozabad APMC,Arbi; Bajra; Brinjal; Cabbage; Carrot; Maize; Onion; Potato; Tomato; Wheat
 1758,Uttar Pradesh,Firozabad,Shikohabad APMC,Paddy
 2204,Uttar Pradesh,Firozabad,Sirsaganj APMC,Paddy
-2205,Uttar Pradesh,Firozabad,Tundla APMC,"Barley, Maize, Paddy, Wheat; Guava; Mustard; Paddy"
-1729,Uttar Pradesh,Gautam Budh Nagar,DADRI APMC,"Bajra, Paddy, Wheat; Chana, Moong; Chilli; Onion, Potato, Tomato; Paddy"
+2205,Uttar Pradesh,Firozabad,Tundla APMC,Barley; Guava; Maize; Mustard; Paddy; Wheat
+1729,Uttar Pradesh,Gautam Budh Nagar,DADRI APMC,Bajra; Chana; Chilli; Moong; Onion; Paddy; Potato; Tomato; Wheat
 2187,Uttar Pradesh,Gautam Budh Nagar,Dankaur APMC,Paddy
 4814,Uttar Pradesh,Gautam Budh Nagar,Jewar APMC,Paddy
-306,Uttar Pradesh,Ghaziabad,Ghaziabad APMC,"Apple, Grapes, Pomegranate,; Arhar, Chana, Horse Gram, Masoor, Lobia, Moath, Moong,; Bajra, Barley, Maize, Paddy, Wheat; Chilli 273, Chilli Desi, Garlic; Jaggery; Mustard Seeds; Paddy; Pumpkin, Raddish, Onion, Potato"
-1726,Uttar Pradesh,Ghaziabad,Hapur APMC,"Apple, Banana, Guava; Barley, Maize, Jowar, Paddy; Brinjal, Cauliflower, Cabbage, Clacasia, Lemons, Coriande Leaves; Chana(Bengal Gram) Urad, Green Gram; Chilli; Ground Nut, Mustard; Jaggery Black, Jaggery; Onion, Potato, Pumpkin, Raddish; Paddy"
+306,Uttar Pradesh,Ghaziabad,Ghaziabad APMC,Apple; Arhar; Bajra; Barley; Chana; Chilli 273; Chilli Desi; Garlic; Grapes; Horse Gram; Jaggery; Lobia; Maize; Masoor; Moath; Moong; Mustard Seeds; Onion; Paddy; Pomegranate; Potato; Pumpkin; Raddish; Wheat
+1726,Uttar Pradesh,Ghaziabad,Hapur APMC,Apple; Banana; Barley; Brinjal; Cabbage; Cauliflower; Chana(Bengal Gram) Urad; Chilli; Clacasia; Coriande Leaves; Green Gram; Ground Nut; Guava; Jaggery; Jaggery Black; Jowar; Lemons; Maize; Mustard; Onion; Paddy; Potato; Pumpkin; Raddish
 2180,Uttar Pradesh,Ghaziabad,Muradnagar APMC,
 2803,Uttar Pradesh,Ghaziabad,Noida APMC,
 2242,Uttar Pradesh,Ghazipur,Jamanian APMC,Paddy
-2801,Uttar Pradesh,Ghazipur,Jangipura APMC,"Bajra, Paddy, Wheat; Masoor; Paddy"
+2801,Uttar Pradesh,Ghazipur,Jangipura APMC,Bajra; Masoor; Paddy; Wheat
 4825,Uttar Pradesh,Ghazipur,Saidpur APMC,Paddy
 2241,Uttar Pradesh,Ghazipur,Yusufpur APMC,Paddy
 4682,Uttar Pradesh,Gonda,Colonelganj APMC,Paddy
-658,Uttar Pradesh,Gonda,Gonda APMC,"Maize, Wheat, Paddy; Masoor, Peas White; Mustard Seeds; Paddy; Sweet Potato"
+658,Uttar Pradesh,Gonda,Gonda APMC,Maize; Masoor; Mustard Seeds; Paddy; Peas White; Sweet Potato; Wheat
 2240,Uttar Pradesh,Gonda,Nawabganj APMC,Paddy
 2248,Uttar Pradesh,Gorakhpur,Chorichora APMC,Paddy
-307,Uttar Pradesh,Gorakhpur,Gorakhpur APMC,"Barley, Rice, Paddy, Wheat; Paddy"
+307,Uttar Pradesh,Gorakhpur,Gorakhpur APMC,Barley; Paddy; Rice; Wheat
 1751,Uttar Pradesh,Gorakhpur,Sehjanwa APMC,Paddy
-1795,Uttar Pradesh,Hamirpur,Bharuasumerpur APMC,"Bajra, Jowar, Wheat; Chana, Masoor; Mustard; Paddy"
+1795,Uttar Pradesh,Hamirpur,Bharuasumerpur APMC,Bajra; Chana; Jowar; Masoor; Mustard; Paddy; Wheat
 2237,Uttar Pradesh,Hamirpur,Kurara APMC,Paddy
 1794,Uttar Pradesh,Hamirpur,Maudaha APMC,Paddy
 2236,Uttar Pradesh,Hamirpur,Muskara APMC,Paddy
 1728,Uttar Pradesh,Hamirpur,Raath APMC,Paddy
-308,Uttar Pradesh,Hardoi,Hardoi APMC,"Paddy; Paddy, Bajra, Jowar"
-1777,Uttar Pradesh,Hardoi,Madhoganj APMC,"Bengal Gram, Masoor, Urad; Green Chilli, Potato, Raddish, Tomato, Cabbage; Ground nut Shell, Mustard; Orange, Apple, Banana, Jack Friut, Grapes; Paddy; Paddy ponni, Maize, Paddy, Bajra, Millets"
-2230,Uttar Pradesh,Hardoi,Sandi APMC,"Apple, Mango; Bottle Gourd, Cabbage; Musard; Paddy; Wheat"
+308,Uttar Pradesh,Hardoi,Hardoi APMC,Bajra; Jowar; Paddy
+1777,Uttar Pradesh,Hardoi,Madhoganj APMC,Apple; Bajra; Banana; Bengal Gram; Cabbage; Grapes; Green Chilli; Ground nut Shell; Jack Friut; Maize; Masoor; Millets; Mustard; Orange; Paddy; Paddy ponni; Potato; Raddish; Tomato; Urad
+2230,Uttar Pradesh,Hardoi,Sandi APMC,Apple; Bottle Gourd; Cabbage; Mango; Musard; Paddy; Wheat
 1775,Uttar Pradesh,Hardoi,Sandila APMC,Paddy
 1776,Uttar Pradesh,Hardoi,Shahabad(New Mandi) APMC,Paddy
 1730,Uttar Pradesh,Hathras,Haathras APMC,Paddy
 2200,Uttar Pradesh,Hathras,Shadabad APMC,Paddy
 1756,Uttar Pradesh,Hathras,Sikandraraau APMC,Paddy
 1797,Uttar Pradesh,Jalaun (Orai),Ait APMC,Paddy
-1793,Uttar Pradesh,Jalaun (Orai),Jalaun APMC,"Bottle Gourd, Tmato, Potato; Ginger; Maize, Paddy, Wheat; Mango, Banana, Jack Fruit; Paddy; Peas Green, Pes White, Maoor; Sesame Seeds"
+1793,Uttar Pradesh,Jalaun (Orai),Jalaun APMC,Banana; Bottle Gourd; Ginger; Jack Fruit; Maize; Mango; Maoor; Paddy; Peas Green; Pes White; Potato; Sesame Seeds; Tmato; Wheat
 2235,Uttar Pradesh,Jalaun (Orai),Kadaura APMC,Paddy
 1802,Uttar Pradesh,Jalaun (Orai),Kalpi APMC,
-1738,Uttar Pradesh,Jalaun (Orai),Konch APMC,"Apple, Chikoos, Custard Apple,; Bajra, Maize, Paddy, Wheat; Bottle Gourd, Bitter Gourd, Raddish Cauliflower; Ginger; Masoor, Urad, Moong, Bengal GRAM; Mustard Seeds, Mustard White; Paddy"
+1738,Uttar Pradesh,Jalaun (Orai),Konch APMC,Apple; Bajra; Bengal GRAM; Bitter Gourd; Bottle Gourd; Chikoos; Custard Apple; Ginger; Maize; Masoor; Moong; Mustard Seeds; Mustard White; Paddy; Raddish Cauliflower; Urad; Wheat
 2234,Uttar Pradesh,Jalaun (Orai),Madhogarh APMC,Paddy
 1717,Uttar Pradesh,Jalaun (Orai),Orai APMC,Paddy
-310,Uttar Pradesh,Jaunpur,Jaunpur APMC,"Bitter Gourd, Raddish Cauliflower; Paddy; Peas Geen"
+310,Uttar Pradesh,Jaunpur,Jaunpur APMC,Bitter Gourd; Paddy; Peas Geen; Raddish Cauliflower
 1780,Uttar Pradesh,Jaunpur,Mugrabaadshahpur APMC,Paddy
 1779,Uttar Pradesh,Jaunpur,Shahganj APMC,Paddy
 2232,Uttar Pradesh,Jhansi,Baruwasagar APMC,
 1799,Uttar Pradesh,Jhansi,Chirgaon APMC,Paddy
 1750,Uttar Pradesh,Jhansi,Gurusarai APMC,
-666,Uttar Pradesh,Jhansi,Jhansi APMC,"Apple, Muskmelon, Peach; Arhar, Chana, Urad, Peas Green; Bajra, Jowar, Maize, Paddy, Wheat; Ground Nut, Mustard; Mahua Flower; Spinavh, Potato, Onion, Raddish; Turmeric, Ginger, Chilies"
-1739,Uttar Pradesh,Jhansi,Mauranipur APMC,"Bajra, Paddy 1001, Paddy, Wheat; Beetroot, Bitter Gourd, Brinjal; Chikoos, Apple, Banana, Papaya; Masoor, Chana, Tur/Arhar; Mustard, Sesame"
+666,Uttar Pradesh,Jhansi,Jhansi APMC,Apple; Arhar; Bajra; Chana; Chilies; Ginger; Ground Nut; Jowar; Mahua Flower; Maize; Muskmelon; Mustard; Onion; Paddy; Peach; Peas Green; Potato; Raddish; Spinavh; Turmeric; Urad; Wheat
+1739,Uttar Pradesh,Jhansi,Mauranipur APMC,Apple; Bajra; Banana; Beetroot; Bitter Gourd; Brinjal; Chana; Chikoos; Masoor; Mustard; Paddy; Paddy 1001; Papaya; Sesame; Tur/Arhar; Wheat
 1800,Uttar Pradesh,Jhansi,Moth APMC,Paddy
 4665,Uttar Pradesh,Kannuj,Chhibramau APMC,Paddy
 1718,Uttar Pradesh,Kannuj,Kannauj APMC,Paddy
@@ -3989,53 +3989,53 @@ market_id,state_ut,district,market,commodities_reported
 1968,Uttar Pradesh,Khiri (Lakhimpur),Mohammdi APMC,Paddy
 1969,Uttar Pradesh,Khiri (Lakhimpur),Tikonia APMC,Paddy
 4683,Uttar Pradesh,Kushinagar,Kushinagar APMC,Paddy
-1731,Uttar Pradesh,Lakhimpur,Golagokarnath APMC,"Arhar, Masoor, Lobia; Carnation; Chilli Teja A/C, Garlic, Ginger; Kinnow, Appl, Banana, Guava, Papaya; Maize, Paddy, Wheat; Mustard; Paddy; Raisins; Tomato, Potato, Colacasia, Binjal, Cabbage, Cauliflower, Bhindi"
-313,Uttar Pradesh,Lakhimpur,Lakhimpur APMC,"Guava Jack Fruit, Mango; Maize, Paddy, Bajra, Millets; Mustard; Paddy"
-1746,Uttar Pradesh,Lakhimpur,Paliakala APMC,"Cabbage, Capsicum, Raddish, Potato, Tomato; Chillies red, Ginger, Garlic; Ground Nut, Mustard; Jack Fruit, Pomegranate, Orange, Kinnow; Maize, Bajra, Paddy, Wheat; Paddy; Rajma, Chana, Urad"
-314,Uttar Pradesh,Lalitpur,Lalitpur APMC,"Apple, Banana, JackFriut, Grapes; Chana, Masoor, Moong; Green Chilli, Potato, Raddish; Maize, Paddy, Bajra, Millets; Mustard, Ground nut, Peanuts; Paddy"
+1731,Uttar Pradesh,Lakhimpur,Golagokarnath APMC,Appl; Arhar; Banana; Bhindi; Binjal; Cabbage; Carnation; Cauliflower; Chilli Teja A/C; Colacasia; Garlic; Ginger; Guava; Kinnow; Lobia; Maize; Masoor; Mustard; Paddy; Papaya; Potato; Raisins; Tomato; Wheat
+313,Uttar Pradesh,Lakhimpur,Lakhimpur APMC,Bajra; Guava Jack Fruit; Maize; Mango; Millets; Mustard; Paddy
+1746,Uttar Pradesh,Lakhimpur,Paliakala APMC,Bajra; Cabbage; Capsicum; Chana; Chillies red; Garlic; Ginger; Ground Nut; Jack Fruit; Kinnow; Maize; Mustard; Orange; Paddy; Pomegranate; Potato; Raddish; Rajma; Tomato; Urad; Wheat
+314,Uttar Pradesh,Lalitpur,Lalitpur APMC,Apple; Bajra; Banana; Chana; Grapes; Green Chilli; Ground nut; JackFriut; Maize; Masoor; Millets; Moong; Mustard; Paddy; Peanuts; Potato; Raddish
 1798,Uttar Pradesh,Lalitpur,Mehrauni APMC,Paddy
 2224,Uttar Pradesh,Lucknow,Banthara APMC,Paddy
-315,Uttar Pradesh,Lucknow,Lucknow APMC,"Almonds(Bada m); Apple, Banana, JackFriut, Grapes; Chana, Masoor, Moong; Chilli 5, Garlic, Ginger; Ground nut, Castor, Ground nuts broken; Maize, Paddy, Bajra, Millets; Paddy; Spinach, Potato, Onion, Raddish"
+315,Uttar Pradesh,Lucknow,Lucknow APMC,Almonds(Bada m); Apple; Bajra; Banana; Castor; Chana; Chilli 5; Garlic; Ginger; Grapes; Ground nut; Ground nuts broken; JackFriut; Maize; Masoor; Millets; Moong; Onion; Paddy; Potato; Raddish; Spinach
 1773,Uttar Pradesh,Maharajganj,Anandnagar APMC,Paddy
 2250,Uttar Pradesh,Maharajganj,Gadaura APMC,Paddy
 1771,Uttar Pradesh,Maharajganj,Nautnava APMC,Paddy
 1716,Uttar Pradesh,Maharajganj,Partaval APMC,Paddy
 1796,Uttar Pradesh,Mahoba,Charkhari APMC,
-797,Uttar Pradesh,Mahoba,Mahoba APMC,"Arhar, Chana, Masoor, Moong, Peas green, Urad; Bajra, Barley, Paddy, Wheat; Jaggery; Mahua; Orange, Apple, Banana, Jack Friut, Grapes; Sesame, mustard, Gingely seeds, Ground Nut"
+797,Uttar Pradesh,Mahoba,Mahoba APMC,Apple; Arhar; Bajra; Banana; Barley; Chana; Gingely seeds; Grapes; Ground Nut; Jack Friut; Jaggery; Mahua; Masoor; Moong; Orange; Paddy; Peas green; Sesame; Urad; Wheat; mustard
 4819,Uttar Pradesh,Mahoba,Panwari APMC,Paddy
 2201,Uttar Pradesh,Mainpuri,Bewar APMC,Paddy
 1757,Uttar Pradesh,Mainpuri,Ghiraur APMC,Paddy
-316,Uttar Pradesh,Mainpuri,Mainpuri APMC,"Apple, Banana, Guava; Bajra, Barley, Paddy, Wheat; Chillies, Chilli Badiga, Chilli Desi; Green Chilli, Potato, Raddish, Tomato, Cabbage; Ground nut, Mustard; Paddy"
+316,Uttar Pradesh,Mainpuri,Mainpuri APMC,Apple; Bajra; Banana; Barley; Cabbage; Chilli Badiga; Chilli Desi; Chillies; Green Chilli; Ground nut; Guava; Mustard; Paddy; Potato; Raddish; Tomato; Wheat
 1142,Uttar Pradesh,Mathura,Kosikalan APMC,Paddy
-653,Uttar Pradesh,Mathura,Mathura APMC,"Arhar, Chana, Masoor, Moong, Peas green, Urad; Bajra, Barley, Paddy, Wheat; Chikoos, Apple, Banana, Papaya, Oranges; Chillies, Chilli Badiga, Chilli Desi; Cotton; Ground nut, Mustard; Paddy; Spinach, Potato, Onion, Raddish, Tomato, Brinjal, Cabbage, Cauliflower"
+653,Uttar Pradesh,Mathura,Mathura APMC,Apple; Arhar; Bajra; Banana; Barley; Brinjal; Cabbage; Cauliflower; Chana; Chikoos; Chilli Badiga; Chilli Desi; Chillies; Cotton; Ground nut; Masoor; Moong; Mustard; Onion; Oranges; Paddy; Papaya; Peas green; Potato; Raddish; Spinach; Tomato; Urad; Wheat
 2244,Uttar Pradesh,Mau(Maunathbhanjan),Doharighat APMC,Paddy
-1715,Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,"Apple, Banana, JackFriut, Grapes; Ginger, Garlic; Green Chilli, Potato, Raddish; Maize; Masoor, Urad, Moong, Bengal GRAM; Paddy"
+1715,Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Apple; Banana; Bengal GRAM; Garlic; Ginger; Grapes; Green Chilli; JackFriut; Maize; Masoor; Moong; Paddy; Potato; Raddish; Urad
 2178,Uttar Pradesh,Meerut,Mawana APMC,Paddy
-317,Uttar Pradesh,Meerut,Meerut APMC,"Bajra, Paddy 1001, Paddy, Wheat; Chikoos, Apple, Banana, Papaya, Pomegranate; Ginger, Garlic, Chillies; Ground nut; Jaggry; Paddy; Potato, Onion, Raddish, Tomato, Brinjal, Cabbage, Cauliflower; Rajma, Chana,"
+317,Uttar Pradesh,Meerut,Meerut APMC,Apple; Bajra; Banana; Brinjal; Cabbage; Cauliflower; Chana; Chikoos; Chillies; Garlic; Ginger; Ground nut; Jaggry; Onion; Paddy; Paddy 1001; Papaya; Pomegranate; Potato; Raddish; Rajma; Tomato; Wheat
 2179,Uttar Pradesh,Meerut,Parikshitgarh APMC,Paddy
 1784,Uttar Pradesh,Meerut,Sardhana APMC,
 2243,Uttar Pradesh,Mirzapur,Ahirora APMC,Paddy
-664,Uttar Pradesh,Mirzapur,Mirzapur APMC,"Bajra, Paddy, Wheat; Chilli 273 A/C, Chilly Teja; Grapes, Pomegranate, Chikoos, Mangoes,; Onion, Potato, Pumpkin, Raddish; Paddy; Rajma, Chana, Masoor, Black Gram"
+664,Uttar Pradesh,Mirzapur,Mirzapur APMC,Bajra; Black Gram; Chana; Chikoos; Chilli 273 A/C; Chilly Teja; Grapes; Mangoes; Masoor; Onion; Paddy; Pomegranate; Potato; Pumpkin; Raddish; Rajma; Wheat
 651,Uttar Pradesh,Muzaffarnagar,Khatauli APMC,Paddy
 682,Uttar Pradesh,Muzaffarnagar,Muzzafarnagar APMC,Paddy
 2192,Uttar Pradesh,Muzaffarnagar,Shahpur APMC,
 1735,Uttar Pradesh,Pillibhit,Bishalpur APMC,Paddy
-320,Uttar Pradesh,Pillibhit,Pilibhit APMC,"Apple, Ber, Oranges; Cabbage, Capsicum, Cauliflowe; Chilli 273, Chilli red; Jaggery; Paddy; Paddy Ponni, Paddy 1001, Maize; Rajma, Chana, Urad"
-1732,Uttar Pradesh,Pillibhit,Puranpur APMC,"Bajra, Paddy, Wheat; Bengal Gram, Masoor, Urad; Chikoos, Watermelons, Muskmelons; Chillies red, Ginger, Garlic; Paddy; Spinach, Cabbage, Tomato, Cauliflower, Potato, Green Chillies, Capsicum"
-660,Uttar Pradesh,Pratapgarh,Pratapgarh APMC,"Paddy; Paddy 1001, Maize, Bajra, Paddy, Wheat; Papaya, Oanges, Grapes; Spinach, Onion, Potato, Arvi, Cabbage, Cauliflower; Tur/Arhar; inger, Garlic, Chillies"
+320,Uttar Pradesh,Pillibhit,Pilibhit APMC,Apple; Ber; Cabbage; Capsicum; Cauliflowe; Chana; Chilli 273; Chilli red; Jaggery; Maize; Oranges; Paddy; Paddy 1001; Paddy Ponni; Rajma; Urad
+1732,Uttar Pradesh,Pillibhit,Puranpur APMC,Bajra; Bengal Gram; Cabbage; Capsicum; Cauliflower; Chikoos; Chillies red; Garlic; Ginger; Green Chillies; Masoor; Muskmelons; Paddy; Potato; Spinach; Tomato; Urad; Watermelons; Wheat
+660,Uttar Pradesh,Pratapgarh,Pratapgarh APMC,Arvi; Bajra; Cabbage; Cauliflower; Chillies; Garlic; Grapes; Maize; Oanges; Onion; Paddy; Paddy 1001; Papaya; Potato; Spinach; Tur/Arhar; Wheat; inger
 1724,Uttar Pradesh,Prayagraj,Ajuha APMC,Paddy
 1764,Uttar Pradesh,Prayagraj,Jasra APMC,Paddy
 4389,Uttar Pradesh,Prayagraj,Lediyari APMC,Paddy
-298,Uttar Pradesh,Prayagraj,Prayagraj APMC,"Chana, Maoor, Black Gram; Chilli 273, Chilli 273 A/C; Maize, Bajra, Paddy, Wheat; Mustard seeds; Paddy; Papaya, Oanges, Grapes; Spinach, Cabbage, Tomato,"
+298,Uttar Pradesh,Prayagraj,Prayagraj APMC,Bajra; Black Gram; Cabbage; Chana; Chilli 273; Chilli 273 A/C; Grapes; Maize; Maoor; Mustard seeds; Oanges; Paddy; Papaya; Spinach; Tomato; Wheat
 1749,Uttar Pradesh,Prayagraj,Sirsa APMC,Paddy
 2226,Uttar Pradesh,Raebarelli,Bachranwa APMC,Paddy
 1743,Uttar Pradesh,Raebarelli,Jayas APMC,Paddy
 2225,Uttar Pradesh,Raebarelli,Lalganj APMC,Paddy
 657,Uttar Pradesh,Raebarelli,Raibareilly APMC,Paddy
 2227,Uttar Pradesh,Raebarelli,Salon APMC,Paddy
-1734,Uttar Pradesh,Rampur,Bilaspur APMC,"Apple, Chikoos, Watermelons, Muskmelons; Paddy; Paddy, Bajra, Jowar; Peas Green (Pods)"
-2808,Uttar Pradesh,Rampur,Milak APMC,"Arvi, Potato, Onion, Raddish, Tomato, Brinjal, Cabbage, Cauliflower; Bajra, Paddy, Wheat; Chikoos, Mangoes, Muskmelons, Watermelon; Ground nut, Gingelli Seeds; Paddy; Rajma, Chana, Masoor, Urad"
-654,Uttar Pradesh,Rampur,Rampur APMC,"Apple, Custard Apple, Chikoos, Watermelons, Muskmelons; Carnation; Coriander leaves, Cabbage, Green Chillies, Ivy Gourd, Bottle Gour, Snake Gourd; Coriander, Garlic, Ginger; Moong Whole, Peas Green; Paddy; Paddy 1001, Paddy, Wheat; Peanut Kernel, Peanut, Groundnut"
+1734,Uttar Pradesh,Rampur,Bilaspur APMC,Apple; Bajra; Chikoos; Jowar; Muskmelons; Paddy; Peas Green (Pods); Watermelons
+2808,Uttar Pradesh,Rampur,Milak APMC,Arvi; Bajra; Brinjal; Cabbage; Cauliflower; Chana; Chikoos; Gingelli Seeds; Ground nut; Mangoes; Masoor; Muskmelons; Onion; Paddy; Potato; Raddish; Rajma; Tomato; Urad; Watermelon; Wheat
+654,Uttar Pradesh,Rampur,Rampur APMC,Apple; Bottle Gour; Cabbage; Carnation; Chikoos; Coriander; Coriander leaves; Custard Apple; Garlic; Ginger; Green Chillies; Groundnut; Ivy Gourd; Moong Whole; Muskmelons; Paddy; Paddy 1001; Peanut; Peanut Kernel; Peas Green; Snake Gourd; Watermelons; Wheat
 2211,Uttar Pradesh,Rampur,Shahabad APMC,Paddy
 2210,Uttar Pradesh,Rampur,Tanda(Rampur) APMC,Paddy
 2188,Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,
@@ -4044,17 +4044,17 @@ market_id,state_ut,district,market,commodities_reported
 4816,Uttar Pradesh,Saharanpur,Nakur APMC,Paddy
 4817,Uttar Pradesh,Saharanpur,Nanuta APMC,
 1785,Uttar Pradesh,Saharanpur,Rampurmaniharan APMC,
-321,Uttar Pradesh,Saharanpur,Saharanpur APMC,"Capsicum, Bottle Gourd; Chana, Peas Green, Urad; Chilli Badiga, Chilli 273; Jaggery; Mango, Papaya, Orange; Mustard; Paddy; Paddy, Maize"
+321,Uttar Pradesh,Saharanpur,Saharanpur APMC,Bottle Gourd; Capsicum; Chana; Chilli 273; Chilli Badiga; Jaggery; Maize; Mango; Mustard; Orange; Paddy; Papaya; Peas Green; Urad
 2189,Uttar Pradesh,Saharanpur,Sultanpurchilkana APMC,Paddy
 1786,Uttar Pradesh,Sambhal,Bhehjoi APMC,Paddy
 656,Uttar Pradesh,Sambhal,Chandausi APMC,Paddy
 318,Uttar Pradesh,Sambhal,Muradabad APMC,Paddy
-1788,Uttar Pradesh,Sambhal,Sambhal APMC,"Bottle Gourd, Cucumber; Maize New, Paddy, Wheat; Mango, Banana; Mustard Seed; Paddy"
-2249,Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,"Apple, Banana, Guava; Barley, Rice, Paddy, Wheat; Ginger Garlic; Lemons, Onion, Raddish, Tomato; Paddy; Peas Green, Pes White"
-1789,Uttar Pradesh,Shahjahanpur,Jalalabad APMC,"Green Chilli, Potato, Raddish; Ground nut, Mustard; Maize, Paddy, Wheat; Paddy"
+1788,Uttar Pradesh,Sambhal,Sambhal APMC,Banana; Bottle Gourd; Cucumber; Maize New; Mango; Mustard Seed; Paddy; Wheat
+2249,Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Apple; Banana; Barley; Ginger Garlic; Guava; Lemons; Onion; Paddy; Peas Green; Pes White; Raddish; Rice; Tomato; Wheat
+1789,Uttar Pradesh,Shahjahanpur,Jalalabad APMC,Green Chilli; Ground nut; Maize; Mustard; Paddy; Potato; Raddish; Wheat
 4818,Uttar Pradesh,Shahjahanpur,Meeranpur Katra APMC,Paddy
-4684,Uttar Pradesh,Shahjahanpur,Powayan APMC,"Cabbage, Capsicum, Cauliflowe; Chilli Red; Kinnow, Appl, Banana, Guava, Papaya; Maize, Bajra, Paddy, Wheat; Paddy; Raisins; Tur/Arhar"
-322,Uttar Pradesh,Shahjahanpur,Shahjahanpur APMC,"Chikoos, Mangoes, Muskmelons, Watermelon; Maize, Paddy, Rice, Wheat; Paddy; Raisins"
+4684,Uttar Pradesh,Shahjahanpur,Powayan APMC,Appl; Bajra; Banana; Cabbage; Capsicum; Cauliflowe; Chilli Red; Guava; Kinnow; Maize; Paddy; Papaya; Raisins; Tur/Arhar; Wheat
+322,Uttar Pradesh,Shahjahanpur,Shahjahanpur APMC,Chikoos; Maize; Mangoes; Muskmelons; Paddy; Raisins; Rice; Watermelon; Wheat
 1736,Uttar Pradesh,Shahjahanpur,Tilhar APMC,Paddy
 2190,Uttar Pradesh,Shamli,Kairana APMC,
 2800,Uttar Pradesh,Shamli,Khandhla APMC,
@@ -4064,46 +4064,46 @@ market_id,state_ut,district,market,commodities_reported
 2252,Uttar Pradesh,Shravasti,Payagpur APMC,Paddy
 2253,Uttar Pradesh,Siddharth Nagar,Bansi APMC,Paddy
 1727,Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Paddy
-1740,Uttar Pradesh,Siddharth Nagar,Sahiyapur APMC,"Apple, Banana; Capsicum, Bottle Gourd, Pumpkin; Chana, Peas Green, Urad; Paddy; Rice, Wheat, Paddy"
+1740,Uttar Pradesh,Siddharth Nagar,Sahiyapur APMC,Apple; Banana; Bottle Gourd; Capsicum; Chana; Paddy; Peas Green; Pumpkin; Rice; Urad; Wheat
 4822,Uttar Pradesh,Siddharth Nagar,Shohratgarh APMC,Paddy
 2229,Uttar Pradesh,Sitapur,Hargaon (Laharpur) APMC,Paddy
 4905,Uttar Pradesh,Sitapur,Maholi APMC,
 1774,Uttar Pradesh,Sitapur,Mehmoodabad APMC,Paddy
 4904,Uttar Pradesh,Sitapur,Mishrit APMC,Paddy
 4823,Uttar Pradesh,Sitapur,Sidhauli APMC,Paddy
-324,Uttar Pradesh,Sitapur,Sitapur APMC,"Apple, Custard Apple, Chikoos, Watermelons, Muskmelons; Capsicum, Bottle Gourd, Pumpkin; Chillies red, Ginger, Garlic; Masoor, Peas White; Mustard, Ground nut, Peanuts; Paddy"
+324,Uttar Pradesh,Sitapur,Sitapur APMC,Apple; Bottle Gourd; Capsicum; Chikoos; Chillies red; Custard Apple; Garlic; Ginger; Ground nut; Masoor; Muskmelons; Mustard; Paddy; Peanuts; Peas White; Pumpkin; Watermelons
 2228,Uttar Pradesh,Sitapur,Viswan APMC,Paddy
 1778,Uttar Pradesh,Sonbhadra,Dudhi APMC,Paddy
-1719,Uttar Pradesh,Sonbhadra,Robertsganj APMC,"Maize Yellow, Maize; Paddy"
-1733,Uttar Pradesh,Unnao,Bangarmau APMC,"Bajra, Maize, Paddy, Wheat; Masoor; Paddy; White Gingely"
+1719,Uttar Pradesh,Sonbhadra,Robertsganj APMC,Maize; Maize Yellow; Paddy
+1733,Uttar Pradesh,Unnao,Bangarmau APMC,Bajra; Maize; Masoor; Paddy; Wheat; White Gingely
 2217,Uttar Pradesh,Unnao,Purwa APMC,Paddy
-1143,Uttar Pradesh,Unnao,Unnao APMC,"Apple, Orange; Chilli; Onion, Potato, Tomato; Paddy"
-327,Uttar Pradesh,Varanasi,Varanasi APMC,"Apple, Mango; Bajra, Jowar, Barley; Chillies; Cucumber, Lady Finger, Onion, Green Chilli; Paddy; Peas Green"
+1143,Uttar Pradesh,Unnao,Unnao APMC,Apple; Chilli; Onion; Orange; Paddy; Potato; Tomato
+327,Uttar Pradesh,Varanasi,Varanasi APMC,Apple; Bajra; Barley; Chillies; Cucumber; Green Chilli; Jowar; Lady Finger; Mango; Onion; Paddy; Peas Green
 4697,Uttarakhand,Chamoli (Gopeshwar),Chamoli APMC,
 1662,Uttarakhand,Champawat,Tanakpur APMC,Paddy
 1666,Uttarakhand,Dehradoon,Chakrata APMC,
 303,Uttarakhand,Dehradoon,Dehradoon APMC,
-667,Uttarakhand,Dehradoon,Rishikesh APMC,"Brinjal, Potato, Pumpkin, Raddish, Onion, Carrot, Cucumber, Peas green; Chilli,Garlic; RAISIN; Watermelon, Muskmelon"
-668,Uttarakhand,Dehradoon,Vikasnagar APMC,"Chilli, Garlic, Giger; Mango; Onion Red,; Wheat; ggery"
+667,Uttarakhand,Dehradoon,Rishikesh APMC,Brinjal; Carrot; Chilli; Cucumber; Garlic; Muskmelon; Onion; Peas green; Potato; Pumpkin; RAISIN; Raddish; Watermelon
+668,Uttarakhand,Dehradoon,Vikasnagar APMC,Chilli; Garlic; Giger; Mango; Onion Red; Wheat; ggery
 1074,Uttarakhand,Garhwal (Pauri),Kotadwara APMC,
 3338,Uttarakhand,Haridwar,Bhagwanpur(Naveen Mandi Sthal) APMC,Paddy
-1071,Uttarakhand,Haridwar,Haridwar Union APMC,"Chillies, Ginger, Garlic; Green Peas, Arbi(Colacasia), Bottle Gourd, Cabbage,; Grount Nut, MusturdSeed; Mango, Papaya, Guava; Wheat,Paddy; ggery"
+1071,Uttarakhand,Haridwar,Haridwar Union APMC,Arbi(Colacasia); Bottle Gourd; Cabbage; Chillies; Garlic; Ginger; Green Peas; Grount Nut; Guava; Mango; MusturdSeed; Paddy; Papaya; Wheat; ggery
 1665,Uttarakhand,Haridwar,Lakshar APMC,Paddy
 1077,Uttarakhand,Haridwar,Manglaur APMC,
-1073,Uttarakhand,Haridwar,Roorkee APMC,"Brinjal, Potato, Pumpkin, Raddish, Onion, Carrot, Cucumber, Peas Green; Chilli,Garlic; Pears, Plum, Mango; Soyabean; Wheat,Maize"
-1070,Uttarakhand,Nanital,Haldwani APMC,"Bajra, Maize, Wheat, Paddy, Ragi; Chana,Lentil; Chillies,Ginger; Green Peas, cauliflower, Cucumber, Cluster Beans, Potato, Raddish, Tomato, Ridge Gourd; Peach, Pear, Plum, Pomegranate, Apple, Litchi, Mango, Papaya, Banana, Watermelon; Soyabeans; ggery"
-1072,Uttarakhand,Nanital,Ramnagar APMC,"Ginger, Chilli, Garlic; Mango,Litchi; Paddy; Peas Green, Brinjal, Potato, Pumpkin, Raddish, Onion, Carrot, Cucumber; Wheat; ggery"
-1075,Uttarakhand,Udhamsinghnagar,Bazpur APMC,"Mango; Mustard, Soyabeans; Paddy; Paddy Wheat"
-1076,Uttarakhand,Udhamsinghnagar,Gadarpur APMC,"Paddy; Paddy, Wheat"
-1664,Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,"Ginger,Garlic; Paddy, Wheat; Peas Green, Arbi(Colacasia), Bottle Gourd, Cabbage, Tomato,Potato; Soyabean; Watermelon, Muskmelon; ggery"
-319,Uttarakhand,Udhamsinghnagar,Kashipur APMC,"Ginger Garlic; Guava, Pomegranate, Sweet Lemon(Mosamb i); Paddy,Wheat; Peas green, Raddish, Sweet Pumpkin, Lemon, Tomato, Potato; Soyabean"
+1073,Uttarakhand,Haridwar,Roorkee APMC,Brinjal; Carrot; Chilli; Cucumber; Garlic; Maize; Mango; Onion; Pears; Peas Green; Plum; Potato; Pumpkin; Raddish; Soyabean; Wheat
+1070,Uttarakhand,Nanital,Haldwani APMC,Apple; Bajra; Banana; Chana; Chillies; Cluster Beans; Cucumber; Ginger; Green Peas; Lentil; Litchi; Maize; Mango; Paddy; Papaya; Peach; Pear; Plum; Pomegranate; Potato; Raddish; Ragi; Ridge Gourd; Soyabeans; Tomato; Watermelon; Wheat; cauliflower; ggery
+1072,Uttarakhand,Nanital,Ramnagar APMC,Brinjal; Carrot; Chilli; Cucumber; Garlic; Ginger; Litchi; Mango; Onion; Paddy; Peas Green; Potato; Pumpkin; Raddish; Wheat; ggery
+1075,Uttarakhand,Udhamsinghnagar,Bazpur APMC,Mango; Mustard; Paddy; Paddy Wheat; Soyabeans
+1076,Uttarakhand,Udhamsinghnagar,Gadarpur APMC,Paddy; Wheat
+1664,Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Arbi(Colacasia); Bottle Gourd; Cabbage; Garlic; Ginger; Muskmelon; Paddy; Peas Green; Potato; Soyabean; Tomato; Watermelon; Wheat; ggery
+319,Uttarakhand,Udhamsinghnagar,Kashipur APMC,Ginger Garlic; Guava; Lemon; Paddy; Peas green; Pomegranate; Potato; Raddish; Soyabean; Sweet Lemon(Mosamb i); Sweet Pumpkin; Tomato; Wheat
 669,Uttarakhand,Udhamsinghnagar,Khateema APMC,
 325,Uttarakhand,Udhamsinghnagar,Kicchha APMC,Paddy
 3043,Uttarakhand,Udhamsinghnagar,Nanakmatta APMC,Paddy
-326,Uttarakhand,Udhamsinghnagar,Rudrapur APMC,"Chilli,Garlic; Guava,Mango; Raddish, Pumpkin, Tomato, Potato, Brinjal, Lady Finger, Peas Green; Wheat,Maize"
-1663,Uttarakhand,Udhamsinghnagar,Sitarganj APMC,"Chilli, Garlic, Giger; Guava,Mango; Onion Red, Pumpkin, Potato, Cucumber, Cauliflower, Cabbage, Peas Green; Paddy; Soyabean; Wheat,Paddy; ggery"
+326,Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Brinjal; Chilli; Garlic; Guava; Lady Finger; Maize; Mango; Peas Green; Potato; Pumpkin; Raddish; Tomato; Wheat
+1663,Uttarakhand,Udhamsinghnagar,Sitarganj APMC,Cabbage; Cauliflower; Chilli; Cucumber; Garlic; Giger; Guava; Mango; Onion Red; Paddy; Peas Green; Potato; Pumpkin; Soyabean; Wheat; ggery
 676,West Bengal,Alipurduar,Alipurduar APMC,
-3339,West Bengal,Alipurduar,Falakata APMC,"Chilli; Onion, Potato, Tomato, Brinjal, Cauliflower,"
+3339,West Bengal,Alipurduar,Falakata APMC,Brinjal; Cauliflower; Chilli; Onion; Potato; Tomato
 329,West Bengal,Bankura,Bankura Sadar APMC,Paddy
 801,West Bengal,Bankura,Bishnupur(Bankura) APMC,
 3351,West Bengal,Bankura,Indus(Bankura Sadar) APMC,Paddy
@@ -4124,7 +4124,7 @@ market_id,state_ut,district,market,commodities_reported
 3344,West Bengal,Dakshin Dinajpur,Gangarampur(Dakshin Dinajpur) APMC,
 3342,West Bengal,Darjeeling,Darjeeling APMC,
 3341,West Bengal,Darjeeling,Karsiyang(Matigara) APMC,
-2537,West Bengal,Darjeeling,Siliguri APMC,"Banana, Pine Apple; Bitter Gourd, Brinjal, Cabbage, Cauliflower, Green Chilli, Potato, Tomato, Squash; Ginger"
+2537,West Bengal,Darjeeling,Siliguri APMC,Banana; Bitter Gourd; Brinjal; Cabbage; Cauliflower; Ginger; Green Chilli; Pine Apple; Potato; Squash; Tomato
 821,West Bengal,Hooghly,Champadanga APMC,
 3347,West Bengal,Hooghly,Kalipur(Arambagh Krishak Bazar)APMC,Paddy
 334,West Bengal,Hooghly,Pandua APMC,
@@ -4132,7 +4132,7 @@ market_id,state_ut,district,market,commodities_reported
 2269,West Bengal,Howrah,Nimdhighi Market,
 799,West Bengal,Howrah,Ramkrishanpur(Howrah),
 2536,West Bengal,Jalpaiguri,Belacoba APMC,
-335,West Bengal,Jalpaiguri,Dhupguri APMC,"Bitter Gourd, Brinjal, Green Chilli, Potato, Tomato; Coconut; Garlic, Ginger; Paddy"
+335,West Bengal,Jalpaiguri,Dhupguri APMC,Bitter Gourd; Brinjal; Coconut; Garlic; Ginger; Green Chilli; Paddy; Potato; Tomato
 675,West Bengal,Jalpaiguri,Jalpaiguri Sadar APMC,
 3340,West Bengal,Jalpaiguri,Moynaguri APMC,
 2903,West Bengal,Jhargram,Jhargram APMC,
@@ -4142,7 +4142,7 @@ market_id,state_ut,district,market,commodities_reported
 2896,West Bengal,Kolkata,Sealdah Koley Market APMC,
 337,West Bengal,Malda,English Bazar APMC,
 2902,West Bengal,Malda,Gajol APMC,Paddy
-336,West Bengal,Malda,Samsi APMC,"Brinjal, Potato, Onion, Cauliflower, Cabbage, Pointed Gourd; Garlic; Mango"
+336,West Bengal,Malda,Samsi APMC,Brinjal; Cabbage; Cauliflower; Garlic; Mango; Onion; Pointed Gourd; Potato
 2272,West Bengal,Medinipur(E),Egra/contai APMC,
 3353,West Bengal,Medinipur(E),Kolaghat APMC,
 338,West Bengal,Medinipur(E),Tamluk (Medinipur E) APMC,
@@ -4155,10 +4155,10 @@ market_id,state_ut,district,market,commodities_reported
 2265,West Bengal,Murshidabad,Kandi APMC,Paddy
 340,West Bengal,Murshidabad,Kasimbazar APMC,
 818,West Bengal,Murshidabad,Lalbagh APMC,
-342,West Bengal,Nadia,Bethuadahari APMC,"Brinjal, Cabbage, Green Chilli, Onion, Potato; Chilli; Mango"
+342,West Bengal,Nadia,Bethuadahari APMC,Brinjal; Cabbage; Chilli; Green Chilli; Mango; Onion; Potato
 3350,West Bengal,Nadia,Chakdah APMC,
 2266,West Bengal,Nadia,Kalyani APMC,
-341,West Bengal,Nadia,Karimpur APMC,"Banana, Mango, Jack Fruit; Brinjal, Green Chilli, Pointed Gourd, Potato,; Chilli; Mari Gold"
+341,West Bengal,Nadia,Karimpur APMC,Banana; Brinjal; Chilli; Green Chilli; Jack Fruit; Mango; Mari Gold; Pointed Gourd; Potato
 674,West Bengal,Nadia,Nadia APMC,Paddy
 3349,West Bengal,Nadia,Ranaghat APMC,
 328,West Bengal,North 24 Parganas,Barasat APMC,
@@ -4167,7 +4167,7 @@ market_id,state_ut,district,market,commodities_reported
 2899,West Bengal,Paschim Bardhaman,Durgapur APMC,
 670,West Bengal,Purba Bardhaman,Burdwan APMC,
 3348,West Bengal,Purba Bardhaman,Guskara APMC,Paddy
-331,West Bengal,Purba Bardhaman,Kalna APMC,"Cotton; Garlic, Ginger; Green Chilli, Cucumber, Onion, Pumpkin, Potato, Pointed Gourd,Tomato; Lobia; Paddy; Papaya, Apple, Sweet Lemon"
+331,West Bengal,Purba Bardhaman,Kalna APMC,Apple; Cotton; Cucumber; Garlic; Ginger; Green Chilli; Lobia; Onion; Paddy; Papaya; Pointed Gourd; Potato; Pumpkin; Sweet Lemon; Tomato
 332,West Bengal,Purba Bardhaman,Katwa APMC,Paddy
 2900,West Bengal,Purba Bardhaman,Memari APMC,
 2905,West Bengal,Puruliya,Balarampur APMC,
@@ -4175,6 +4175,6 @@ market_id,state_ut,district,market,commodities_reported
 673,West Bengal,Puruliya,Purulia APMC,
 2268,West Bengal,Sounth 24 Parganas,Baruipur(Canning) APMC,
 3346,West Bengal,Sounth 24 Parganas,Diamond Harbour(South 24-pgs) APMC,
-343,West Bengal,Uttar Dinajpur,Islampur APMC,"Mustard Seed; Paddy, Wheat, Maize; Potato"
+343,West Bengal,Uttar Dinajpur,Islampur APMC,Maize; Mustard Seed; Paddy; Potato; Wheat
 344,West Bengal,Uttar Dinajpur,Kaliaganj APMC,
 3343,West Bengal,Uttar Dinajpur,Raiganj APMC,

@@ -397,7 +397,11 @@ def build_market_crops(markets_rows, enam):
             chosen = (same or best)[:1]
             matched += 1
             for b in chosen:
-                crops[b[0]].update(m["commodities"])
+                for raw in m["commodities"]:
+                    for part in raw.split(","):
+                        part = part.strip()
+                        if part:
+                            crops[b[0]].add(part)
     log(f"  e-NAM directory matched to {matched}/{len(enam)} Agmarknet markets; total markets with commodities: {len(crops)}")
     return {k: sorted(v) for k, v in crops.items() if v}
 
