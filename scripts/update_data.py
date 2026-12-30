@@ -17,6 +17,7 @@ import csv
 import io
 import json
 import os
+import re
 import shutil
 import ssl
 import sys
@@ -244,13 +245,14 @@ def fetch_monthly_tomato():
 
     today = datetime.now(IST).date()
     last = (today.replace(day=1) - timedelta(days=1))
-    calls = [(last.year, last.month)]
-    # also previous month if last month just rolled over
-    prev = last.replace(day=1) - timedelta(days=1)
-    if (prev.year, prev.month) != (last.year, last.month):
-        calls.append((prev.year, prev.month))
+    last_key = f"{last.year:04d}-{last.month:02d}"
+    calls = []
+    if last_key not in state_monthly.get("Andhra Pradesh", {}):
+        calls.append((last.year, last.month))
 
     updated = False
+    if not calls:
+        log(f"  tomato monthly already includes {last_key}; skipping API refresh")
     for (y, m) in calls:
         for mode, target in (("Statewise", state_monthly), ("Districtwise", district_monthly)):
             params = {"commodity": 65, "district": 0, "export": "false", "month": m,
@@ -348,7 +350,59 @@ def build_enam():
     return out
 
 
-def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district):
+def _norm(s: str, strip_words: bool = False) -> str:
+    s = (s or "").lower()
+    if strip_words:
+        for w in ["apmc", "market yard", "market", "yard", "sub yard", "subyard", "amc",
+                  "krishi upaj mandi samiti", "krishi upaj mandi", "mandi samiti", "mandi",
+                  "regulated", "committee"]:
+            s = s.replace(w, " ")
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def build_market_crops(markets_rows, enam):
+    """Merge optional Agmarknet MarketwiseAll seed with e-NAM directory commodities (fuzzy match)."""
+    crops = defaultdict(set)
+    src = SEED / "market_commodities_agmarknet.json"
+    if src.exists():
+        try:
+            d = json.loads(src.read_text())
+            for mid, cs in (d.get("market_crops") or {}).items():
+                try:
+                    crops[int(mid)].update(cs)
+                except Exception:
+                    pass
+            log(f"  Agmarknet commodity map seed: {len(d.get('market_crops') or {})} markets, window {d.get('month_window')}")
+        except Exception as e:  # noqa: BLE001
+            log(f"  could not read market_commodities seed: {e}", ok=False)
+    by_state = defaultdict(list)
+    for mid, market, district, st in markets_rows:
+        by_state[st].append((mid, market, district, _norm(market), _norm(market, True)))
+    matched = 0
+    for m in enam:
+        st = m["state"]
+        cand = by_state.get(st, [])
+        mn, mt = _norm(m["mandi"]), _norm(m["mandi"], True)
+        dist = _norm(m["district"])
+        best = []
+        for mid, market, d, nn, nt in cand:
+            if nn == mn or nt == mt or (len(mt) >= 5 and (mt == nt or nt.startswith(mt) or (mt.startswith(nt) and abs(len(mt) - len(nt)) <= 3))):
+                best.append((mid, market, d))
+        if not best and len(mt) >= 5:
+            for mid, market, d, nn, nt in cand:
+                if (mt in nt or nt in mt) and min(len(mt), len(nt)) >= 5:
+                    best.append((mid, market, d))
+        if best:
+            same = [b for b in best if _norm(b[2])[:4] == dist[:4]]
+            chosen = (same or best)[:1]
+            matched += 1
+            for b in chosen:
+                crops[b[0]].update(m["commodities"])
+    log(f"  e-NAM directory matched to {matched}/{len(enam)} Agmarknet markets; total markets with commodities: {len(crops)}")
+    return {k: sorted(v) for k, v in crops.items() if v}
+
+
+def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district, market_crops=None):
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
     from openpyxl.utils import get_column_letter
@@ -400,7 +454,7 @@ def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, toma
         ("Site", "https://lolthexd.github.io/mandis/"),
         ("", ""),
         ("Sheet", "What it contains / source"),
-        ("Agmarknet_Markets", f"{len(markets_rows)} reporting market yards — live Agmarknet 2.0 API /v1/market-district-state (retrieved {now_ist})"),
+        ("Agmarknet_Markets", f"{len(markets_rows)} reporting market yards — live Agmarknet 2.0 API /v1/market-district-state (retrieved {now_ist}); commodities column merges Agmarknet MarketwiseAll monthly reports and e-NAM 2021 directory"),
         ("ENAM_Mandis_2021", f"{len(enam)} e-NAM mandis parsed from official e-NAM Directory 20 Jul 2021 (PDF; 1,000 listed, 962 parsed) with address, phone, commodity groups & commodities"),
         ("ENAM_State_2026", "State-wise e-NAM integrated mandis, farmers, volume, value, fund release — PIB release PRID 2241414, data as on 28 Feb 2026"),
         ("State_Summary_36", "28 states + 8 UTs: live Agmarknet yard count + e-NAM Feb 2026 filing"),
@@ -424,8 +478,10 @@ def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, toma
     for row in ws.iter_rows(min_row=1, max_row=ws.max_row, min_col=2, max_col=2):
         row[0].alignment = Alignment(wrap_text=True, vertical="top")
 
-    # Agmarknet markets
-    add("Agmarknet_Markets", ["market_id", "state_ut", "district", "market"], markets_rows, width_max=44)
+    # Agmarknet markets (with commodities sold)
+    mc = market_crops or {}
+    add("Agmarknet_Markets", ["market_id", "state_ut", "district", "market", "commodities_reported"],
+        [[r[0], r[3], r[2], r[1], "; ".join(mc.get(r[0], []))] for r in markets_rows], width_max=60)
     # e-NAM mandis
     add("ENAM_Mandis_2021", ["state_ut", "district", "mandi", "address", "contact", "commodities", "commodity_groups"],
         [[m["state"], m["district"], m["mandi"], m["address"], m["contact"], "; ".join(m["commodities"]), m["groups"]] for m in enam], width_max=55)
@@ -474,6 +530,7 @@ def main():
     tomato_state, tomato_district = fetch_monthly_tomato()
     states = build_states(markets_rows)
     enam = build_enam()
+    market_crops = build_market_crops(markets_rows, enam)
 
     # ---- JSON for site ----
     (DATA / "markets.json").write_text(json.dumps({
@@ -481,6 +538,7 @@ def main():
         "rows": markets_rows,
     }, ensure_ascii=False, separators=(",", ":")))
     (DATA / "enam.json").write_text(json.dumps(enam, ensure_ascii=False, separators=(",", ":")))
+    (DATA / "market_commodities.json").write_text(json.dumps({str(k): v for k, v in market_crops.items()}, ensure_ascii=False, separators=(",", ":")))
     (DATA / "states.json").write_text(json.dumps(states, ensure_ascii=False))
     (DATA / "commodities.json").write_text(json.dumps(filters["commodities"], ensure_ascii=False, separators=(",", ":")))
     (DATA / "weekly.json").write_text(json.dumps(weekly, ensure_ascii=False))
@@ -490,7 +548,8 @@ def main():
     }, ensure_ascii=False))
 
     # ---- CSV downloads ----
-    write_csv(DOWN / "agmarknet_markets.csv", ["market_id", "state_ut", "district", "market"], markets_rows)
+    write_csv(DOWN / "agmarknet_markets.csv", ["market_id", "state_ut", "district", "market", "commodities_reported"],
+              [[r[0], r[3], r[2], r[1], "; ".join(market_crops.get(r[0], []))] for r in markets_rows])
     write_csv(DOWN / "enam_mandis.csv", ["state_ut", "district", "mandi", "address", "contact", "commodities", "commodity_groups"],
               [[m["state"], m["district"], m["mandi"], m["address"], m["contact"], "; ".join(m["commodities"]), m["groups"]] for m in enam])
     shutil.copy(SEED / "enam_statewise_pib_feb2026.csv", DOWN / "enam_statewise_pib_feb2026.csv")
@@ -516,13 +575,13 @@ def main():
     # ---- XLSX ----
     log("Building Excel workbook…")
     xlsx_path = DOWN / "india_mandi_intelligence.xlsx"
-    build_workbook(xlsx_path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district)
+    build_workbook(xlsx_path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district, market_crops)
     log(f"  workbook saved ({xlsx_path.stat().st_size / 1024:.0f} KB)")
 
     # ---- downloads manifest + meta ----
     downloads = [
         ("india_mandi_intelligence.xlsx", "Excel workbook — all sheets"),
-        ("agmarknet_markets.csv", "All Agmarknet reporting market yards (state, district, market, id)"),
+        ("agmarknet_markets.csv", "All Agmarknet reporting market yards + commodities reported"),
         ("enam_mandis.csv", "e-NAM directory 2021 (962 mandis: address, phone, commodities)"),
         ("enam_statewise_pib_feb2026.csv", "State-wise e-NAM integration — PIB Feb 2026"),
         ("state_summary_36.csv", "28 states + 8 UTs summary (Agmarknet live + e-NAM Feb 2026)"),
@@ -542,6 +601,7 @@ def main():
         "agmarknet_commodities": len(filters["commodities"]),
         "agmarknet_price_range": (filters.get("range") or {}).get("price", {}),
         "enam_directory_records": len(enam),
+        "markets_with_commodities": len(market_crops),
         "enam_mandis_feb2026": 1656,
         "enam_states_ut_feb2026": 27,
         "enam_farmers": 18001876,

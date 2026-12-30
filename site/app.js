@@ -10,7 +10,7 @@
   const num = (v, d = 0) => (v === null || v === undefined || v === '' || Number.isNaN(Number(v))) ? '—' : Number(v).toLocaleString('en-IN', { maximumFractionDigits: d, minimumFractionDigits: 0 });
   const bytes = (n) => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB';
 
-  const S = { meta: null, states: [], markets: { fields: [], rows: [] }, enam: [], commodities: [], weekly: { items: [] }, tomato: { state_monthly: {}, ap_districts: {} } };
+  const S = { meta: null, states: [], markets: { fields: [], rows: [] }, marketCrops: {}, enam: [], commodities: [], weekly: { items: [] }, tomato: { state_monthly: {}, ap_districts: {} } };
 
   /* ------------------------------ tabs ------------------------------ */
   $$('#tabs button').forEach((b) => b.addEventListener('click', () => {
@@ -83,10 +83,11 @@
     const states = Array.from(new Set(S.markets.rows.map((r) => r[3]))).sort();
     stSel.innerHTML = '<option value="">All states / UTs</option>' + states.map((s) => `<option>${esc(s)}</option>`).join('');
     $('#mandiSearch').addEventListener('input', () => { MD.page = 1; renderMandis(); });
+    $('#mandiCrop').addEventListener('input', () => { MD.page = 1; renderMandis(); });
     $('#mandiState').addEventListener('change', () => { populateMandiDistricts($('#mandiState').value); MD.page = 1; renderMandis(); });
     $('#mandiDistrict').addEventListener('change', () => { MD.page = 1; renderMandis(); });
     $('#mandiReset').addEventListener('click', () => {
-      $('#mandiSearch').value = ''; $('#mandiState').value = ''; populateMandiDistricts(''); MD.page = 1; renderMandis();
+      $('#mandiSearch').value = ''; $('#mandiCrop').value = ''; $('#mandiState').value = ''; populateMandiDistricts(''); MD.page = 1; renderMandis();
     });
     populateMandiDistricts('');
     renderMandis();
@@ -97,11 +98,14 @@
   }
   function filterMandis() {
     const q = ($('#mandiSearch').value || '').toLowerCase().trim();
+    const crop = ($('#mandiCrop').value || '').toLowerCase().trim();
     const st = $('#mandiState').value, di = $('#mandiDistrict').value;
     MD.filtered = S.markets.rows.filter((r) => {
       if (st && r[3] !== st) return false;
       if (di && r[2] !== di) return false;
-      if (q && !(r[1] + ' ' + r[2] + ' ' + r[3]).toLowerCase().includes(q)) return false;
+      const cs = S.marketCrops[String(r[0])] || [];
+      if (crop && !cs.join(' ').toLowerCase().includes(crop)) return false;
+      if (q && !(r[1] + ' ' + r[2] + ' ' + r[3] + ' ' + cs.join(' ')).toLowerCase().includes(q)) return false;
       return true;
     });
   }
@@ -112,9 +116,15 @@
     MD.page = Math.min(MD.page, pages);
     const start = (MD.page - 1) * MD.size;
     const slice = MD.filtered.slice(start, start + MD.size);
-    $('#mandiBody').innerHTML = slice.map((r, i) => `<tr>
-      <td class="muted">${start + i + 1}</td><td>${esc(r[3])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[1])}</strong></td><td class="num mono">${esc(r[0])}</td>
-    </tr>`).join('') || '<tr><td colspan="5" class="muted">No yards match those filters.</td></tr>';
+    $('#mandiBody').innerHTML = slice.map((r, i) => {
+      const cs = S.marketCrops[String(r[0])] || [];
+      const chips = cs.length
+        ? cs.slice(0, 5).map((c) => `<span class="chip">${esc(c)}</span>`).join('') + (cs.length > 5 ? `<span class="chip more" title="${esc(cs.slice(5).join(', '))}">+${cs.length - 5}</span>` : '')
+        : '<span class="muted">—</span>';
+      return `<tr>
+        <td class="muted">${start + i + 1}</td><td>${esc(r[3])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[1])}</strong></td><td title="${esc(cs.join(', '))}">${chips}</td><td class="num mono">${esc(r[0])}</td>
+      </tr>`;
+    }).join('') || '<tr><td colspan="6" class="muted">No yards match those filters.</td></tr>';
     $('#mandiPager').innerHTML = pagerHTML(MD.page, pages, MD.filtered.length, 'yards');
     $$('#mandiPager [data-p]').forEach((b) => b.addEventListener('click', () => { MD.page = Number(b.dataset.p); renderMandis(); $('.table-wrap', $('#tab-mandis')).scrollTop = 0; }));
   }
@@ -296,16 +306,17 @@
   /* ------------------------------ boot ------------------------------ */
   async function boot() {
     try {
-      const [meta, states, markets, enam, commodities, weekly, tomato] = await Promise.all([
+      const [meta, states, markets, marketCrops, enam, commodities, weekly, tomato] = await Promise.all([
         getJSON('data/meta.json', true),
         getJSON('data/states.json', true),
         getJSON('data/markets.json'),
+        getJSON('data/market_commodities.json', true),
         getJSON('data/enam.json'),
         getJSON('data/commodities.json', true),
         getJSON('data/weekly.json', true),
         getJSON('data/tomato.json', true),
       ]);
-      S.meta = meta || {}; S.states = states || []; S.markets = markets; S.enam = enam || [];
+      S.meta = meta || {}; S.states = states || []; S.markets = markets; S.marketCrops = marketCrops || {}; S.enam = enam || [];
       S.commodities = commodities || []; S.weekly = weekly || { items: [] }; S.tomato = tomato || { state_monthly: {}, ap_districts: {} };
       renderOverview(); initMandis(); initEnam(); renderWeekly(); renderTomato(); renderDownloads();
       openFromHash();

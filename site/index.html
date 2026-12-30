@@ -83,18 +83,19 @@
     <div class="section-head">
       <div>
         <h2>Mandi directory <span class="badge" id="mandiCount"></span></h2>
-        <p class="muted">Every market yard that reports to Agmarknet — state, district, market name and market id.</p>
+        <p class="muted">Every market yard that reports to Agmarknet — state, district, market name, market id and what is sold there. Commodities merge the Agmarknet monthly MarketwiseAll reports (top crops, latest reported window) and the e-NAM directory (2021). Blank = no commodity reported in these open datasets.</p>
       </div>
     </div>
     <div class="filters">
-      <input type="search" id="mandiSearch" placeholder="Search market or district…" aria-label="Search markets">
+      <input type="search" id="mandiSearch" placeholder="Search market, district or crop…" aria-label="Search markets">
+      <input type="search" id="mandiCrop" placeholder="Crop sold (e.g. Tomato, Paddy, Cotton)" aria-label="Filter by crop sold">
       <select id="mandiState"><option value="">All states / UTs</option></select>
       <select id="mandiDistrict"><option value="">All districts</option></select>
       <button class="btn ghost" id="mandiReset">Reset</button>
     </div>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>#</th><th>State / UT</th><th>District</th><th>Market yard</th><th class="num">Market ID</th></tr></thead>
+        <thead><tr><th>#</th><th>State / UT</th><th>District</th><th>Market yard</th><th>What's sold</th><th class="num">Market ID</th></tr></thead>
         <tbody id="mandiBody"></tbody>
       </table>
     </div>
