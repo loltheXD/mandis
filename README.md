@@ -1,3 +1,7 @@
+# ANY GUY LEARNING TO CODE LOOKING AT THIS, PLEASE REMEMBER, WHAT YOU ARE LEARNING IS LOGIC AND HOW VARIABLES AND FUNCTIONS INTERACT WITH ONE ANOTHER. THIS WHOLE THING IS FULLY AI WRITTEN THOUGH.
+
+
+
 # India Mandi Directory — `lolthexd.github.io/mandis`
 
 A daily-refreshed static site + data worker for India's agricultural market yards:
