@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Mandi Directory — yards, e-NAM, prices</title>
+<meta name="description" content="Searchable directory of India's agricultural market yards from Agmarknet and e-NAM, with latest weekly prices, state-wise stats and tomato price research.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#overview">
+      <span class="brand-mark">🌾</span>
+      <span><strong>India Mandi Directory</strong><small>lolthexd.github.io/mandis</small></span>
+    </a>
+    <nav class="tabs" id="tabs">
+      <button data-tab="overview" class="active">Overview</button>
+      <button data-tab="mandis">Mandi directory</button>
+      <button data-tab="enam">e-NAM</button>
+      <button data-tab="weekly">Weekly prices</button>
+      <button data-tab="tomato">Tomato research</button>
+      <button data-tab="downloads">Downloads &amp; sources</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="freshness" class="freshness">Loading data…</div>
+
+  <!-- OVERVIEW -->
+  <section id="tab-overview" class="tab active">
+    <div class="hero">
+      <div>
+        <span class="eyebrow">Daily-updated public data · Agmarknet · e-NAM · PIB</span>
+        <h1>Every reporting mandi in India, in one place.</h1>
+        <p class="lede">A searchable directory of Agmarknet market yards and the e-NAM network, with live weekly prices for key crops, state-wise integration figures, monthly tomato trends and downloadable CSV/XLSX. Refreshed every morning by a GitHub Action.</p>
+      </div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat"><span class="stat-label">Agmarknet yards</span><span class="stat-value" id="statYards">—</span><span class="stat-sub">reporting markets (live)</span></div>
+      <div class="stat"><span class="stat-label">States &amp; UTs</span><span class="stat-value" id="statStates">—</span><span class="stat-sub">with reporting yards</span></div>
+      <div class="stat"><span class="stat-label">e-NAM mandis</span><span class="stat-value" id="statEnam">1,656</span><span class="stat-sub">23 states + 4 UTs · Feb 2026</span></div>
+      <div class="stat"><span class="stat-label">e-NAM directory</span><span class="stat-value" id="statEnamDir">—</span><span class="stat-sub">mandis with crop lists (2021 PDF)</span></div>
+      <div class="stat"><span class="stat-label">Commodities</span><span class="stat-value" id="statCommodities">—</span><span class="stat-sub">on Agmarknet price reports</span></div>
+      <div class="stat"><span class="stat-label">Last refreshed</span><span class="stat-value small" id="statUpdated">—</span><span class="stat-sub" id="statDuration"></span></div>
+    </div>
+
+    <div class="note-grid">
+      <div class="note-card">
+        <h3>Agmarknet = information</h3>
+        <p><strong>Agricultural Marketing Information Network</strong> (DMI, DA&amp;FW; launched 2000). Reports daily wholesale prices &amp; arrivals from regulated yards. No trading happens here. Covers every yard that reports — whether or not it is on e-NAM.</p>
+      </div>
+      <div class="note-card">
+        <h3>e-NAM = trading</h3>
+        <p><strong>Electronic National Agriculture Market</strong> (SFAC, DA&amp;FW; launched Apr 2016). Online gate entry, assaying, e-auction and payment layer on integrated APMC mandis. States join after APMC reforms. 1,656 mandis, 1.80 crore farmers, ₹4.84 lakh crore traded since 2016.</p>
+      </div>
+      <div class="note-card">
+        <h3>Where the crop identity comes from</h3>
+        <p>State governments notify areas and commodities under their APMC Acts; AMCs run the yards. A yard becomes "the chilli yard" (Guntur) or "the tomato yard" (Madanapalle, Kolar, Pimpalgaon) because of the surrounding production belt and trader cluster — not a central decree.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>States &amp; Union Territories</h2>
+      <input type="search" id="stateSearch" placeholder="Filter states…" aria-label="Filter states">
+    </div>
+    <div class="table-wrap">
+      <table id="stateTable">
+        <thead><tr>
+          <th>State / UT</th><th>Type</th><th class="num">Agmarknet yards<br><small>live</small></th><th class="num">e-NAM mandis<br><small>Feb 2026</small></th><th class="num">Farmers<br><small>registered</small></th><th class="num">Volume<br><small>MT</small></th><th class="num">Value<br><small>₹ Cr</small></th><th>e-NAM status</th>
+        </tr></thead>
+        <tbody id="stateBody"></tbody>
+      </table>
+    </div>
+    <p class="muted">e-NAM columns from PIB release PRID 2241414, data as on 28 Feb 2026 (27 states/UTs in filing; 9 not integrated). Agmarknet yard counts computed live from the public API.</p>
+  </section>
+
+  <!-- MANDI DIRECTORY -->
+  <section id="tab-mandis" class="tab">
+    <div class="section-head">
+      <div>
+        <h2>Mandi directory <span class="badge" id="mandiCount"></span></h2>
+        <p class="muted">Every market yard that reports to Agmarknet — state, district, market name and market id.</p>
+      </div>
+    </div>
+    <div class="filters">
+      <input type="search" id="mandiSearch" placeholder="Search market or district…" aria-label="Search markets">
+      <select id="mandiState"><option value="">All states / UTs</option></select>
+      <select id="mandiDistrict"><option value="">All districts</option></select>
+      <button class="btn ghost" id="mandiReset">Reset</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>State / UT</th><th>District</th><th>Market yard</th><th class="num">Market ID</th></tr></thead>
+        <tbody id="mandiBody"></tbody>
+      </table>
+    </div>
+    <div class="pager" id="mandiPager"></div>
+  </section>
+
+  <!-- E-NAM -->
+  <section id="tab-enam" class="tab">
+    <div class="section-head">
+      <div>
+        <h2>e-NAM mandis <span class="badge" id="enamCount"></span></h2>
+        <p class="muted">962 mandis parsed from the official e-NAM Directory (20 Jul 2021 PDF) — address, phone, commodity groups and what each yard trades. Live integration counts are in the Overview.</p>
+      </div>
+    </div>
+    <div class="filters">
+      <input type="search" id="enamSearch" placeholder="Search mandi, district, crop, commodity…" aria-label="Search e-NAM mandis">
+      <select id="enamState"><option value="">All states / UTs</option></select>
+      <input type="search" id="enamCrop" placeholder="Crop filter (e.g. Tomato, Chilli)" aria-label="Filter by crop">
+      <button class="btn ghost" id="enamReset">Reset</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Mandi</th><th>District</th><th>State / UT</th><th>What it trades</th><th>Address</th><th>Phone</th></tr></thead>
+        <tbody id="enamBody"></tbody>
+      </table>
+    </div>
+    <div class="pager" id="enamPager"></div>
+  </section>
+
+  <!-- WEEKLY -->
+  <section id="tab-weekly" class="tab">
+    <div class="section-head">
+      <div>
+        <h2>Weekly watchlist prices</h2>
+        <p class="muted">Last 7 days of wholesale modal prices (₹/quintal) for a spotlight set of crop–market pairs, pulled from Agmarknet every morning. Use the e-NAM tab to find other yards.</p>
+      </div>
+    </div>
+    <div id="weeklyGrid" class="weekly-grid"></div>
+  </section>
+
+  <!-- TOMATO -->
+  <section id="tab-tomato" class="tab">
+    <div class="section-head">
+      <div>
+        <h2>Tomato price research — Andhra Pradesh / India</h2>
+        <p class="muted">Monthly average wholesale modal prices (₹/quintal) from Agmarknet price-trend data; unit economics for buying early May and selling mid-June / mid-July.</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="panel">
+        <h3>Andhra Pradesh — monthly average</h3>
+        <div id="tomatoChart" class="chart"></div>
+        <p class="muted small">Jan 2021 – latest month. Hover points for values.</p>
+      </div>
+      <div class="panel">
+        <h3>AP state monthly table <span class="muted small">₹/quintal</span></h3>
+        <div class="table-wrap short"><table id="tomatoTable"></table></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Unit economics — buy early May, store chilled, sell in June / July (per 1 MT)</h3>
+      <div class="table-wrap"><table id="econTable"></table></div>
+      <p class="muted small">Base case: 10% loss for the 10-week July hold (6% for June), storage ₹2,000/MT/month base (also local ₹1,300 and cheap ₹500 scenarios in the workbook), ₹3,500 handling/pre-cooling/transport, 2% commission, 10% p.a. working capital. Download the CSVs for full assumptions and scenarios.</p>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <h3>AP tomato-belt districts — monthly average</h3>
+        <div class="table-wrap short"><table id="districtTable"></table></div>
+        <p class="muted small">Districts exposed by the Agmarknet price-trend API: Annamayya, Chittoor, Kurnool, Ananthapuramu.</p>
+      </div>
+      <div class="panel">
+        <h3>State-by-state panel</h3>
+        <p class="muted">29 states/UTs × 71 months (Jan 2021 – Nov 2026) saved in <code>tomato_state_monthly_long.csv</code>. Selected highlights: May→July moves ranged from −76% (Karnataka 2022) to +970% (Delhi 2023); AP went 480→1,067 (2022), 1,046→11,144 (2023), 2,032→4,287 (2024), 850→2,718 (2025) and 2,347→1,388 (2026).</p>
+        <ul class="link-list">
+          <li><a href="downloads/tomato_state_monthly_long.csv">Download tomato_state_monthly_long.csv</a></li>
+          <li><a href="downloads/tomato_ap_district_monthly_long.csv">Download tomato_ap_district_monthly_long.csv</a></li>
+          <li><a href="downloads/unit_economics_scenarios_AP.csv">Download storage-cost scenarios CSV</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOADS -->
+  <section id="tab-downloads" class="tab">
+    <div class="section-head">
+      <div>
+        <h2>Downloads, sources &amp; method</h2>
+        <p class="muted">Everything on this site is generated from public government data and rebuilt daily by <code>.github/workflows/update.yml</code>.</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Data files</h3>
+      <div id="downloadList" class="download-list"></div>
+    </div>
+    <div class="panel">
+      <h3>Sources &amp; definitions</h3>
+      <ul class="source-list" id="sourceList"></ul>
+      <p class="muted small">Agmarknet reporting yards ≠ all regulated yards (state AMCs regulate more; e.g. AP has 324 yards/sub-yards vs ~220 reporting). e-NAM directory is a 20 Jul 2021 snapshot; state integration figures are from PIB (28 Feb 2026 data). Monthly prices are simple monthly averages of mandi modal prices, not volume-weighted. Fresh produce storage economics are indicative and depend on local quotes.</p>
+    </div>
+    <div class="panel">
+      <h3>Refresh log</h3>
+      <div id="statusLog" class="log"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>Built with public data · Agmarknet (DMI) · e-NAM (SFAC) · PIB</span>
+    <span><a href="https://github.com/lolthexd/mandis" target="_blank" rel="noopener">Source on GitHub</a></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

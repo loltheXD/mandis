@@ -1,0 +1,73 @@
+name: Refresh mandi data and deploy Pages
+
+on:
+  schedule:
+    # 07:15 IST every day (01:45 UTC) — after Agmarknet's morning updates
+    - cron: "45 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Refresh mandi data (Agmarknet API + seeds → JSON/CSV/XLSX)
+        run: python scripts/update_data.py
+
+      - name: Commit refreshed data
+        continue-on-error: true
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data site/downloads
+          if git diff --cached --quiet; then
+            echo "No data changes to commit"
+          else
+            git commit -m "Refresh mandi data [skip ci]"
+            for attempt in 1 2 3; do
+              if git pull --rebase --autostash origin main && git push; then
+                break
+              fi
+              git rebase --abort 2>/dev/null || true
+              sleep 3
+            done
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,156 @@
+{
+ "generated_at_utc": "2026-12-30T12:08:48+00:00",
+ "generated_at_ist": "30 Dec 2026, 05:38 PM IST",
+ "agmarknet_markets": 4179,
+ "agmarknet_states_ut": 35,
+ "agmarknet_commodities": 609,
+ "agmarknet_price_range": {
+  "id": 100004,
+  "note": "You can only select dates within 1 year.",
+  "to_date": "2026-12-30",
+  "from_date": "2021-01-01",
+  "allowed_year_range": 1
+ },
+ "enam_directory_records": 962,
+ "enam_mandis_feb2026": 1656,
+ "enam_states_ut_feb2026": 27,
+ "enam_farmers": 18001876,
+ "enam_traders": 272000,
+ "enam_fpos": 4724,
+ "watchlist_pairs": 17,
+ "watchlist_ok": 17,
+ "tomato_last_month": "2026-11",
+ "tomato_months": 71,
+ "downloads": [
+  {
+   "file": "india_mandi_intelligence.xlsx",
+   "label": "Excel workbook — all sheets",
+   "size": 229772
+  },
+  {
+   "file": "agmarknet_markets.csv",
+   "label": "All Agmarknet reporting market yards (state, district, market, id)",
+   "size": 181956
+  },
+  {
+   "file": "enam_mandis.csv",
+   "label": "e-NAM directory 2021 (962 mandis: address, phone, commodities)",
+   "size": 245626
+  },
+  {
+   "file": "enam_statewise_pib_feb2026.csv",
+   "label": "State-wise e-NAM integration — PIB Feb 2026",
+   "size": 1492
+  },
+  {
+   "file": "state_summary_36.csv",
+   "label": "28 states + 8 UTs summary (Agmarknet live + e-NAM Feb 2026)",
+   "size": 3246
+  },
+  {
+   "file": "tomato_state_monthly_long.csv",
+   "label": "Tomato monthly average wholesale price by state (Rs/quintal)",
+   "size": 45783
+  },
+  {
+   "file": "tomato_ap_district_monthly_long.csv",
+   "label": "Tomato monthly average price, AP belt districts",
+   "size": 4932
+  },
+  {
+   "file": "unit_economics_may_to_july_AP.csv",
+   "label": "May→mid-July 10-week tomato storage unit economics",
+   "size": 1348
+  },
+  {
+   "file": "unit_economics_may_to_june_AP.csv",
+   "label": "May→mid-June tomato storage unit economics",
+   "size": 1427
+  },
+  {
+   "file": "unit_economics_scenarios_AP.csv",
+   "label": "Storage-cost scenario matrix",
+   "size": 951
+  },
+  {
+   "file": "watchlist_weekly_prices.csv",
+   "label": "Last-7-day prices for watchlist markets",
+   "size": 3059
+  }
+ ],
+ "sources": [
+  {
+   "name": "Agmarknet 2.0 (DMI, DA&FW)",
+   "url": "https://agmarknet.gov.in/",
+   "note": "market directory, daily/weekly prices, monthly trends — public API"
+  },
+  {
+   "name": "e-NAM portal (SFAC, DA&FW)",
+   "url": "https://enam.gov.in/web/",
+   "note": "online trading platform; directory 2021 PDF snapshot bundled in seed/"
+  },
+  {
+   "name": "PIB — e-NAM state-wise (PRID 2241414)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2241414",
+   "note": "state-wise integrated mandis / farmers / volume / value, data as on 28 Feb 2026"
+  },
+  {
+   "name": "PIB explainer — e-NAM (13 Apr 2026)",
+   "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158169&ModuleId=3&lang=2",
+   "note": "1,656 mandis, 23 states + 4 UTs, 1.80 cr farmers"
+  }
+ ],
+ "status": [
+  {
+   "t": "17:38:23 IST",
+   "msg": "Fetching Agmarknet market directory (market-district-state)…",
+   "ok": true
+  },
+  {
+   "t": "17:38:24 IST",
+   "msg": "  4179 reporting market yards across 35 states/UTs",
+   "ok": true
+  },
+  {
+   "t": "17:38:24 IST",
+   "msg": "Fetching Agmarknet filters / date ranges…",
+   "ok": true
+  },
+  {
+   "t": "17:38:24 IST",
+   "msg": "  609 commodities; date range: 2021-01-01 .. 2026-12-30",
+   "ok": true
+  },
+  {
+   "t": "17:38:24 IST",
+   "msg": "Fetching last-week prices for 17 watchlist market/crop pairs…",
+   "ok": true
+  },
+  {
+   "t": "17:38:40 IST",
+   "msg": "  17/17 watchlist pairs returned data",
+   "ok": true
+  },
+  {
+   "t": "17:38:40 IST",
+   "msg": "Refreshing monthly tomato price trend (latest reported windows)…",
+   "ok": true
+  },
+  {
+   "t": "17:38:48 IST",
+   "msg": "  monthly tomato series: 1688 state-month obs, 198 district-month obs (merged fresh API window)",
+   "ok": true
+  },
+  {
+   "t": "17:38:48 IST",
+   "msg": "Building Excel workbook…",
+   "ok": true
+  },
+  {
+   "t": "17:38:48 IST",
+   "msg": "  workbook saved (224 KB)",
+   "ok": true
+  }
+ ],
+ "duration_s": 25.7
+}
