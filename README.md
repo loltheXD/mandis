@@ -36,7 +36,7 @@ No secrets or API keys are needed — all endpoints are public. `GITHUB_TOKEN` w
    git remote add origin git@github.com:loltheXD/mandis.git
    git push -u origin main
    ```
-3. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**. (The workflow's `configure-pages` step also passes `enablement: true`, but the first setup may still need this clicked once in repo Settings; a failed run at "Configure Pages" means Pages is not enabled.)
 4. Repo **Settings → Actions → General → Workflow permissions**: allow read/write (the workflow requests `contents: write`, `pages: write`, `id-token: write` explicitly).
 5. Run the workflow once from the **Actions** tab (`Refresh mandi data and deploy Pages` → Run workflow) or wait for the next 07:15 IST run.
 6. Site goes live at `https://lolthexd.github.io/mandis/`.
