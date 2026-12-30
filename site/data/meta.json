@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T15:18:19+00:00",
- "generated_at_ist": "30 Dec 2026, 08:48 PM IST",
+ "generated_at_utc": "2026-12-30T15:22:10+00:00",
+ "generated_at_ist": "30 Dec 2026, 08:52 PM IST",
  "agmarknet_markets": 4179,
  "agmarknet_states_ut": 35,
  "agmarknet_commodities": 609,
@@ -103,70 +103,70 @@
  ],
  "status": [
   {
-   "t": "20:47:42 IST",
+   "t": "20:51:35 IST",
    "msg": "Fetching Agmarknet market directory (market-district-state)…",
    "ok": true
   },
   {
-   "t": "20:47:45 IST",
+   "t": "20:51:38 IST",
    "msg": "  4179 reporting market yards across 35 states/UTs",
    "ok": true
   },
   {
-   "t": "20:47:45 IST",
+   "t": "20:51:38 IST",
    "msg": "Fetching Agmarknet filters / date ranges…",
    "ok": true
   },
   {
-   "t": "20:47:47 IST",
+   "t": "20:51:40 IST",
    "msg": "  609 commodities; date range: 2021-01-01 .. 2026-12-30",
    "ok": true
   },
   {
-   "t": "20:47:47 IST",
+   "t": "20:51:40 IST",
    "msg": "Fetching last-week prices for 17 watchlist market/crop pairs…",
    "ok": true
   },
   {
-   "t": "20:48:18 IST",
+   "t": "20:52:09 IST",
    "msg": "  17/17 watchlist pairs returned data",
    "ok": true
   },
   {
-   "t": "20:48:18 IST",
+   "t": "20:52:09 IST",
    "msg": "Refreshing monthly tomato price trend (latest reported windows)…",
    "ok": true
   },
   {
-   "t": "20:48:18 IST",
+   "t": "20:52:09 IST",
    "msg": "  tomato monthly already includes 2026-11; skipping API refresh",
    "ok": true
   },
   {
-   "t": "20:48:18 IST",
+   "t": "20:52:09 IST",
    "msg": "  monthly tomato series: 1688 state-month obs, 198 district-month obs (seed only)",
    "ok": true
   },
   {
-   "t": "20:48:18 IST",
+   "t": "20:52:09 IST",
    "msg": "  Agmarknet commodity map seed: 1278 markets, window 2026-11",
    "ok": true
   },
   {
-   "t": "20:48:18 IST",
+   "t": "20:52:09 IST",
    "msg": "  e-NAM directory matched to 796/962 Agmarknet markets; total markets with commodities: 1767",
    "ok": true
   },
   {
-   "t": "20:48:18 IST",
+   "t": "20:52:09 IST",
    "msg": "Building Excel workbook…",
    "ok": true
   },
   {
-   "t": "20:48:19 IST",
+   "t": "20:52:10 IST",
    "msg": "  workbook saved (249 KB)",
    "ok": true
   }
  ],
- "duration_s": 36.8
+ "duration_s": 34.7
 }
