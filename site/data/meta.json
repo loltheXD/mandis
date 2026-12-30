@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T12:57:07+00:00",
- "generated_at_ist": "30 Dec 2026, 06:27 PM IST",
+ "generated_at_utc": "2026-12-30T13:05:43+00:00",
+ "generated_at_ist": "30 Dec 2026, 06:35 PM IST",
  "agmarknet_markets": 4179,
  "agmarknet_states_ut": 35,
  "agmarknet_commodities": 609,
@@ -26,7 +26,7 @@
   {
    "file": "india_mandi_intelligence.xlsx",
    "label": "Excel workbook — all sheets",
-   "size": 255173
+   "size": 255371
   },
   {
    "file": "agmarknet_markets.csv",
@@ -103,70 +103,70 @@
  ],
  "status": [
   {
-   "t": "18:26:49 IST",
+   "t": "18:35:05 IST",
    "msg": "Fetching Agmarknet market directory (market-district-state)…",
    "ok": true
   },
   {
-   "t": "18:26:51 IST",
+   "t": "18:35:09 IST",
    "msg": "  4179 reporting market yards across 35 states/UTs",
    "ok": true
   },
   {
-   "t": "18:26:51 IST",
+   "t": "18:35:09 IST",
    "msg": "Fetching Agmarknet filters / date ranges…",
    "ok": true
   },
   {
-   "t": "18:26:51 IST",
+   "t": "18:35:11 IST",
    "msg": "  609 commodities; date range: 2021-01-01 .. 2026-12-30",
    "ok": true
   },
   {
-   "t": "18:26:51 IST",
+   "t": "18:35:11 IST",
    "msg": "Fetching last-week prices for 17 watchlist market/crop pairs…",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:42 IST",
    "msg": "  17/17 watchlist pairs returned data",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:42 IST",
    "msg": "Refreshing monthly tomato price trend (latest reported windows)…",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:42 IST",
    "msg": "  tomato monthly already includes 2026-11; skipping API refresh",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:42 IST",
    "msg": "  monthly tomato series: 1688 state-month obs, 198 district-month obs (seed only)",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:42 IST",
    "msg": "  Agmarknet commodity map seed: 1278 markets, window 2026-11",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:42 IST",
    "msg": "  e-NAM directory matched to 796/962 Agmarknet markets; total markets with commodities: 1767",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:42 IST",
    "msg": "Building Excel workbook…",
    "ok": true
   },
   {
-   "t": "18:27:07 IST",
+   "t": "18:35:43 IST",
    "msg": "  workbook saved (249 KB)",
    "ok": true
   }
  ],
- "duration_s": 18.0
+ "duration_s": 37.3
 }
