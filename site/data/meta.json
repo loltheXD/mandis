@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T08:26:20+00:00",
- "generated_at_ist": "31 Dec 2026, 01:56 PM IST",
+ "generated_at_utc": "2026-12-31T11:42:56+00:00",
+ "generated_at_ist": "31 Dec 2026, 05:12 PM IST",
  "agmarknet_markets": 4179,
  "agmarknet_states_ut": 35,
  "agmarknet_commodities": 609,
@@ -14,44 +14,44 @@
  "enam_directory_records": 962,
  "markets_with_commodities": 3596,
  "markets_without_commodities": 583,
- "daily_price_rows": 16221,
- "daily_price_date": "2026-12-30",
- "daily_markets": 1703,
+ "daily_price_rows": 14767,
+ "daily_price_date": "2026-12-31",
+ "daily_markets": 1446,
  "enam_mandis_feb2026": 1656,
  "enam_states_ut_feb2026": 27,
  "enam_farmers": 18001876,
  "enam_traders": 272000,
  "enam_fpos": 4724,
- "watchlist_pairs": 15751,
- "watchlist_cached": 27,
- "watchlist_ok": 27,
+ "watchlist_pairs": 14437,
+ "watchlist_cached": 87,
+ "watchlist_ok": 87,
  "tomato_last_month": "2026-11",
  "tomato_months": 71,
  "downloads": [
   {
    "file": "india_mandi_intelligence.xlsx",
    "label": "Excel workbook — all sheets",
-   "size": 1643141
+   "size": 1526894
   },
   {
    "file": "agmarknet_markets.csv",
    "label": "All Agmarknet reporting market yards + commodities reported",
-   "size": 668303
+   "size": 670926
   },
   {
    "file": "daily_prices_latest.csv",
    "label": "Latest all-India daily mandi prices snapshot (state, district, market, commodity, min/max/modal)",
-   "size": 1659511
+   "size": 1519352
   },
   {
    "file": "watchlist_full.csv",
    "label": "Full crop × market watchlist (from daily reports + directory)",
-   "size": 1043290
+   "size": 962749
   },
   {
    "file": "watchlist_weekly_prices.csv",
    "label": "Cached last-7-day prices for the rotating watchlist",
-   "size": 4160
+   "size": 13600
   },
   {
    "file": "enam_mandis.csv",
@@ -123,85 +123,165 @@
  ],
  "status": [
   {
-   "t": "13:56:14 IST",
+   "t": "17:10:21 IST",
    "msg": "Fetching Agmarknet market directory (market-district-state)…",
    "ok": true
   },
   {
-   "t": "13:56:16 IST",
+   "t": "17:10:23 IST",
    "msg": "  4179 reporting market yards across 35 states/UTs",
    "ok": true
   },
   {
-   "t": "13:56:16 IST",
+   "t": "17:10:23 IST",
    "msg": "Fetching Agmarknet filters / date ranges…",
    "ok": true
   },
   {
-   "t": "13:56:16 IST",
+   "t": "17:10:26 IST",
    "msg": "  609 commodities; date range: 2021-01-01 .. 2026-12-31",
    "ok": true
   },
   {
-   "t": "13:56:16 IST",
-   "msg": "Reusing existing daily_prices.json: 16221 rows (2026-12-30)",
+   "t": "17:10:26 IST",
+   "msg": "Fetching latest daily prices + commodity pairs (data.gov.in current-daily resource)…",
    "ok": true
   },
   {
-   "t": "13:56:16 IST",
-   "msg": "  daily snapshot matched 16221/16221 rows to Agmarknet markets; +0 new market-crop pairs; accumulated markets 1744",
+   "t": "17:10:29 IST",
+   "msg": "  page 1: +1000 rows (total 1000)",
    "ok": true
   },
   {
-   "t": "13:56:16 IST",
-   "msg": "Watchlist: 15751 crop×market pairs total; refreshing 1 least-recently-updated (cache had 26)…",
+   "t": "17:10:32 IST",
+   "msg": "  page 2: +1000 rows (total 2000)",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
-   "msg": "  watchlist refresh done: 1/1 ok; cache now holds 27 pairs (27 with data)",
+   "t": "17:10:35 IST",
+   "msg": "  page 3: +1000 rows (total 3000)",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
+   "t": "17:10:38 IST",
+   "msg": "  page 4: +1000 rows (total 4000)",
+   "ok": true
+  },
+  {
+   "t": "17:10:41 IST",
+   "msg": "  page 5: +1000 rows (total 5000)",
+   "ok": true
+  },
+  {
+   "t": "17:10:44 IST",
+   "msg": "  page 6: +1000 rows (total 6000)",
+   "ok": true
+  },
+  {
+   "t": "17:10:48 IST",
+   "msg": "  page 7: +1000 rows (total 7000)",
+   "ok": true
+  },
+  {
+   "t": "17:10:52 IST",
+   "msg": "  page 8: +1000 rows (total 8000)",
+   "ok": true
+  },
+  {
+   "t": "17:10:56 IST",
+   "msg": "  page 9: +1000 rows (total 9000)",
+   "ok": true
+  },
+  {
+   "t": "17:10:59 IST",
+   "msg": "  page 10: +1000 rows (total 10000)",
+   "ok": true
+  },
+  {
+   "t": "17:11:02 IST",
+   "msg": "  page 11: +1000 rows (total 11000)",
+   "ok": true
+  },
+  {
+   "t": "17:11:05 IST",
+   "msg": "  page 12: +1000 rows (total 12000)",
+   "ok": true
+  },
+  {
+   "t": "17:11:08 IST",
+   "msg": "  page 13: +1000 rows (total 13000)",
+   "ok": true
+  },
+  {
+   "t": "17:11:12 IST",
+   "msg": "  page 14: +1000 rows (total 14000)",
+   "ok": true
+  },
+  {
+   "t": "17:11:15 IST",
+   "msg": "  page 15: +767 rows (total 14767)",
+   "ok": true
+  },
+  {
+   "t": "17:11:15 IST",
+   "msg": "  14767 daily price rows, latest date 2026-12-31, 1446 markets, 239 commodities",
+   "ok": true
+  },
+  {
+   "t": "17:11:15 IST",
+   "msg": "  daily snapshot matched 14767/14767 rows to Agmarknet markets; +2172 new market-crop pairs; accumulated markets 1980",
+   "ok": true
+  },
+  {
+   "t": "17:11:15 IST",
+   "msg": "Watchlist: 14437 crop×market pairs total; refreshing 60 least-recently-updated (cache had 27)…",
+   "ok": true
+  },
+  {
+   "t": "17:12:52 IST",
+   "msg": "  watchlist refresh done: 60/60 ok; cache now holds 87 pairs (87 with data)",
+   "ok": true
+  },
+  {
+   "t": "17:12:52 IST",
    "msg": "Refreshing monthly tomato price trend (latest reported windows)…",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
+   "t": "17:12:52 IST",
    "msg": "  tomato monthly already includes 2026-11; skipping API refresh",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
+   "t": "17:12:52 IST",
    "msg": "  monthly tomato series: 1688 state-month obs, 198 district-month obs (seed only)",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
+   "t": "17:12:52 IST",
    "msg": "  Agmarknet commodity map seed: 1278 markets, window 2026-11",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
+   "t": "17:12:52 IST",
    "msg": "  historical daily snapshots seed: 2891 markets, dates 9",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
+   "t": "17:12:52 IST",
    "msg": "  e-NAM directory matched to 796/962 Agmarknet markets; total markets with commodities: 3596",
    "ok": true
   },
   {
-   "t": "13:56:17 IST",
+   "t": "17:12:52 IST",
    "msg": "Building Excel workbook…",
    "ok": true
   },
   {
-   "t": "13:56:20 IST",
-   "msg": "  workbook saved (1605 KB)",
+   "t": "17:12:56 IST",
+   "msg": "  workbook saved (1491 KB)",
    "ok": true
   }
  ],
- "duration_s": 6.4
+ "duration_s": 155.2
 }
