@@ -10,7 +10,7 @@
   const num = (v, d = 0) => (v === null || v === undefined || v === '' || Number.isNaN(Number(v))) ? '—' : Number(v).toLocaleString('en-IN', { maximumFractionDigits: d, minimumFractionDigits: 0 });
   const bytes = (n) => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB';
 
-  const S = { meta: null, states: [], markets: { fields: [], rows: [] }, marketCrops: {}, enam: [], commodities: [], weekly: { items: [] }, tomato: { state_monthly: {}, ap_districts: {} } };
+  const S = { meta: null, states: [], markets: { fields: [], rows: [] }, marketCrops: {}, marketStatus: {}, enam: [], commodities: [], weekly: { items: [] }, daily: { rows: [] }, tomato: { state_monthly: {}, ap_districts: {} } };
 
   /* ------------------------------ tabs ------------------------------ */
   $$('#tabs button').forEach((b) => b.addEventListener('click', () => {
@@ -48,7 +48,7 @@
     $('#statDuration').textContent = m.duration_s ? `refresh took ${m.duration_s}s` : '';
     const fresh = $('#freshness');
     if (m.generated_at_ist) {
-      fresh.textContent = `Data refreshed ${m.generated_at_ist} · Agmarknet reporting yards: ${nf.format(m.agmarknet_markets)} · watchlist ${m.watchlist_ok}/${m.watchlist_pairs} ok`;
+      fresh.textContent = `Data refreshed ${m.generated_at_ist} · ${nf.format(m.agmarknet_markets)} yards · ${nf.format(m.markets_with_commodities || 0)} with crop lists · ${nf.format(m.daily_price_rows || 0)} daily price rows${m.daily_price_date ? ' (' + m.daily_price_date + ')' : ''} · weekly cache ${nf.format(m.watchlist_ok || 0)}/${nf.format(m.watchlist_pairs || 0)} pairs (${nf.format(m.watchlist_cached || 0)} cached)`;
       fresh.classList.remove('warn');
     } else {
       fresh.textContent = 'Data metadata unavailable — showing files on disk.';
@@ -104,8 +104,9 @@
       if (st && r[3] !== st) return false;
       if (di && r[2] !== di) return false;
       const cs = S.marketCrops[String(r[0])] || [];
+      const stt = S.marketStatus[String(r[0])] || {};
       if (crop && !cs.join(' ').toLowerCase().includes(crop)) return false;
-      if (q && !(r[1] + ' ' + r[2] + ' ' + r[3] + ' ' + cs.join(' ')).toLowerCase().includes(q)) return false;
+      if (q && !(r[1] + ' ' + r[2] + ' ' + r[3] + ' ' + cs.join(' ') + ' ' + (stt.note || '')).toLowerCase().includes(q)) return false;
       return true;
     });
   }
@@ -118,11 +119,19 @@
     const slice = MD.filtered.slice(start, start + MD.size);
     $('#mandiBody').innerHTML = slice.map((r, i) => {
       const cs = S.marketCrops[String(r[0])] || [];
-      const chips = cs.length
-        ? cs.slice(0, 5).map((c) => `<span class="chip">${esc(c)}</span>`).join('') + (cs.length > 5 ? `<span class="chip more" title="${esc(cs.slice(5).join(', '))}">+${cs.length - 5}</span>` : '')
-        : '<span class="muted">—</span>';
+      const stt = S.marketStatus[String(r[0])] || null;
+      let chips;
+      if (cs.length) {
+        chips = cs.slice(0, 5).map((c) => `<span class="chip">${esc(c)}</span>`).join('') + (cs.length > 5 ? `<span class="chip more" title="${esc(cs.slice(5).join(', '))}">+${cs.length - 5}</span>` : '');
+        if (stt && stt.status === 'stale') chips += ` <span class="chip more" title="${esc(stt.note || '')}">dormant · last ${esc(stt.last_arrival || '')}</span>`;
+      } else if (stt) {
+        const label = stt.status === 'no_record' ? 'No trade record — closed/dormant' : stt.status === 'old_record' ? ('No recent trade' + (stt.last_arrival ? ' · last ' + stt.last_arrival : '')) : 'No trade reported';
+        chips = `<span class="chip more" title="${esc(stt.note || '')}">${esc(label)}</span>`;
+      } else {
+        chips = '<span class="muted">—</span>';
+      }
       return `<tr>
-        <td class="muted">${start + i + 1}</td><td>${esc(r[3])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[1])}</strong></td><td title="${esc(cs.join(', '))}">${chips}</td><td class="num mono">${esc(r[0])}</td>
+        <td class="muted">${start + i + 1}</td><td>${esc(r[3])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[1])}</strong></td><td title="${esc(cs.length ? cs.join(', ') : (stt ? stt.note : ''))}">${chips}</td><td class="num mono">${esc(r[0])}</td>
       </tr>`;
     }).join('') || '<tr><td colspan="6" class="muted">No yards match those filters.</td></tr>';
     $('#mandiPager').innerHTML = pagerHTML(MD.page, pages, MD.filtered.length, 'yards');
@@ -179,35 +188,107 @@
   }
 
   /* ---------------------------- weekly ------------------------------ */
+  const WD = { page: 1, size: 24, filtered: [] };
+  function weeklyCard(it) {
+    if (!it.rows || !it.rows.length) {
+      return `<div class="w-card"><div class="w-head"><div><div class="w-crop">${esc(it.crop)}</div><div class="w-market">${esc(it.market)}</div><div class="w-sub">${esc(it.district)}, ${esc(it.state)}</div></div></div><div class="muted small">No rows returned for last week (${esc(it.note || 'no data')}).</div></div>`;
+    }
+    const dates = it.dates || [];
+    const rev = dates.map((d, i) => ({ d, i })).reverse();
+    const head = `<tr><th>Variety</th>${rev.map((x) => `<th>${esc(x.d.slice(8, 10) + '/' + x.d.slice(5, 7))}</th>`).join('')}<th>Δ 7d</th></tr>`;
+    const rows = it.rows.map((row) => {
+      const vals = row.values;
+      const latest = [...vals].reverse().find((v) => v !== null && v !== undefined);
+      const first = vals.find((v) => v !== null && v !== undefined);
+      const chg = (latest !== undefined && first !== undefined && first > 0) ? ((latest - first) / first * 100) : null;
+      const cls = chg === null ? 'flat' : chg > 1 ? 'up' : chg < -1 ? 'down' : 'flat';
+      const tds = rev.map((x) => `<td>${vals[x.i] === null || vals[x.i] === undefined ? '—' : num(vals[x.i])}</td>`).join('');
+      return `<tr><td title="${esc(row.variety)}">${esc(row.variety.replace(it.market + ' - ', '').slice(0, 22))}</td>${tds}<td class="${cls}">${chg === null ? '—' : (chg > 0 ? '+' : '') + chg.toFixed(1) + '%'}</td></tr>`;
+    }).join('');
+    const latestRow = it.rows[0];
+    const lv = [...latestRow.values].reverse().find((v) => v !== null);
+    return `<div class="w-card">
+      <div class="w-head">
+        <div><div class="w-crop">${esc(it.crop)}</div><div class="w-market">${esc(it.market)}</div><div class="w-sub">${esc(it.district)}, ${esc(it.state)} · ${esc(it.unit)}</div></div>
+        <div class="w-price">${lv !== undefined ? '₹' + num(lv) : '—'}<small>latest · ${dates.length ? esc(dates[dates.length - 1].split('-').reverse().join('-')) : ''}</small></div>
+      </div>
+      <table><thead>${head}</thead><tbody>${rows}</tbody></table>
+    </div>`;
+  }
+  function initWeekly() {
+    const items = S.weekly.items || [];
+    const stSel = $('#weeklyState');
+    const states = Array.from(new Set(items.map((i) => i.state).filter(Boolean))).sort();
+    stSel.innerHTML = '<option value="">All states / UTs</option>' + states.map((s) => `<option>${esc(s)}</option>`).join('');
+    ['#weeklySearch', '#weeklyCrop', '#weeklyState'].forEach((id) => $(id).addEventListener('input', () => { WD.page = 1; renderWeekly(); }));
+    $('#weeklyReset').addEventListener('click', () => { $('#weeklySearch').value = ''; $('#weeklyCrop').value = ''; $('#weeklyState').value = ''; WD.page = 1; renderWeekly(); });
+    renderWeekly();
+  }
   function renderWeekly() {
     const items = S.weekly.items || [];
-    if (!items.length) { $('#weeklyGrid').innerHTML = '<div class="panel muted">Weekly prices not available in this build.</div>'; return; }
-    $('#weeklyGrid').innerHTML = items.map((it) => {
-      if (!it.rows || !it.rows.length) {
-        return `<div class="w-card"><div class="w-head"><div><div class="w-crop">${esc(it.crop)}</div><div class="w-market">${esc(it.market)}</div><div class="w-sub">${esc(it.district)}, ${esc(it.state)}</div></div></div><div class="muted small">No rows returned for last week (${esc(it.note || 'no data')}).</div></div>`;
+    const m = S.meta || {};
+    const total = m.watchlist_pairs || items.length;
+    $('#weeklyCount').textContent = `${nf.format(items.length)} cached of ${nf.format(total)} pairs`;
+    const q = ($('#weeklySearch').value || '').toLowerCase().trim();
+    const crop = ($('#weeklyCrop').value || '').toLowerCase().trim();
+    const st = $('#weeklyState').value;
+    WD.filtered = items.filter((it) => {
+      if (st && it.state !== st) return false;
+      if (crop && !(it.crop || '').toLowerCase().includes(crop)) return false;
+      if (q) {
+        const hay = (it.market + ' ' + it.district + ' ' + it.state + ' ' + (it.rows || []).map((r) => r.variety).join(' ')).toLowerCase();
+        if (!hay.includes(q)) return false;
       }
-      const dates = it.dates || [];
-      const rev = dates.map((d, i) => ({ d, i })).reverse();
-      const head = `<tr><th>Variety</th>${rev.map((x) => `<th>${esc(x.d.slice(8, 10) + '/' + x.d.slice(5, 7))}</th>`).join('')}<th>Δ 7d</th></tr>`;
-      const rows = it.rows.map((row) => {
-        const vals = row.values;
-        const latest = [...vals].reverse().find((v) => v !== null && v !== undefined);
-        const first = vals.find((v) => v !== null && v !== undefined);
-        const chg = (latest !== undefined && first !== undefined && first > 0) ? ((latest - first) / first * 100) : null;
-        const cls = chg === null ? 'flat' : chg > 1 ? 'up' : chg < -1 ? 'down' : 'flat';
-        const tds = rev.map((x) => `<td>${vals[x.i] === null || vals[x.i] === undefined ? '—' : num(vals[x.i])}</td>`).join('');
-        return `<tr><td title="${esc(row.variety)}">${esc(row.variety.replace(it.market + ' - ', '').slice(0, 22))}</td>${tds}<td class="${cls}">${chg === null ? '—' : (chg > 0 ? '+' : '') + chg.toFixed(1) + '%'}</td></tr>`;
-      }).join('');
-      const latestRow = it.rows[0];
-      const lv = [...latestRow.values].reverse().find((v) => v !== null);
-      return `<div class="w-card">
-        <div class="w-head">
-          <div><div class="w-crop">${esc(it.crop)}</div><div class="w-market">${esc(it.market)}</div><div class="w-sub">${esc(it.district)}, ${esc(it.state)} · ${esc(it.unit)}</div></div>
-          <div class="w-price">${lv !== undefined ? '₹' + num(lv) : '—'}<small>latest · ${dates.length ? esc(dates[dates.length - 1].split('-').reverse().join('-')) : ''}</small></div>
-        </div>
-        <table><thead>${head}</thead><tbody>${rows}</tbody></table>
-      </div>`;
-    }).join('');
+      return true;
+    });
+    if (!WD.filtered.length) { $('#weeklyGrid').innerHTML = '<div class="panel muted">No cached watchlist pairs match those filters yet. The cache fills up as daily runs fetch new pairs.</div>'; $('#weeklyPager').innerHTML = ''; return; }
+    const pages = Math.max(1, Math.ceil(WD.filtered.length / WD.size));
+    WD.page = Math.min(WD.page, pages);
+    const start = (WD.page - 1) * WD.size;
+    $('#weeklyGrid').innerHTML = WD.filtered.slice(start, start + WD.size).map(weeklyCard).join('');
+    $('#weeklyPager').innerHTML = `<button data-p="${WD.page - 1}" ${WD.page <= 1 ? 'disabled' : ''}>← Prev</button><span>Page <strong>${WD.page}</strong> of <strong>${pages}</strong> · ${nf.format(WD.filtered.length)} cached pairs shown</span><button data-p="${WD.page + 1}" ${WD.page >= pages ? 'disabled' : ''}>Next →</button>`;
+    $$('#weeklyPager [data-p]').forEach((b) => b.addEventListener('click', () => { WD.page = Number(b.dataset.p); renderWeekly(); window.scrollTo(0, 0); }));
+  }
+
+  /* --------------------------- daily prices -------------------------- */
+  const DP = { page: 1, size: 60, filtered: [] };
+  function initDaily() {
+    const rows = S.daily.rows || [];
+    const stSel = $('#dailyState'), coSel = $('#dailyCommodity');
+    const states = Array.from(new Set(rows.map((r) => r[0]))).sort();
+    const comms = Array.from(new Set(rows.map((r) => r[3]))).sort();
+    stSel.innerHTML = '<option value="">All states / UTs</option>' + states.map((s) => `<option>${esc(s)}</option>`).join('');
+    coSel.innerHTML = '<option value="">All commodities</option>' + comms.map((c) => `<option>${esc(c)}</option>`).join('');
+    ['#dailySearch', '#dailyState', '#dailyCommodity'].forEach((id) => $(id).addEventListener('input', () => { DP.page = 1; renderDaily(); }));
+    $('#dailyReset').addEventListener('click', () => { $('#dailySearch').value = ''; $('#dailyState').value = ''; $('#dailyCommodity').value = ''; DP.page = 1; renderDaily(); });
+    renderDaily();
+  }
+  function renderDaily() {
+    const rows = S.daily.rows || [];
+    if (S.daily.latest_date) $('#dailySub').textContent = `Latest all-India daily price snapshot — arrival date ${S.daily.latest_date}, updated ${(S.daily.updated_at || '').replace('T', ' ').slice(0, 16)}. Source: data.gov.in “Current Daily Price of Various Commodities from Various Markets (Mandi)” (Agmarknet feed).`;
+    const q = ($('#dailySearch').value || '').toLowerCase().trim();
+    const st = $('#dailyState').value, co = $('#dailyCommodity').value;
+    DP.filtered = rows.filter((r) => {
+      if (st && r[0] !== st) return false;
+      if (co && r[3] !== co) return false;
+      if (q && !(r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + r[3] + ' ' + r[4]).toLowerCase().includes(q)) return false;
+      return true;
+    });
+    $('#dailyCount').textContent = `${nf.format(DP.filtered.length)} rows`;
+    const pages = Math.max(1, Math.ceil(DP.filtered.length / DP.size));
+    DP.page = Math.min(DP.page, pages);
+    const start = (DP.page - 1) * DP.size;
+    const slice = DP.filtered.slice(start, start + DP.size);
+    $('#dailyBody').innerHTML = slice.map((r) => `<tr>
+      <td>${esc(r[0])}</td><td>${esc(r[1])}</td><td><strong>${esc(r[2])}</strong></td><td>${esc(r[3])}</td>
+      <td class="muted">${esc(r[4])}${r[5] ? ' · ' + esc(r[5]) : ''}</td>
+      <td class="num">${r[7] !== null && r[7] !== undefined ? num(r[7]) : '—'}</td>
+      <td class="num">${r[8] !== null && r[8] !== undefined ? num(r[8]) : '—'}</td>
+      <td class="num"><strong>${r[9] !== null && r[9] !== undefined ? num(r[9]) : '—'}</strong></td>
+      <td class="muted">${esc(r[6])}</td>
+    </tr>`).join('') || '<tr><td colspan="9" class="muted">No daily price rows match those filters.</td></tr>';
+    $('#dailyPager').innerHTML = `<button data-p="${DP.page - 1}" ${DP.page <= 1 ? 'disabled' : ''}>← Prev</button><span>Page <strong>${DP.page}</strong> of <strong>${pages}</strong> · ${nf.format(DP.filtered.length)} rows</span><button data-p="${DP.page + 1}" ${DP.page >= pages ? 'disabled' : ''}>Next →</button>`;
+    $$('#dailyPager [data-p]').forEach((b) => b.addEventListener('click', () => { DP.page = Number(b.dataset.p); renderDaily(); $('.table-wrap', $('#tab-daily')).scrollTop = 0; }));
   }
 
   /* ---------------------------- tomato ------------------------------ */
@@ -306,19 +387,21 @@
   /* ------------------------------ boot ------------------------------ */
   async function boot() {
     try {
-      const [meta, states, markets, marketCrops, enam, commodities, weekly, tomato] = await Promise.all([
+      const [meta, states, markets, marketCrops, marketStatus, enam, commodities, weekly, daily, tomato] = await Promise.all([
         getJSON('data/meta.json', true),
         getJSON('data/states.json', true),
         getJSON('data/markets.json'),
         getJSON('data/market_commodities.json', true),
+        getJSON('data/market_status.json', true),
         getJSON('data/enam.json'),
         getJSON('data/commodities.json', true),
         getJSON('data/weekly.json', true),
+        getJSON('data/daily_prices.json', true),
         getJSON('data/tomato.json', true),
       ]);
-      S.meta = meta || {}; S.states = states || []; S.markets = markets; S.marketCrops = marketCrops || {}; S.enam = enam || [];
-      S.commodities = commodities || []; S.weekly = weekly || { items: [] }; S.tomato = tomato || { state_monthly: {}, ap_districts: {} };
-      renderOverview(); initMandis(); initEnam(); renderWeekly(); renderTomato(); renderDownloads();
+      S.meta = meta || {}; S.states = states || []; S.markets = markets; S.marketCrops = marketCrops || {}; S.marketStatus = marketStatus || {}; S.enam = enam || [];
+      S.commodities = commodities || []; S.weekly = weekly || { items: [] }; S.daily = daily || { rows: [] }; S.tomato = tomato || { state_monthly: {}, ap_districts: {} };
+      renderOverview(); initMandis(); initEnam(); initWeekly(); initDaily(); renderTomato(); renderDownloads();
       openFromHash();
     } catch (e) {
       console.error(e);

@@ -20,6 +20,7 @@
       <button data-tab="mandis">Mandi directory</button>
       <button data-tab="enam">e-NAM</button>
       <button data-tab="weekly">Weekly prices</button>
+      <button data-tab="daily">Today's prices</button>
       <button data-tab="tomato">Tomato research</button>
       <button data-tab="downloads">Downloads &amp; sources</button>
     </nav>
@@ -83,7 +84,7 @@
     <div class="section-head">
       <div>
         <h2>Mandi directory <span class="badge" id="mandiCount"></span></h2>
-        <p class="muted">Every market yard that reports to Agmarknet — state, district, market name, market id and what is sold there. Commodities merge the Agmarknet monthly MarketwiseAll reports (top crops, latest reported window) and the e-NAM directory (2021). Blank = no commodity reported in these open datasets.</p>
+        <p class="muted">Every market yard that reports to Agmarknet — state, district, market name, market id and what is sold there. Crop lists merge the daily price feed, historical Agmarknet snapshots (21–29 Dec + full 2010–2026 per-yard lookup), MarketwiseAll monthly reports and the e-NAM directory (2021). Every yard is accounted for: either a reported crop list (stale ones flagged), or a “No trade record in Agmarknet 2010–2026 (dormant / closed)” status.</p>
       </div>
     </div>
     <div class="filters">
@@ -129,11 +130,41 @@
   <section id="tab-weekly" class="tab">
     <div class="section-head">
       <div>
-        <h2>Weekly watchlist prices</h2>
-        <p class="muted">Last 7 days of wholesale modal prices (₹/quintal) for a spotlight set of crop–market pairs, pulled from Agmarknet every morning. Use the e-NAM tab to find other yards.</p>
+        <h2>Weekly watchlist prices <span class="badge" id="weeklyCount"></span></h2>
+        <p class="muted">Last 7 days of wholesale modal prices (₹/quintal), cached from Agmarknet's <code>market-price/lastweek</code> endpoint. The full watchlist is built from every crop–market pair in the daily price snapshot; a rotating slice is refreshed each run (GitHub Action: ~60 pairs/day; run <code>scripts/refresh_watchlist.py</code> locally for faster full refresh).</p>
       </div>
     </div>
+    <div class="filters">
+      <input type="search" id="weeklySearch" placeholder="Search market, district or variety…" aria-label="Search weekly watchlist">
+      <input type="search" id="weeklyCrop" placeholder="Crop (e.g. Tomato, Onion)" aria-label="Filter by crop">
+      <select id="weeklyState"><option value="">All states / UTs</option></select>
+      <button class="btn ghost" id="weeklyReset">Reset</button>
+    </div>
     <div id="weeklyGrid" class="weekly-grid"></div>
+    <div class="pager" id="weeklyPager"></div>
+  </section>
+
+  <!-- TODAY'S PRICES -->
+  <section id="tab-daily" class="tab">
+    <div class="section-head">
+      <div>
+        <h2>Today's mandi prices <span class="badge" id="dailyCount"></span></h2>
+        <p class="muted" id="dailySub">Latest all-India daily price snapshot — state, district, market, commodity, variety/grade and min / max / modal price (₹/quintal). Source: data.gov.in “Current Daily Price of Various Commodities from Various Markets (Mandi)” (Agmarknet feed).</p>
+      </div>
+    </div>
+    <div class="filters">
+      <input type="search" id="dailySearch" placeholder="Search market, district or commodity…" aria-label="Search daily prices">
+      <select id="dailyState"><option value="">All states / UTs</option></select>
+      <select id="dailyCommodity"><option value="">All commodities</option></select>
+      <button class="btn ghost" id="dailyReset">Reset</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>State / UT</th><th>District</th><th>Market</th><th>Commodity</th><th>Variety / Grade</th><th class="num">Min ₹/q</th><th class="num">Max ₹/q</th><th class="num">Modal ₹/q</th><th>Date</th></tr></thead>
+        <tbody id="dailyBody"></tbody>
+      </table>
+    </div>
+    <div class="pager" id="dailyPager"></div>
   </section>
 
   <!-- TOMATO -->

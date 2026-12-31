@@ -9,7 +9,8 @@ A daily-refreshed static site + data worker for India's agricultural market yard
 - **Mandi directory** — every reporting Agmarknet market yard (4,179 yards across 36 states/UTs), live from `api.agmarknet.gov.in/v1/market-district-state`.
 - **e-NAM directory** — 962 mandis parsed from the official e-NAM Directory (20 Jul 2021 PDF) with district, address, phone, commodity groups and commodities traded.
 - **State-wise e-NAM filing** — PIB release PRID 2241414 (data as on 28 Feb 2026): integrated mandis, farmers, volume, value, fund release for 27 states/UTs.
-- **Weekly prices** — last-7-day wholesale modal prices for a watchlist of crop–market pairs, pulled daily from Agmarknet's public `market-price/lastweek` endpoint.
+- **Today's prices** — latest all-India daily mandi price snapshot (16k+ rows, 1,700+ markets, 250+ commodities) from data.gov.in's *Current Daily Price of Various Commodities from Various Markets (Mandi)* resource (Agmarknet feed). Also feeds the crop lists for the mandi directory.
+- **Big watchlist** — every crop×market pair seen in the daily snapshot + directory is written to `watchlist_full.json` (~15,000+ pairs). A rotating slice (~60 oldest pairs/run) gets last-7-day prices from Agmarknet's public `market-price/lastweek` endpoint and is cached in `weekly.json`; `scripts/refresh_watchlist.py` can refresh in larger batches from a personal cron.
 - **Tomato research** — AP monthly prices 2021–2026, AP tomato-belt district prices, May→June / May→July storage unit economics and scenario matrix.
 - **Downloads** — daily-generated CSV files and a multi-sheet Excel workbook (`site/downloads/india_mandi_intelligence.xlsx`).
 
@@ -45,8 +46,11 @@ No secrets or API keys are needed — all endpoints are public. `GITHUB_TOKEN` w
 
 ```bash
 pip install -r requirements.txt
-python scripts/update_data.py                     # refreshes site/data + site/downloads
+python scripts/update_data.py                     # refreshes site/data + site/downloads (60 watchlist pairs)
+python scripts/update_data.py --watchlist-limit 0 --watchlist-sleep 0.8   # everything (slow)
 python scripts/update_data.py --export-dir ../mandi_directory   # also copies CSV/XLSX exports
+python scripts/refresh_watchlist.py --limit 300 --sleep 0.6     # personal cron: refresh next 300 oldest pairs
+python scripts/refresh_watchlist.py --limit 0 --min-age-hours 18  # personal cron: full refresh of stale pairs
 python -m http.server 8080 --directory site       # preview http://localhost:8080/
 ```
 
@@ -78,3 +82,5 @@ site/data/                     generated JSON (markets, enam, states, weekly, to
 site/downloads/                generated CSV + XLSX downloads
 requirements.txt               openpyxl
 ```
+
+- **Yard status accounting (31 Dec 2026):** all 4,179 yards covered — 3,596 with reported crops (33 flagged stale/dormant), 583 with no trade record in Agmarknet 2010–2026 marked dormant/closed; AP 220/220 have crops. Data in `seed/market_commodities_history.json`, `seed/market_commodities_resolved.json`, `site/data/market_status.json`.

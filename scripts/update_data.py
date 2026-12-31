@@ -20,6 +20,7 @@ import os
 import re
 import shutil
 import ssl
+import subprocess
 import sys
 import time
 import traceback
@@ -38,6 +39,8 @@ DATA.mkdir(parents=True, exist_ok=True)
 DOWN.mkdir(parents=True, exist_ok=True)
 
 API = "https://api.agmarknet.gov.in/v1"
+DATA_GOV_RESOURCE = "9ef84268-d588-465a-a308-a864a43d0070"
+DATA_GOV_KEY = os.environ.get("DATA_GOV_API_KEY", "579b464db66ec23bdd000001f1b02ad945c54ec24cf63a2b2782e83a")
 HEADERS = {
     "Accept": "application/json, text/plain, */*",
     "Origin": "https://agmarknet.gov.in",
@@ -161,7 +164,7 @@ def fetch_markets():
 def fetch_filters():
     log("Fetching Agmarknet filters / date ranges…")
     f = http_get(f"{API}/daily-price-arrival/filters")
-    out = {"commodities": [], "groups": [], "range": None, "notes": []}
+    out = {"commodities": [], "groups": [], "range": None, "notes": [], "state_data": []}
     if not f or not f.get("data"):
         log("  filters unavailable; continuing without commodity catalogue", ok=False)
         return out
@@ -174,6 +177,7 @@ def fetch_filters():
             "group": groups.get(c.get("cmdt_group_id"), "Other"),
         })
     out["commodities"].sort(key=lambda c: c["name"].lower())
+    out["state_data"] = [{"state_id": s.get("state_id"), "state_name": s.get("state_name")} for s in d.get("state_data", []) if s.get("state_id") != 100000]
     rd = (d.get("range_data") or [{}])[0]
     out["range"] = rd
     out["notes"] = d.get("note_data", [])
@@ -181,44 +185,197 @@ def fetch_filters():
     return out
 
 
-def fetch_weekly():
-    log(f"Fetching last-week prices for {len(WATCHLIST)} watchlist market/crop pairs…")
-    items = []
+def fetch_daily_prices():
+    """Latest all-India daily mandi prices (data.gov.in 'Current Daily Price...' resource)."""
+    log("Fetching latest daily prices + commodity pairs (data.gov.in current-daily resource)…")
+    base = f"https://api.data.gov.in/resource/{DATA_GOV_RESOURCE}"
+    all_rows = []
+    header = None
+    offset = 0
+    seen = set()
+    for page in range(40):
+        url = f"{base}?api-key={DATA_GOV_KEY}&format=csv&limit=1000&offset={offset}"
+        raw = None
+        for att in range(3):
+            try:
+                r = subprocess.run(["curl", "-ksSL", "--max-time", "28", url], capture_output=True, check=False, timeout=35)
+                txt = r.stdout.decode("utf-8", "ignore")
+                if txt.strip() and "State" in txt[:300]:
+                    raw = txt
+                    break
+            except Exception:
+                pass
+            time.sleep(2 + att * 2)
+        if not raw:
+            log(f"  data.gov.in page offset {offset} failed; stopping at {len(all_rows)} rows", ok=False)
+            break
+        rows = list(csv.reader(io.StringIO(raw)))
+        if not rows:
+            break
+        if header is None:
+            header = rows[0]
+            idx = {}
+            for i, h in enumerate(header):
+                for key, sub in (("state", "State"), ("district", "District"), ("market", "Market"), ("commodity", "Commodity"),
+                                 ("variety", "Variety"), ("grade", "Grade"), ("date", "Date"), ("min", "Min"), ("max", "Max"), ("modal", "Modal")):
+                    if sub.lower() in h.lower() and key not in idx:
+                        idx[key] = i
+        data_rows = rows[1:]
+        if not data_rows:
+            break
+        for r in data_rows:
+            if len(r) <= max(idx.values()):
+                continue
+            def g(k):
+                return r[idx[k]].strip() if k in idx else ""
+            def price(k):
+                v = g(k).replace(",", "")
+                try:
+                    return float(v)
+                except Exception:
+                    return None
+            dt = g("date")
+            m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", dt)
+            if m:
+                dt = f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+            key = (g("state"), g("market"), g("commodity"), g("variety"), g("grade"), dt, g("min"), g("max"), g("modal"))
+            if key in seen:
+                continue
+            seen.add(key)
+            all_rows.append([g("state"), g("district"), g("market"), g("commodity"), g("variety"), g("grade"), dt,
+                             price("min"), price("max"), price("modal")])
+        offset += len(data_rows)
+        log(f"  page {page + 1}: +{len(data_rows)} rows (total {len(all_rows)})")
+        if len(data_rows) < 1000:
+            break
+        time.sleep(0.2)
+    dates = sorted({r[6] for r in all_rows if r[6]})
+    log(f"  {len(all_rows)} daily price rows, latest date {dates[-1] if dates else '—'}, {len({(r[0], r[2]) for r in all_rows})} markets, {len({r[3] for r in all_rows})} commodities")
+    return {"updated_at": datetime.now(IST).isoformat(timespec="seconds"), "latest_date": dates[-1] if dates else "", "rows": all_rows}
+
+
+def fetch_weekly_pair(pair):
+    crop, cid, state, sid, market, mid, district = pair
+    params = {"commodityId": cid, "includeExcel": "false", "marketId": mid, "stateId": sid}
+    d = http_get(f"{API}/prices-and-arrivals/market-price/lastweek", params, retries=2)
+    item = {
+        "crop": crop, "crop_id": cid, "state": state, "state_id": sid,
+        "market": market, "market_id": mid, "district": district,
+        "unit": "Rs./Quintal", "dates": [], "rows": [], "ok": False, "note": "",
+        "fetched_at": datetime.now(IST).isoformat(timespec="seconds"),
+    }
+    if not d or not d.get("success"):
+        item["note"] = (d or {}).get("message", "no data")
+        return item
+    cols = [c["key"] for c in d.get("columns", []) if c["key"] not in ("variety", "unitOfPrice")]
+    cols.sort()
+    item["dates"] = cols
+    for row in d.get("data", []):
+        vals = []
+        for dt in cols:
+            v = row.get(dt)
+            if isinstance(v, (int, float)):
+                vals.append(round(float(v), 2))
+            else:
+                vals.append(None)
+        item["rows"].append({"variety": row.get("variety") or market, "values": vals})
+        if row.get("unitOfPrice"):
+            item["unit"] = row["unitOfPrice"]
+    item["ok"] = bool(item["rows"])
+    if not item["ok"]:
+        item["note"] = "no rows"
+    return item
+
+
+def update_watchlist(markets_rows, filters, daily, limit=60, sleep_s=0.55):
+    """Grow a comprehensive crop×market watchlist and refresh a rotating slice of the weekly cache."""
+    # state name -> id from filters
+    sid_by_state = {}
+    for st in (filters.get("state_data") or []):
+        sid_by_state[canon_state(st["state_name"])] = st["state_id"]
+    # market lookup
+    idx = defaultdict(list)
+    by_id = {}
+    for mid, market, district, st in markets_rows:
+        idx[(_norm(st), _norm(market))].append(mid)
+        by_id[mid] = (market, district, st)
+    cid_by_norm = {_norm(c["name"]): (c["id"], c["name"]) for c in filters["commodities"]}
+
+    pairs = {}  # key -> tuple
+
+    def add(crop, cid, st, market, mid, district):
+        st = canon_state(st)
+        sid = sid_by_state.get(st)
+        if not sid or not mid:
+            return
+        pairs[f"{cid}:{mid}"] = (crop, cid, st, sid, market, mid, district)
+
     for crop, cid, state, sid, market, mid, district in WATCHLIST:
-        params = {"commodityId": cid, "includeExcel": "false", "marketId": mid, "stateId": sid}
-        d = http_get(f"{API}/prices-and-arrivals/market-price/lastweek", params)
-        item = {
-            "crop": crop, "crop_id": cid, "state": state, "state_id": sid,
-            "market": market, "market_id": mid, "district": district,
-            "unit": "Rs./Quintal", "dates": [], "rows": [], "ok": False, "note": "",
-        }
-        if not d or not d.get("success"):
-            item["note"] = (d or {}).get("message", "no data")
-            items.append(item)
-            time.sleep(0.6)
+        pairs[f"{cid}:{mid}"] = (crop, cid, state, sid, market, mid, district)
+
+    # from today's daily snapshot: every state-market-commodity pair
+    for r in daily.get("rows", []):
+        st, district, market, comm = r[0], r[1], r[2], r[3]
+        c = cid_by_norm.get(_norm(comm))
+        if not c:
             continue
-        cols = [c["key"] for c in d.get("columns", []) if c["key"] not in ("variety", "unitOfPrice")]
-        cols.sort()
-        item["dates"] = cols
-        for row in d.get("data", []):
-            vals = []
-            for dt in cols:
-                v = row.get(dt)
-                if isinstance(v, (int, float)):
-                    vals.append(round(float(v), 2))
-                else:
-                    vals.append(None)
-            item["rows"].append({"variety": row.get("variety") or market, "values": vals})
-            if row.get("unitOfPrice"):
-                item["unit"] = row["unitOfPrice"]
-        item["ok"] = bool(item["rows"])
-        if not item["ok"]:
-            item["note"] = "no rows"
-        items.append(item)
-        time.sleep(0.8)
-    ok = sum(1 for i in items if i["ok"])
-    log(f"  {ok}/{len(items)} watchlist pairs returned data")
-    return {"updated_at": datetime.now(IST).isoformat(timespec="seconds"), "items": items}
+        mids = idx.get((_norm(canon_state(st)), _norm(market))) or idx.get((_norm(st), _norm(market))) or []
+        for mid in mids[:1]:
+            m, d, cst = by_id[mid]
+            add(c[1], c[0], cst, m, mid, d)
+
+    # existing cache pairs
+    old_weekly = {"items": []}
+    wf = DATA / "weekly.json"
+    if wf.exists():
+        try:
+            old_weekly = json.loads(wf.read_text())
+        except Exception:
+            pass
+    cache = {}
+    for it in old_weekly.get("items", []):
+        if it.get("market_id") and it.get("crop_id"):
+            key = f"{it['crop_id']}:{it['market_id']}"
+            cache[key] = it
+            add(it["crop"], it["crop_id"], it["state"], it["market"], it["market_id"], it.get("district", ""))
+
+    # save full watchlist
+    wl_rows = [list(v) for v in pairs.values()]
+    wl_rows.sort(key=lambda x: (x[2], x[4], x[0]))
+    (DATA / "watchlist_full.json").write_text(json.dumps({
+        "updated_at": datetime.now(IST).isoformat(timespec="seconds"), "count": len(wl_rows),
+        "fields": ["crop", "crop_id", "state", "state_id", "market", "market_id", "district"],
+        "rows": wl_rows,
+    }, ensure_ascii=False, separators=(",", ":")))
+
+    # pick least recently fetched slice
+    def last_fetch(key):
+        it = cache.get(key)
+        return (it or {}).get("fetched_at", "") or ""
+    todo = sorted(pairs.keys(), key=lambda k: (last_fetch(k), k))
+    if limit and limit > 0:
+        todo = todo[:limit]
+    else:
+        todo = todo
+    log(f"Watchlist: {len(pairs)} crop×market pairs total; refreshing {len(todo)} least-recently-updated (cache had {len(cache)})…")
+    ok_n = 0
+    for i, key in enumerate(todo):
+        item = fetch_weekly_pair(pairs[key])
+        cache[key] = item
+        if item.get("ok"):
+            ok_n += 1
+        if sleep_s:
+            time.sleep(sleep_s)
+    # write cache, keep only pairs still in watchlist
+    items = [cache[k] for k in sorted(cache, key=lambda k: (pairs.get(k, ("",))[2] if k in pairs else "", pairs.get(k, ("", "", "", "", ""))[4] if k in pairs else "", k))]
+    wf.write_text(json.dumps({"updated_at": datetime.now(IST).isoformat(timespec="seconds"), "items": items}, ensure_ascii=False))
+    (DATA / "watchlist_full.json").write_text(json.dumps({
+        "updated_at": datetime.now(IST).isoformat(timespec="seconds"), "count": len(wl_rows),
+        "fields": ["crop", "crop_id", "state", "state_id", "market", "market_id", "district"],
+        "rows": wl_rows,
+    }, ensure_ascii=False, separators=(",", ":")))
+    log(f"  watchlist refresh done: {ok_n}/{len(todo)} ok; cache now holds {len(cache)} pairs ({sum(1 for v in cache.values() if v.get('ok'))} with data)")
+    return {"updated_at": datetime.now(IST).isoformat(timespec="seconds"), "items": items}, wl_rows, len(pairs)
 
 
 def fetch_monthly_tomato():
@@ -361,8 +518,18 @@ def _norm(s: str, strip_words: bool = False) -> str:
 
 
 def build_market_crops(markets_rows, enam):
-    """Merge optional Agmarknet MarketwiseAll seed with e-NAM directory commodities (fuzzy match)."""
+    """Merge Agmarknet MarketwiseAll seed + accumulated daily snapshot crops + e-NAM directory commodities."""
     crops = defaultdict(set)
+    daily_acc_file = DATA / "market_commodities_daily.json"
+    if daily_acc_file.exists():
+        try:
+            for mid, cs in json.loads(daily_acc_file.read_text()).items():
+                try:
+                    crops[int(mid)].update(cs)
+                except Exception:
+                    pass
+        except Exception as e:  # noqa: BLE001
+            log(f"  could not read daily commodities accumulator: {e}", ok=False)
     src = SEED / "market_commodities_agmarknet.json"
     if src.exists():
         try:
@@ -375,6 +542,18 @@ def build_market_crops(markets_rows, enam):
             log(f"  Agmarknet commodity map seed: {len(d.get('market_crops') or {})} markets, window {d.get('month_window')}")
         except Exception as e:  # noqa: BLE001
             log(f"  could not read market_commodities seed: {e}", ok=False)
+    hist = SEED / "market_commodities_history.json"
+    if hist.exists():
+        try:
+            d = json.loads(hist.read_text())
+            for mid, cs in (d.get("market_crops") or {}).items():
+                try:
+                    crops[int(mid)].update(cs)
+                except Exception:
+                    pass
+            log(f"  historical daily snapshots seed: {len(d.get('market_crops') or {})} markets, dates {len(d.get('dates_done', []))}")
+        except Exception as e:  # noqa: BLE001
+            log(f"  could not read historical commodities seed: {e}", ok=False)
     by_state = defaultdict(list)
     for mid, market, district, st in markets_rows:
         by_state[st].append((mid, market, district, _norm(market), _norm(market, True)))
@@ -402,11 +581,55 @@ def build_market_crops(markets_rows, enam):
                         part = part.strip()
                         if part:
                             crops[b[0]].add(part)
+    res_file = SEED / "market_commodities_resolved.json"
+    if res_file.exists():
+        try:
+            for mid, rec in json.loads(res_file.read_text()).items():
+                try:
+                    cs = rec.get("crops") or []
+                    if cs:
+                        crops[int(mid)].update(cs)
+                except Exception:
+                    pass
+        except Exception as e:  # noqa: BLE001
+            log(f"  could not read resolved commodities seed: {e}", ok=False)
     log(f"  e-NAM directory matched to {matched}/{len(enam)} Agmarknet markets; total markets with commodities: {len(crops)}")
     return {k: sorted(v) for k, v in crops.items() if v}
 
 
-def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district, market_crops=None):
+def build_market_status(markets_rows, market_crops):
+    """Status for every yard: crop list + last-reported note, or dormant/closed reason."""
+    res_file = SEED / "market_commodities_resolved.json"
+    resolved = {}
+    if res_file.exists():
+        try:
+            resolved = json.loads(res_file.read_text())
+        except Exception:
+            resolved = {}
+    out = {}
+    for mid, market, district, st in markets_rows:
+        rec = resolved.get(str(mid))
+        if mid in market_crops:
+            if rec and rec.get("last_arrival"):
+                la = rec["last_arrival"]
+                stale = la < "2026-01-01"
+                out[str(mid)] = {
+                    "status": "stale" if stale else "reported",
+                    "last_arrival": la,
+                    "note": (f"Stale: last trade reported {la} (dormant)" if stale else f"Last reported trade {la}"),
+                }
+            continue
+        if rec is not None:
+            if rec.get("total", 0) == 0:
+                out[str(mid)] = {"status": "no_record", "last_arrival": "", "note": "No trade record in Agmarknet 2010–2026 (dormant / closed)"}
+            else:
+                out[str(mid)] = {"status": "old_record", "last_arrival": rec.get("last_arrival", ""), "note": f"No recent trade; last on Agmarknet {rec.get('last_arrival') or '—'}"}
+        else:
+            out[str(mid)] = {"status": "unresolved", "last_arrival": "", "note": "No trade report in current Agmarknet feeds (dormant / closed?)"}
+    return out
+
+
+def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district, market_crops=None, daily=None, watchlist_full=None, market_status=None):
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
     from openpyxl.utils import get_column_letter
@@ -462,15 +685,17 @@ def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, toma
         ("ENAM_Mandis_2021", f"{len(enam)} e-NAM mandis parsed from official e-NAM Directory 20 Jul 2021 (PDF; 1,000 listed, 962 parsed) with address, phone, commodity groups & commodities"),
         ("ENAM_State_2026", "State-wise e-NAM integrated mandis, farmers, volume, value, fund release — PIB release PRID 2241414, data as on 28 Feb 2026"),
         ("State_Summary_36", "28 states + 8 UTs: live Agmarknet yard count + e-NAM Feb 2026 filing"),
-        ("Watchlist_Weekly", "Last-7-day wholesale modal prices for watchlist markets — Agmarknet /prices-and-arrivals/market-price/lastweek"),
+        ("Daily_Prices_Latest", "Latest all-India daily mandi prices snapshot (state, district, market, commodity, variety, grade, min/max/modal Rs/quintal) — data.gov.in Current Daily Price resource"),
+        ("Watchlist_Full", "Full crop × market watchlist generated from live daily reports + Agmarknet directory"),
+        ("Watchlist_Weekly", "Cached last-7-day wholesale modal prices for the rotating watchlist — Agmarknet /prices-and-arrivals/market-price/lastweek"),
         ("Tomato_State_Monthly", "Monthly average wholesale modal price of tomato, 29 states/UTs, 2021-01..2026-11 (Rs/quintal) — Agmarknet price-trend API"),
         ("Tomato_AP_District_Monthly", "Andhra Pradesh tomato-belt districts, monthly avg Rs/quintal — Agmarknet price-trend Districtwise"),
         ("Unit_Econ_May_Jul", "Per-MT unit economics, buy early May, 10-week chilled hold, sell mid-July (AP averages)"),
         ("Unit_Econ_May_Jun", "Per-MT unit economics, buy early May, 6-week hold, sell mid-June (AP averages)"),
         ("Unit_Econ_Scenarios", "May→July storage-cost scenarios: base Rs2,000/MT/mo, local Rs1,300, cheap Rs500, with pre-cooling sensitivity"),
         ("", ""),
-        ("Caveats", "Agmarknet covers reporting yards only (state AMCs regulate more). e-NAM directory is a 2021 snapshot. Prices are monthly averages unless noted; tomato is volatile and 2026 data ends Nov 2026."),
-        ("Sources", "api.agmarknet.gov.in/v1 · agmarknet.gov.in · enam.gov.in · pib.gov.in (PRID 2241414; NoteId 158169)"),
+        ("Caveats", "Agmarknet covers reporting yards only (state AMCs regulate more). e-NAM directory is a 2021 snapshot. Prices are monthly averages unless noted; daily prices are the latest single-day snapshot from data.gov.in. Tomato is volatile and 2026 data ends Nov 2026."),
+        ("Sources", "api.agmarknet.gov.in/v1 · agmarknet.gov.in · api.data.gov.in (Current Daily Price resource) · enam.gov.in · pib.gov.in (PRID 2241414; NoteId 158169)"),
     ]
     for r in readme:
         ws.append(list(r))
@@ -482,10 +707,15 @@ def build_workbook(path: Path, markets_rows, enam, states, filters, weekly, toma
     for row in ws.iter_rows(min_row=1, max_row=ws.max_row, min_col=2, max_col=2):
         row[0].alignment = Alignment(wrap_text=True, vertical="top")
 
-    # Agmarknet markets (with commodities sold)
+    # Agmarknet markets (with commodities sold / status)
     mc = market_crops or {}
-    add("Agmarknet_Markets", ["market_id", "state_ut", "district", "market", "commodities_reported"],
-        [[r[0], r[3], r[2], r[1], "; ".join(mc.get(r[0], []))] for r in markets_rows], width_max=60)
+    ms = market_status or {}
+    add("Agmarknet_Markets", ["market_id", "state_ut", "district", "market", "commodities_reported", "status_note"],
+        [[r[0], r[3], r[2], r[1], "; ".join(mc.get(r[0], [])), (ms.get(str(r[0])) or {}).get("note", "")] for r in markets_rows], width_max=60)
+    if daily and daily.get("rows"):
+        add("Daily_Prices_Latest", ["state_ut", "district", "market", "commodity", "variety", "grade", "date", "min_rs_per_q", "max_rs_per_q", "modal_rs_per_q"], daily["rows"], width_max=34)
+    if watchlist_full:
+        add("Watchlist_Full", ["crop", "commodity_id", "state_ut", "state_id", "market", "market_id", "district"], watchlist_full, width_max=36)
     # e-NAM mandis
     add("ENAM_Mandis_2021", ["state_ut", "district", "mandi", "address", "contact", "commodities", "commodity_groups"],
         [[m["state"], m["district"], m["mandi"], m["address"], m["contact"], "; ".join(m["commodities"]), m["groups"]] for m in enam], width_max=55)
@@ -526,15 +756,63 @@ def main():
     if "--export-dir" in sys.argv:
         export_dir = Path(sys.argv[sys.argv.index("--export-dir") + 1])
         export_dir.mkdir(parents=True, exist_ok=True)
+    watch_limit = 60
+    if "--watchlist-limit" in sys.argv:
+        watch_limit = int(sys.argv[sys.argv.index("--watchlist-limit") + 1])
+    watch_sleep = 0.55
+    if "--watchlist-sleep" in sys.argv:
+        watch_sleep = float(sys.argv[sys.argv.index("--watchlist-sleep") + 1])
 
     started = datetime.now(IST)
     markets_rows = fetch_markets()
     filters = fetch_filters()
-    weekly = fetch_weekly()
+    if "--skip-daily-fetch" in sys.argv and (DATA / "daily_prices.json").exists():
+        _dp = json.loads((DATA / "daily_prices.json").read_text())
+        daily = {"updated_at": _dp.get("updated_at"), "latest_date": _dp.get("latest_date"), "rows": _dp.get("rows", [])}
+        log(f"Reusing existing daily_prices.json: {len(daily['rows'])} rows ({daily.get('latest_date')})")
+    else:
+        daily = fetch_daily_prices()
+
+    # ---- accumulate market -> commodities from the daily snapshot (grows every run) ----
+    acc_file = DATA / "market_commodities_daily.json"
+    acc = {}
+    if acc_file.exists():
+        try:
+            acc = json.loads(acc_file.read_text())
+        except Exception:
+            acc = {}
+    midx = defaultdict(list)
+    for mid, market, district, st in markets_rows:
+        midx[(_norm(st), _norm(market))].append(mid)
+    cid_by_norm = {_norm(c["name"]): c["id"] for c in filters["commodities"]}
+    added = 0
+    daily_matched = 0
+    for r in daily.get("rows", []):
+        st, district, market, comm = r[0], r[1], r[2], r[3]
+        c = cid_by_norm.get(_norm(comm))
+        if not c:
+            continue
+        mids = midx.get((_norm(canon_state(st)), _norm(market))) or midx.get((_norm(st), _norm(market))) or []
+        if not mids:
+            continue
+        daily_matched += 1
+        for mid in mids[:1]:
+            lst = acc.setdefault(str(mid), [])
+            if comm not in lst:
+                lst.append(comm)
+                added += 1
+    acc = {k: sorted(v) for k, v in sorted(acc.items(), key=lambda kv: int(kv[0]))}
+    acc_file.write_text(json.dumps(acc, ensure_ascii=False, separators=(",", ":")))
+    log(f"  daily snapshot matched {daily_matched}/{len(daily.get('rows', []))} rows to Agmarknet markets; +{added} new market-crop pairs; accumulated markets {len(acc)}")
+
+    # ---- weekly watchlist cache (rotating slice) ----
+    weekly, watchlist_rows, watchlist_total = update_watchlist(markets_rows, filters, daily, limit=watch_limit, sleep_s=watch_sleep)
+
     tomato_state, tomato_district = fetch_monthly_tomato()
     states = build_states(markets_rows)
     enam = build_enam()
     market_crops = build_market_crops(markets_rows, enam)
+    market_status = build_market_status(markets_rows, market_crops)
 
     # ---- JSON for site ----
     (DATA / "markets.json").write_text(json.dumps({
@@ -543,17 +821,26 @@ def main():
     }, ensure_ascii=False, separators=(",", ":")))
     (DATA / "enam.json").write_text(json.dumps(enam, ensure_ascii=False, separators=(",", ":")))
     (DATA / "market_commodities.json").write_text(json.dumps({str(k): v for k, v in market_crops.items()}, ensure_ascii=False, separators=(",", ":")))
+    (DATA / "market_status.json").write_text(json.dumps(market_status, ensure_ascii=False, separators=(",", ":")))
     (DATA / "states.json").write_text(json.dumps(states, ensure_ascii=False))
     (DATA / "commodities.json").write_text(json.dumps(filters["commodities"], ensure_ascii=False, separators=(",", ":")))
     (DATA / "weekly.json").write_text(json.dumps(weekly, ensure_ascii=False))
+    (DATA / "daily_prices.json").write_text(json.dumps({
+        "updated_at": daily.get("updated_at"), "latest_date": daily.get("latest_date"),
+        "fields": ["state", "district", "market", "commodity", "variety", "grade", "date", "min", "max", "modal"],
+        "rows": daily.get("rows", []),
+    }, ensure_ascii=False, separators=(",", ":")))
     (DATA / "tomato.json").write_text(json.dumps({
         "state_monthly": tomato_state,
         "ap_districts": tomato_district,
     }, ensure_ascii=False))
 
     # ---- CSV downloads ----
-    write_csv(DOWN / "agmarknet_markets.csv", ["market_id", "state_ut", "district", "market", "commodities_reported"],
-              [[r[0], r[3], r[2], r[1], "; ".join(market_crops.get(r[0], []))] for r in markets_rows])
+    write_csv(DOWN / "agmarknet_markets.csv", ["market_id", "state_ut", "district", "market", "commodities_reported", "status_note"],
+              [[r[0], r[3], r[2], r[1], "; ".join(market_crops.get(r[0], [])), (market_status.get(str(r[0])) or {}).get("note", "")] for r in markets_rows])
+    write_csv(DOWN / "daily_prices_latest.csv", ["state_ut", "district", "market", "commodity", "variety", "grade", "date", "min_rs_per_q", "max_rs_per_q", "modal_rs_per_q"],
+              daily.get("rows", []))
+    write_csv(DOWN / "watchlist_full.csv", ["crop", "commodity_id", "state_ut", "state_id", "market", "market_id", "district"], watchlist_rows)
     write_csv(DOWN / "enam_mandis.csv", ["state_ut", "district", "mandi", "address", "contact", "commodities", "commodity_groups"],
               [[m["state"], m["district"], m["mandi"], m["address"], m["contact"], "; ".join(m["commodities"]), m["groups"]] for m in enam])
     shutil.copy(SEED / "enam_statewise_pib_feb2026.csv", DOWN / "enam_statewise_pib_feb2026.csv")
@@ -567,25 +854,33 @@ def main():
               [[d, int(mm[:4]), int(mm[5:]), tomato_district[d][mm]] for d in sorted(tomato_district) for mm in sorted(tomato_district[d])])
     for fn in ["unit_economics_may_to_july_AP.csv", "unit_economics_may_to_june_AP.csv", "unit_economics_scenarios_AP.csv"]:
         shutil.copy(SEED / fn, DOWN / fn)
-    # weekly long CSV
-    wl_header = ["crop", "state", "market", "variety", "unit", "latest_date", "latest_price"] + (["d_" + d for d in max((i.get("dates", []) for i in weekly.get("items", [])), key=len)] if weekly.get("items") else [])
+    # weekly long CSV (cached items only)
+    cached = weekly.get("items", [])
+    max_dates = max((i.get("dates", []) for i in cached), key=len) if cached else []
+    wl_header = ["crop", "state", "market", "variety", "unit", "latest_date", "latest_price", "fetched_at"] + (["d_" + d for d in max_dates])
     wl_csv = []
-    for it in weekly.get("items", []):
-        for row in it.get("rows", []):
+    for it in cached:
+        if not it.get("rows"):
+            continue
+        for row in it["rows"]:
             last_val = next((v for v in reversed(row["values"]) if v is not None), None)
-            wl_csv.append([it["crop"], it["state"], it["market"], row["variety"], it["unit"], it["dates"][-1] if it["dates"] else "", last_val] + row["values"])
+            wl_csv.append([it["crop"], it["state"], it["market"], row["variety"], it["unit"], it["dates"][-1] if it["dates"] else "", last_val, it.get("fetched_at", "")] + row["values"])
     write_csv(DOWN / "watchlist_weekly_prices.csv", wl_header, wl_csv)
 
     # ---- XLSX ----
     log("Building Excel workbook…")
     xlsx_path = DOWN / "india_mandi_intelligence.xlsx"
-    build_workbook(xlsx_path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district, market_crops)
+    build_workbook(xlsx_path, markets_rows, enam, states, filters, weekly, tomato_state, tomato_district, market_crops,
+                   daily=daily, watchlist_full=watchlist_rows, market_status=market_status)
     log(f"  workbook saved ({xlsx_path.stat().st_size / 1024:.0f} KB)")
 
     # ---- downloads manifest + meta ----
     downloads = [
         ("india_mandi_intelligence.xlsx", "Excel workbook — all sheets"),
         ("agmarknet_markets.csv", "All Agmarknet reporting market yards + commodities reported"),
+        ("daily_prices_latest.csv", "Latest all-India daily mandi prices snapshot (state, district, market, commodity, min/max/modal)"),
+        ("watchlist_full.csv", "Full crop × market watchlist (from daily reports + directory)"),
+        ("watchlist_weekly_prices.csv", "Cached last-7-day prices for the rotating watchlist"),
         ("enam_mandis.csv", "e-NAM directory 2021 (962 mandis: address, phone, commodities)"),
         ("enam_statewise_pib_feb2026.csv", "State-wise e-NAM integration — PIB Feb 2026"),
         ("state_summary_36.csv", "28 states + 8 UTs summary (Agmarknet live + e-NAM Feb 2026)"),
@@ -594,9 +889,10 @@ def main():
         ("unit_economics_may_to_july_AP.csv", "May→mid-July 10-week tomato storage unit economics"),
         ("unit_economics_may_to_june_AP.csv", "May→mid-June tomato storage unit economics"),
         ("unit_economics_scenarios_AP.csv", "Storage-cost scenario matrix"),
-        ("watchlist_weekly_prices.csv", "Last-7-day prices for watchlist markets"),
     ]
     now_ist = datetime.now(IST)
+    wtot = watchlist_total or len(watchlist_rows)
+    wok = sum(1 for i in weekly.get("items", []) if i.get("ok"))
     meta = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "generated_at_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
@@ -606,18 +902,24 @@ def main():
         "agmarknet_price_range": (filters.get("range") or {}).get("price", {}),
         "enam_directory_records": len(enam),
         "markets_with_commodities": len(market_crops),
+        "markets_without_commodities": len(markets_rows) - len(market_crops),
+        "daily_price_rows": len(daily.get("rows", [])),
+        "daily_price_date": daily.get("latest_date", ""),
+        "daily_markets": len({(r[0], r[2]) for r in daily.get("rows", [])}),
         "enam_mandis_feb2026": 1656,
         "enam_states_ut_feb2026": 27,
         "enam_farmers": 18001876,
         "enam_traders": 272000,
         "enam_fpos": 4724,
-        "watchlist_pairs": len(weekly.get("items", [])),
-        "watchlist_ok": sum(1 for i in weekly.get("items", []) if i.get("ok")),
+        "watchlist_pairs": wtot,
+        "watchlist_cached": len(weekly.get("items", [])),
+        "watchlist_ok": wok,
         "tomato_last_month": all_months[-1] if all_months else "",
         "tomato_months": len(all_months),
         "downloads": [{"file": f, "label": l, "size": (DOWN / f).stat().st_size if (DOWN / f).exists() else 0} for f, l in downloads],
         "sources": [
-            {"name": "Agmarknet 2.0 (DMI, DA&FW)", "url": "https://agmarknet.gov.in/", "note": "market directory, daily/weekly prices, monthly trends — public API"},
+            {"name": "Agmarknet 2.0 (DMI, DA&FW)", "url": "https://agmarknet.gov.in/", "note": "market directory, weekly last-7-day prices, monthly trends — public API"},
+            {"name": "data.gov.in — Current Daily Price of Various Commodities (Mandi)", "url": "https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi", "note": "latest all-India daily market prices snapshot (Agmarknet data feed)"},
             {"name": "e-NAM portal (SFAC, DA&FW)", "url": "https://enam.gov.in/web/", "note": "online trading platform; directory 2021 PDF snapshot bundled in seed/"},
             {"name": "PIB — e-NAM state-wise (PRID 2241414)", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2241414", "note": "state-wise integrated mandis / farmers / volume / value, data as on 28 Feb 2026"},
             {"name": "PIB explainer — e-NAM (13 Apr 2026)", "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158169&ModuleId=3&lang=2", "note": "1,656 mandis, 23 states + 4 UTs, 1.80 cr farmers"},
@@ -628,20 +930,20 @@ def main():
     (DATA / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
 
     if export_dir:
-        for f in ["agmarknet_markets.csv", "enam_mandis.csv", "enam_statewise_pib_feb2026.csv", "state_summary_36.csv",
+        for f in ["agmarknet_markets.csv", "daily_prices_latest.csv", "watchlist_full.csv", "daily_prices_latest.csv",
+                  "enam_mandis.csv", "enam_statewise_pib_feb2026.csv", "state_summary_36.csv",
                   "tomato_state_monthly_long.csv", "tomato_ap_district_monthly_long.csv",
                   "unit_economics_may_to_july_AP.csv", "unit_economics_may_to_june_AP.csv",
                   "unit_economics_scenarios_AP.csv", "watchlist_weekly_prices.csv", "india_mandi_intelligence.xlsx"]:
-            shutil.copy(DOWN / f, export_dir / f)
-        # wide pivot CSVs for the research folder
+            if (DOWN / f).exists():
+                shutil.copy(DOWN / f, export_dir / f)
         write_csv(export_dir / "tomato_state_monthly_pivot.csv", ["state"] + all_months,
                   [[st] + [tomato_state[st].get(mm, "") for mm in all_months] for st in sorted(tomato_state)])
         write_csv(export_dir / "tomato_ap_district_monthly_pivot.csv", ["district"] + all_months,
                   [[d] + [tomato_district[d].get(mm, "") for mm in all_months] for d in sorted(tomato_district)])
 
-    log(f"Done in {meta['duration_s']}s — {len(markets_rows)} yards, {len(enam)} e-NAM records, {meta['watchlist_ok']}/{meta['watchlist_pairs']} weekly watchlist ok")
-    print(json.dumps({"ok": True, "generated_at": meta["generated_at_ist"], "markets": len(markets_rows), "enam": len(enam)}, ensure_ascii=False))
-
+    log(f"Done in {meta['duration_s']}s — {len(markets_rows)} yards, {len(enam)} e-NAM records, commodities on {len(market_crops)} yards, watchlist {wok} cached ok / {wtot} pairs, daily rows {meta['daily_price_rows']}")
+    print(json.dumps({"ok": True, "generated_at": meta["generated_at_ist"], "markets": len(markets_rows), "enam": len(enam), "daily_rows": meta["daily_price_rows"], "watchlist_pairs": wtot, "watchlist_cached": meta["watchlist_cached"]}, ensure_ascii=False))
 
 if __name__ == "__main__":
     try:

@@ -1,25 +1,28 @@
-crop,state,market,variety,unit,latest_date,latest_price,d_2026-12-23,d_2026-12-24,d_2026-12-25,d_2026-12-26,d_2026-12-27,d_2026-12-28,d_2026-12-29
-Tomato,Andhra Pradesh,Madanapalli APMC,Madanapalli APMC - Local,Rs./Quintal,2026-12-29,1100.0,1400.0,1300.0,1300.0,1200.0,1200.0,1300.0,1100.0
-Tomato,Andhra Pradesh,Palamaner APMC,Palamaner APMC - Tomato,Rs./Quintal,2026-12-29,1100.0,1300.0,1300.0,1300.0,1100.0,1100.0,1100.0,1100.0
-Tomato,Andhra Pradesh,Kalikiri APMC,Kalikiri APMC - Hybrid,Rs./Quintal,2026-12-29,1100.0,1100.0,1100.0,1100.0,,1100.0,1100.0,1100.0
-Tomato,Karnataka,Kolar APMC,Kolar APMC - Tomato,Rs./Quintal,2026-12-29,660.0,660.0,660.0,660.0,730.0,730.0,660.0,660.0
-Tomato,Maharashtra,Junnar(Narayangaon),Junnar(Narayangaon)  - Local,Rs./Quintal,2026-12-29,1500.0,1500.0,1500.0,1500.0,1500.0,1500.0,1500.0,1500.0
-Tomato,Delhi,APMC Azadpur,APMC Azadpur - Tomato,Rs./Quintal,2026-12-29,1750.0,1879.0,1879.0,1879.0,1879.0,,1750.0,1750.0
-Onion,Maharashtra,APMC Pimpalgaon Baswant,APMC Pimpalgaon Baswant  - Pole,Rs./Quintal,2026-12-29,1870.0,1525.0,1550.0,1650.0,1600.0,,,1870.0
-Onion,Maharashtra,APMC Lasalgaon,APMC Lasalgaon  - Red,Rs./Quintal,2026-12-29,1850.0,1700.0,1551.0,1650.0,,,1870.0,1850.0
-Dry Chillies,Andhra Pradesh,Guntur APMC,Guntur APMC - Red,Rs./Quintal,2026-12-29,27500.0,27000.0,27000.0,,,,27000.0,27500.0
-Dry Chillies,Andhra Pradesh,Guntur APMC,Guntur APMC - White,Rs./Quintal,2026-12-29,15000.0,15000.0,15000.0,,,,15000.0,15000.0
-Dry Chillies,Andhra Pradesh,Guntur APMC,Guntur APMC - Red New,Rs./Quintal,2026-12-29,22500.0,22000.0,22000.0,,,,22000.0,22500.0
-Dry Chillies,Andhra Pradesh,Guntur APMC,Guntur APMC - Red Top,Rs./Quintal,2026-12-29,22000.0,22000.0,22000.0,,,,22000.0,22000.0
-Dry Chillies,Andhra Pradesh,Guntur APMC,Guntur APMC - Guntur,Rs./Quintal,2026-12-29,27000.0,27000.0,27000.0,,,,27000.0,27000.0
-Turmeric,Telangana,Nizamabad APMC,Nizamabad APMC - Bulb,Rs./Quintal,2026-12-29,14500.0,16600.0,8611.0,,,,,14500.0
-Turmeric,Telangana,Nizamabad APMC,Nizamabad APMC - Finger,Rs./Quintal,2026-12-29,17200.0,17000.0,16098.0,,,,17685.0,17200.0
-Paddy(Common),Punjab,Khanna APMC,Unknown,NR,2026-12-29,,,,,,,,
-Paddy(Common),Telangana,Warangal APMC,Unknown,NR,2026-12-29,,,,,,,,
-Wheat,Punjab,Khanna APMC,Unknown,NR,2026-12-29,,,,,,,,
-Cotton,Andhra Pradesh,Adoni APMC,Adoni APMC - Bramha,Rs./Quintal,2026-12-29,9300.0,9369.0,9350.03,,9350.0,,9460.0,9300.0
-Soyabean,Madhya Pradesh,Indore APMC,Indore APMC - Soyabeen,Rs./Quintal,2026-12-29,7245.0,7290.35,7400.0,7274.86,7365.0,,7380.0,7245.0
-Soyabean,Madhya Pradesh,Indore APMC,Indore APMC - Yellow,Rs./Quintal,2026-12-29,5500.0,7155.0,7375.0,7200.0,5500.0,,,
-Potato,Delhi,APMC Azadpur,APMC Azadpur - Potato,Rs./Quintal,2026-12-29,700.0,963.0,700.0,700.0,700.0,,700.0,700.0
-Bengal Gram(Gram)(Whole),Madhya Pradesh,Indore APMC,Indore APMC - Chana Kabuli,Rs./Quintal,2026-12-29,5915.0,6001.62,,,7070.0,,,5915.0
-Bengal Gram(Gram)(Whole),Madhya Pradesh,Indore APMC,Indore APMC - Gram,Rs./Quintal,2026-12-29,8471.0,8265.0,8460.0,8354.0,7360.0,,7530.0,8471.0
+crop,state,market,variety,unit,latest_date,latest_price,fetched_at,d_2026-12-23,d_2026-12-24,d_2026-12-25,d_2026-12-26,d_2026-12-27,d_2026-12-28,d_2026-12-29
+Castor Seed,Gujarat,Anjar APMC,Anjar APMC - Castor seed,Rs./Quintal,2026-12-29,7600.0,2026-12-31T13:39:49+05:30,7550.0,7580.0,7450.0,,,7550.0,7600.0
+Castor Seed,Gujarat,Botad APMC,Botad APMC - Other,Rs./Quintal,2026-12-28,7350.0,2026-12-30T22:02:12+05:30,7400.0,7025.0,7410.0,7425.0,7425.0,,7350.0
+Castor Seed,Gujarat,Dehgam APMC,Dehgam APMC - Other,Rs./Quintal,2026-12-28,7490.0,2026-12-30T22:02:11+05:30,7457.0,7507.0,7477.0,7527.0,7590.0,,7490.0
+Castor Seed,Gujarat,Dhoraji APMC,Dhoraji APMC - Castor seed,Rs./Quintal,2026-12-28,7155.0,2026-12-30T22:02:21+05:30,7055.0,7255.0,7255.0,7280.0,6930.0,,7155.0
+Castor Seed,Gujarat,Harij APMC,Harij APMC - Other,Rs./Quintal,2026-12-28,7750.0,2026-12-30T22:02:14+05:30,,,7580.0,7570.0,7625.0,,7750.0
+Castor Seed,Gujarat,Kadi APMC,Kadi APMC - Caster,Rs./Quintal,2026-12-28,7425.0,2026-12-30T22:02:22+05:30,7450.0,,7450.0,7450.0,7450.0,,7425.0
+Castor Seed,Gujarat,Mansa APMC,Mansa APMC - Castor seed,Rs./Quintal,2026-12-28,7700.0,2026-12-30T22:02:20+05:30,7575.0,7600.0,7700.0,,7700.0,,7700.0
+Castor Seed,Gujarat,Rapar APMC,Rapar APMC - Castor seed,Rs./Quintal,2026-12-29,7500.0,2026-12-31T13:56:16+05:30,7310.0,,7455.0,7460.0,,7375.0,7500.0
+Castor Seed,Gujarat,Vijapur APMC,Vijapur APMC - Other,Rs./Quintal,2026-12-28,7600.0,2026-12-30T22:02:16+05:30,,,,,7450.0,,7600.0
+Foxtail Millet(Navane),Karnataka,Ballari APMC,Ballari APMC - Navane Hybrid,Rs./Quintal,2026-12-28,4903.0,2026-12-30T22:00:03+05:30,4854.0,4787.0,4810.0,,,,4903.0
+Foxtail Millet(Navane),Karnataka,Gadag APMC,Gadag APMC - Other,Rs./Quintal,2026-12-28,3869.0,2026-12-30T22:00:06+05:30,3869.0,,,,,,
+Foxtail Millet(Navane),Karnataka,H.B. Halli APMC,Unknown,NR,2026-12-28,,2026-12-30T22:00:04+05:30,,,,,,,
+Kodo Millet(Varagu),Madhya Pradesh,Baikunthpur APMC,Baikunthpur APMC - Kondo,Rs./Quintal,2026-12-28,2550.0,2026-12-30T21:59:42+05:30,2487.4,2495.44,2541.54,2541.05,2440.0,2435.0,2550.0
+Kodo Millet(Varagu),Madhya Pradesh,Dindori APMC,Dindori APMC - Kondo,Rs./Quintal,2026-12-28,2660.0,2026-12-30T21:59:40+05:30,2500.0,2500.0,2500.0,2600.0,,,2660.0
+Kodo Millet(Varagu),Madhya Pradesh,Katni APMC,Katni APMC - Kondo,Rs./Quintal,2026-12-28,2600.0,2026-12-30T21:59:46+05:30,2651.0,2236.39,2209.42,2700.0,2487.95,,2600.0
+Kodo Millet(Varagu),Madhya Pradesh,Mohgaon APMC,Mohgaon APMC - Kondo,Rs./Quintal,2026-12-28,2630.0,2026-12-30T21:59:56+05:30,,,,,,2630.0,2630.0
+Kodo Millet(Varagu),Madhya Pradesh,Nagod APMC,Nagod APMC - Kondo,Rs./Quintal,2026-12-28,2590.0,2026-12-30T21:59:50+05:30,2500.0,2600.0,2600.0,,,,2590.0
+Kodo Millet(Varagu),Madhya Pradesh,Paraswada APMC,Paraswada APMC - Kondo,Rs./Quintal,2026-12-28,2700.0,2026-12-30T21:59:58+05:30,2700.0,,2700.0,,,,
+Kodo Millet(Varagu),Madhya Pradesh,Rewa APMC,Rewa APMC - Kondo,Rs./Quintal,2026-12-28,2612.34,2026-12-30T21:59:59+05:30,2653.96,2650.0,2578.16,,2620.0,2625.0,2612.34
+Kodo Millet(Varagu),Madhya Pradesh,Satna APMC,Satna APMC - Kondo,Rs./Quintal,2026-12-28,2000.0,2026-12-30T21:59:48+05:30,,2500.0,,,2500.0,2500.0,2000.0
+Kodo Millet(Varagu),Madhya Pradesh,Shahdol APMC,Shahdol APMC - Kondo,Rs./Quintal,2026-12-28,2500.0,2026-12-30T22:00:01+05:30,2500.0,,2700.0,,2500.0,,
+Kodo Millet(Varagu),Madhya Pradesh,Shahpura Niwas APMC,Shahpura Niwas APMC - Kondo,Rs./Quintal,2026-12-28,2575.0,2026-12-30T21:59:54+05:30,2449.94,,2482.0,2515.0,2427.83,2455.0,2575.0
+Kodo Millet(Varagu),Madhya Pradesh,Singroli APMC,Singroli APMC - Kondo,Rs./Quintal,2026-12-28,2300.0,2026-12-30T21:59:52+05:30,,,2400.0,2300.0,,,
+Same/Savi,Madhya Pradesh,Singroli APMC,Singroli APMC - Saanva/Sama,Rs./Quintal,2026-12-28,4500.0,2026-12-30T22:02:09+05:30,4757.0,,,3600.0,,,4500.0
+Kodo Millet(Varagu),Madhya Pradesh,Umariya APMC,Umariya APMC - Kondo,Rs./Quintal,2026-12-28,2650.0,2026-12-30T21:59:44+05:30,2452.01,2465.88,,2636.0,2650.0,2650.0,2650.0
+Castor Seed,Rajasthan,Sumerpur APMC,Unknown,NR,2026-12-28,,2026-12-30T22:02:18+05:30,,,,,,,
+Castor Seed,Telangana,Devarakadra APMC,Unknown,NR,2026-12-28,,2026-12-30T22:02:18+05:30,,,,,,,

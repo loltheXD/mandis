@@ -37,8 +37,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Refresh mandi data (Agmarknet API + seeds → JSON/CSV/XLSX)
-        run: python scripts/update_data.py
+      - name: Refresh mandi data (Agmarknet API + data.gov.in + seeds → JSON/CSV/XLSX)
+        run: python scripts/update_data.py --watchlist-limit 60
 
       - name: Commit refreshed data
         continue-on-error: true
