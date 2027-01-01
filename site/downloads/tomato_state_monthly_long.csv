@@ -25,6 +25,7 @@ Andaman and Nicobar,2026,5,5904.76
 Andaman and Nicobar,2026,9,5083.84
 Andaman and Nicobar,2026,10,7061.9
 Andaman and Nicobar,2026,11,8352.94
+Andaman and Nicobar,2026,12,8829.27
 Andhra Pradesh,2021,1,935.35
 Andhra Pradesh,2021,2,1173.2
 Andhra Pradesh,2021,3,730.87
@@ -96,6 +97,7 @@ Andhra Pradesh,2026,8,1387.35
 Andhra Pradesh,2026,9,1740.69
 Andhra Pradesh,2026,10,2228.57
 Andhra Pradesh,2026,11,2061.42
+Andhra Pradesh,2026,12,1268.22
 Arunachal Pradesh,2026,6,6000.0
 Assam,2022,1,1034.87
 Assam,2022,2,1183.27
@@ -131,6 +133,7 @@ Assam,2026,8,3057.24
 Assam,2026,9,3449.79
 Assam,2026,10,3201.14
 Assam,2026,11,2839.11
+Assam,2026,12,2433.89
 Bihar,2021,12,2600.0
 Bihar,2022,1,1573.11
 Bihar,2022,2,1217.45
@@ -157,6 +160,7 @@ Bihar,2026,8,3106.91
 Bihar,2026,9,2929.77
 Bihar,2026,10,3040.53
 Bihar,2026,11,2596.87
+Bihar,2026,12,2484.99
 Chandigarh,2022,1,1207.82
 Chandigarh,2022,2,1361.18
 Chandigarh,2022,3,1088.62
@@ -216,6 +220,7 @@ Chandigarh,2026,8,1385.27
 Chandigarh,2026,9,1932.02
 Chandigarh,2026,10,1805.29
 Chandigarh,2026,11,1680.65
+Chandigarh,2026,12,1161.23
 Chattisgarh,2021,1,518.74
 Chattisgarh,2021,2,684.68
 Chattisgarh,2021,3,462.4
@@ -287,6 +292,7 @@ Chattisgarh,2026,8,1508.71
 Chattisgarh,2026,9,1626.13
 Chattisgarh,2026,10,1919.24
 Chattisgarh,2026,11,1876.95
+Chattisgarh,2026,12,1237.63
 Gujarat,2021,1,964.61
 Gujarat,2021,2,798.06
 Gujarat,2021,3,721.11
@@ -358,6 +364,7 @@ Gujarat,2026,8,1909.71
 Gujarat,2026,9,1889.8
 Gujarat,2026,10,1529.15
 Gujarat,2026,11,1473.74
+Gujarat,2026,12,1278.09
 Haryana,2021,1,1020.57
 Haryana,2021,2,870.05
 Haryana,2021,3,782.49
@@ -429,6 +436,7 @@ Haryana,2026,8,1991.03
 Haryana,2026,9,2107.9
 Haryana,2026,10,2056.41
 Haryana,2026,11,1891.97
+Haryana,2026,12,1536.31
 Himachal Pradesh,2021,1,2019.99
 Himachal Pradesh,2021,2,1977.08
 Himachal Pradesh,2021,3,1787.47
@@ -500,6 +508,7 @@ Himachal Pradesh,2026,8,1736.56
 Himachal Pradesh,2026,9,2506.89
 Himachal Pradesh,2026,10,2426.14
 Himachal Pradesh,2026,11,2233.35
+Himachal Pradesh,2026,12,2211.63
 Jammu and Kashmir,2021,1,2037.97
 Jammu and Kashmir,2021,2,2193.32
 Jammu and Kashmir,2021,3,1636.63
@@ -571,6 +580,7 @@ Jammu and Kashmir,2026,8,2807.59
 Jammu and Kashmir,2026,9,2725.78
 Jammu and Kashmir,2026,10,2575.46
 Jammu and Kashmir,2026,11,2156.4
+Jammu and Kashmir,2026,12,2045.67
 Jharkhand,2021,1,1324.97
 Jharkhand,2021,2,989.52
 Jharkhand,2021,3,753.56
@@ -658,6 +668,7 @@ Karnataka,2026,8,1008.97
 Karnataka,2026,9,1136.34
 Karnataka,2026,10,1284.77
 Karnataka,2026,11,1287.52
+Karnataka,2026,12,999.44
 Keralam,2021,1,1897.45
 Keralam,2021,2,2380.88
 Keralam,2021,3,2133.83
@@ -729,6 +740,7 @@ Keralam,2026,8,3733.42
 Keralam,2026,9,3867.5
 Keralam,2026,10,3414.53
 Keralam,2026,11,3751.05
+Keralam,2026,12,3226.47
 Madhya Pradesh,2021,1,936.74
 Madhya Pradesh,2021,2,870.94
 Madhya Pradesh,2021,3,632.11
@@ -800,6 +812,7 @@ Madhya Pradesh,2026,8,1338.35
 Madhya Pradesh,2026,9,1269.88
 Madhya Pradesh,2026,10,1185.53
 Madhya Pradesh,2026,11,1090.2
+Madhya Pradesh,2026,12,934.24
 Maharashtra,2021,1,752.87
 Maharashtra,2021,2,972.19
 Maharashtra,2021,3,958.6
@@ -871,6 +884,7 @@ Maharashtra,2026,8,1479.13
 Maharashtra,2026,9,1605.52
 Maharashtra,2026,10,1110.91
 Maharashtra,2026,11,984.66
+Maharashtra,2026,12,974.15
 Meghalaya,2021,1,2500.0
 Meghalaya,2021,2,1500.0
 Meghalaya,2021,3,1708.33
@@ -942,6 +956,7 @@ Meghalaya,2026,8,2139.65
 Meghalaya,2026,9,3159.83
 Meghalaya,2026,10,2601.74
 Meghalaya,2026,11,1793.54
+Meghalaya,2026,12,2056.16
 Mizoram,2026,6,1000.0
 NCT of Delhi,2021,1,1138.52
 NCT of Delhi,2021,2,998.5
@@ -1014,6 +1029,7 @@ NCT of Delhi,2026,8,2305.29
 NCT of Delhi,2026,9,2378.23
 NCT of Delhi,2026,10,2227.78
 NCT of Delhi,2026,11,2102.83
+NCT of Delhi,2026,12,1844.4
 Nagaland,2021,1,3350.0
 Nagaland,2021,2,3500.0
 Nagaland,2021,4,2611.11
@@ -1084,6 +1100,7 @@ Nagaland,2026,8,3473.36
 Nagaland,2026,9,4176.49
 Nagaland,2026,10,3276.39
 Nagaland,2026,11,4501.11
+Nagaland,2026,12,3434.66
 Odisha,2021,1,1620.7
 Odisha,2021,2,1403.08
 Odisha,2021,3,1109.55
@@ -1155,6 +1172,7 @@ Odisha,2026,8,3588.08
 Odisha,2026,9,3680.84
 Odisha,2026,10,3583.16
 Odisha,2026,11,3122.05
+Odisha,2026,12,2285.41
 Punjab,2021,1,1173.46
 Punjab,2021,2,1028.87
 Punjab,2021,3,892.48
@@ -1226,6 +1244,7 @@ Punjab,2026,8,2003.54
 Punjab,2026,9,2121.39
 Punjab,2026,10,2762.06
 Punjab,2026,11,3362.87
+Punjab,2026,12,2651.41
 Rajasthan,2021,1,1151.75
 Rajasthan,2021,2,848.65
 Rajasthan,2021,3,711.97
@@ -1297,6 +1316,7 @@ Rajasthan,2026,8,2118.11
 Rajasthan,2026,9,2132.88
 Rajasthan,2026,10,1907.8
 Rajasthan,2026,11,1435.06
+Rajasthan,2026,12,1173.23
 Tamil Nadu,2023,10,2150.0
 Tamil Nadu,2023,11,1329.0
 Tamil Nadu,2024,2,1950.0
@@ -1332,6 +1352,7 @@ Tamil Nadu,2026,8,1897.46
 Tamil Nadu,2026,9,2634.61
 Tamil Nadu,2026,10,3402.19
 Tamil Nadu,2026,11,3354.91
+Tamil Nadu,2026,12,2346.04
 Telangana,2021,1,480.35
 Telangana,2021,2,498.92
 Telangana,2021,3,524.36
@@ -1403,6 +1424,7 @@ Telangana,2026,8,1058.8
 Telangana,2026,9,1337.42
 Telangana,2026,10,1895.19
 Telangana,2026,11,1538.98
+Telangana,2026,12,1024.31
 Tripura,2021,1,3263.99
 Tripura,2021,2,2334.67
 Tripura,2021,3,1033.25
@@ -1474,6 +1496,7 @@ Tripura,2026,8,4554.96
 Tripura,2026,9,4810.29
 Tripura,2026,10,4852.07
 Tripura,2026,11,4486.39
+Tripura,2026,12,4476.94
 Uttar Pradesh,2021,1,1076.93
 Uttar Pradesh,2021,2,855.49
 Uttar Pradesh,2021,3,718.92
@@ -1545,6 +1568,7 @@ Uttar Pradesh,2026,8,1646.72
 Uttar Pradesh,2026,9,1668.33
 Uttar Pradesh,2026,10,1587.07
 Uttar Pradesh,2026,11,1249.62
+Uttar Pradesh,2026,12,1148.03
 Uttarakhand,2021,1,1090.95
 Uttarakhand,2021,2,934.39
 Uttarakhand,2021,3,841.09
@@ -1616,6 +1640,7 @@ Uttarakhand,2026,8,1475.36
 Uttarakhand,2026,9,1772.46
 Uttarakhand,2026,10,1742.63
 Uttarakhand,2026,11,1474.93
+Uttarakhand,2026,12,1451.42
 West Bengal,2021,1,1765.85
 West Bengal,2021,2,1515.62
 West Bengal,2021,3,773.39
@@ -1687,3 +1712,4 @@ West Bengal,2026,8,3249.32
 West Bengal,2026,9,3458.15
 West Bengal,2026,10,3628.82
 West Bengal,2026,11,3391.23
+West Bengal,2026,12,3142.89
